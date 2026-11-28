@@ -19,7 +19,7 @@
     ],
     "The Clock": [
      true,
-     "starts in 1.7h; odds 45 min old"
+     "starts in 1.4h; odds 60 min old"
     ],
     "The Insider": [
      true,
@@ -58,7 +58,7 @@
     ],
     "The Clock": [
      false,
-     "starts in -0.5h; odds 90 min old"
+     "starts in -0.8h; odds 105 min old (stale: prices may have moved)"
     ],
     "The Insider": [
      true,
@@ -4053,7 +4053,7 @@
       "name": "Virginia Cavaliers",
       "score": 37.0
      },
-     "done": false,
+     "done": true,
      "home": {
       "name": "Virginia Tech Hokies",
       "score": 13.0
@@ -4065,10 +4065,10 @@
       "name": "South Carolina Gamecocks",
       "score": 17.0
      },
-     "done": false,
+     "done": true,
      "home": {
       "name": "Clemson Tigers",
-      "score": 14.0
+      "score": 21.0
      },
      "id": "401856764"
     },
@@ -4099,12 +4099,12 @@
     {
      "away": {
       "name": "USC Trojans",
-      "score": 42.0
+      "score": 45.0
      },
      "done": false,
      "home": {
       "name": "UCLA Bruins",
-      "score": 3.0
+      "score": 10.0
      },
      "id": "401858543"
     },
@@ -4128,14 +4128,14 @@
      "done": false,
      "home": {
       "name": "Stanford Cardinal",
-      "score": 22.0
+      "score": 29.0
      },
      "id": "401858316"
     },
     {
      "away": {
       "name": "Penn State Nittany Lions",
-      "score": 23.0
+      "score": 24.0
      },
      "done": false,
      "home": {
@@ -4152,14 +4152,14 @@
      "done": false,
      "home": {
       "name": "South Florida Bulls",
-      "score": 24.0
+      "score": 27.0
      },
      "id": "401862839"
     },
     {
      "away": {
       "name": "UTEP Miners",
-      "score": 21.0
+      "score": 24.0
      },
      "done": false,
      "home": {
@@ -4171,7 +4171,7 @@
     {
      "away": {
       "name": "Massachusetts Minutemen",
-      "score": 13.0
+      "score": 16.0
      },
      "done": false,
      "home": {
@@ -4207,7 +4207,7 @@
     {
      "away": {
       "name": "Oklahoma Sooners",
-      "score": 21.0
+      "score": 24.0
      },
      "done": false,
      "home": {
@@ -4219,7 +4219,7 @@
     {
      "away": {
       "name": "Michigan State Spartans",
-      "score": 3.0
+      "score": 11.0
      },
      "done": false,
      "home": {
@@ -4231,14 +4231,26 @@
     {
      "away": {
       "name": "Boise State Broncos",
-      "score": 0.0
+      "score": 7.0
      },
      "done": false,
      "home": {
       "name": "Colorado State Rams",
-      "score": 14.0
+      "score": 21.0
      },
      "id": "401860926"
+    },
+    {
+     "away": {
+      "name": "Kansas Jayhawks",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Oklahoma State Cowboys",
+      "score": 0.0
+     },
+     "id": "401856877"
     },
     {
      "away": {
@@ -4530,18 +4542,6 @@
     },
     {
      "away": {
-      "name": "Kansas Jayhawks",
-      "score": 0.0
-     },
-     "done": false,
-     "home": {
-      "name": "Oklahoma State Cowboys",
-      "score": 0.0
-     },
-     "id": "401856877"
-    },
-    {
-     "away": {
       "name": "San Diego State Aztecs",
       "score": 0.0
      },
@@ -4685,7 +4685,7 @@
      "id": "401864547"
     }
    ],
-   "t": 1795908623.6022484
+   "t": 1795909524.9678814
   },
   "americanfootball_nfl|2026-10-18": {
    "games": [
@@ -7143,23 +7143,23 @@
  "fair_hist": {
   "0a1027a4edb364b492a3fee67086e8bc|h2h|Tennessee Volunteers|None": [
    0.8151,
-   1795908622.642495
+   1795909523.7343094
   ],
   "0a1027a4edb364b492a3fee67086e8bc|h2h|Vanderbilt Commodores|None": [
    0.1849,
-   1795908622.642495
+   1795909523.7343094
   ],
   "0a1027a4edb364b492a3fee67086e8bc|spreads|Tennessee Volunteers|-13.5": [
    0.5069,
-   1795908622.642495
+   1795909523.7343094
   ],
   "0a1027a4edb364b492a3fee67086e8bc|spreads|Vanderbilt Commodores|13.5": [
    0.4931,
-   1795908622.642495
+   1795909523.7343094
   ],
   "0a1027a4edb364b492a3fee67086e8bc|totals|Over|43.0": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "0a1027a4edb364b492a3fee67086e8bc|totals|Over|43.5": [
    0.4892,
@@ -7167,7 +7167,7 @@
   ],
   "0a1027a4edb364b492a3fee67086e8bc|totals|Under|43.0": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "0a1027a4edb364b492a3fee67086e8bc|totals|Under|43.5": [
    0.5108,
@@ -7287,11 +7287,11 @@
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|h2h|Chicago Bulls|None": [
    0.474,
-   1795908622.642495
+   1795909523.7343094
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|h2h|Indiana Pacers|None": [
    0.526,
-   1795908622.642495
+   1795909523.7343094
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Chicago Bulls|-2.0": [
    0.4977,
@@ -7307,11 +7307,11 @@
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Chicago Bulls|1.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Indiana Pacers|-1.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Indiana Pacers|2.0": [
    0.5023,
@@ -7327,7 +7327,7 @@
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|totals|Over|231.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|totals|Over|232.5": [
    0.5,
@@ -7339,7 +7339,7 @@
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|totals|Under|231.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|totals|Under|232.5": [
    0.5,
@@ -7543,27 +7543,27 @@
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|h2h|Kansas Jayhawks|None": [
    0.3371,
-   1795908622.642495
+   1795909523.7343094
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|h2h|Oklahoma State Cowboys|None": [
    0.6629,
-   1795908622.642495
+   1795909523.7343094
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|spreads|Kansas Jayhawks|5.5": [
    0.4954,
-   1795908622.642495
+   1795909523.7343094
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|spreads|Kansas Jayhawks|6.0": [
    0.5043,
-   1795908622.642495
+   1795909523.7343094
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|spreads|Oklahoma State Cowboys|-5.5": [
    0.5046,
-   1795908622.642495
+   1795909523.7343094
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|spreads|Oklahoma State Cowboys|-6.0": [
    0.4957,
-   1795908622.642495
+   1795909523.7343094
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|totals|Over|64.5": [
    0.5108,
@@ -7575,7 +7575,7 @@
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|totals|Over|65.5": [
    0.4892,
-   1795908622.642495
+   1795909523.7343094
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|totals|Under|64.5": [
    0.4892,
@@ -7587,7 +7587,7 @@
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|totals|Under|65.5": [
    0.5108,
-   1795908622.642495
+   1795909523.7343094
   ],
   "2eb8dba3fd1115cc292ba861af377253|h2h|Pittsburgh Penguins|None": [
    0.546,
@@ -7663,19 +7663,19 @@
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|h2h|Baylor Bears|None": [
    0.4061,
-   1795908622.642495
+   1795909523.7343094
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|h2h|Houston Cougars|None": [
    0.5939,
-   1795908622.642495
+   1795909523.7343094
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|spreads|Baylor Bears|3.5": [
    0.5108,
-   1795908622.642495
+   1795909523.7343094
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|spreads|Houston Cougars|-3.5": [
    0.4892,
-   1795908622.642495
+   1795909523.7343094
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|totals|Over|55.5": [
    0.5077,
@@ -7683,7 +7683,7 @@
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|totals|Over|56.5": [
    0.4978,
-   1795908622.642495
+   1795909523.7343094
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|totals|Under|55.5": [
    0.4923,
@@ -7691,7 +7691,7 @@
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|totals|Under|56.5": [
    0.5022,
-   1795908622.642495
+   1795909523.7343094
   ],
   "426658869d8f93e891cad97029725975|h2h|Michigan Wolverines|None": [
    0.2283,
@@ -7775,19 +7775,19 @@
   ],
   "4bd283b56c39833be76560b01ffa13a4|h2h|Cleveland Cavaliers|None": [
    0.532,
-   1795908622.642495
+   1795909523.7343094
   ],
   "4bd283b56c39833be76560b01ffa13a4|h2h|Miami Heat|None": [
    0.468,
-   1795908622.642495
+   1795909523.7343094
   ],
   "4bd283b56c39833be76560b01ffa13a4|spreads|Cleveland Cavaliers|-1.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "4bd283b56c39833be76560b01ffa13a4|spreads|Miami Heat|1.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "559227d3ba70769111dd09490258af44|h2h|Army Black Knights|None": [
    0.6447,
@@ -7919,15 +7919,15 @@
   ],
   "59c0c40d83de9865c9f8da6344349353|h2h|Fresno State Bulldogs|None": [
    0.524,
-   1795908622.642495
+   1795909523.7343094
   ],
   "59c0c40d83de9865c9f8da6344349353|h2h|Oregon State Beavers|None": [
    0.476,
-   1795908622.642495
+   1795909523.7343094
   ],
   "59c0c40d83de9865c9f8da6344349353|spreads|Fresno State Bulldogs|-1.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "59c0c40d83de9865c9f8da6344349353|spreads|Fresno State Bulldogs|-2.5": [
    0.5023,
@@ -7939,7 +7939,7 @@
   ],
   "59c0c40d83de9865c9f8da6344349353|spreads|Oregon State Beavers|1.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "59c0c40d83de9865c9f8da6344349353|spreads|Oregon State Beavers|2.5": [
    0.4977,
@@ -7955,7 +7955,7 @@
   ],
   "59c0c40d83de9865c9f8da6344349353|totals|Over|59.5": [
    0.4892,
-   1795908622.642495
+   1795909523.7343094
   ],
   "59c0c40d83de9865c9f8da6344349353|totals|Under|58.5": [
    0.49,
@@ -7963,7 +7963,7 @@
   ],
   "59c0c40d83de9865c9f8da6344349353|totals|Under|59.5": [
    0.5108,
-   1795908622.642495
+   1795909523.7343094
   ],
   "5b55930ad4bc2fc98ab0d37fa53d7a59|h2h|Detroit Red Wings|None": [
    0.5093,
@@ -8047,15 +8047,15 @@
   ],
   "5f74ef6944e660a91381ecf388633c69|h2h|Alabama Crimson Tide|None": [
    0.8288,
-   1795908622.642495
+   1795909523.7343094
   ],
   "5f74ef6944e660a91381ecf388633c69|h2h|Auburn Tigers|None": [
    0.1712,
-   1795908622.642495
+   1795909523.7343094
   ],
   "5f74ef6944e660a91381ecf388633c69|spreads|Alabama Crimson Tide|-14.0": [
    0.5069,
-   1795908622.642495
+   1795909523.7343094
   ],
   "5f74ef6944e660a91381ecf388633c69|spreads|Alabama Crimson Tide|-14.5": [
    0.4885,
@@ -8063,7 +8063,7 @@
   ],
   "5f74ef6944e660a91381ecf388633c69|spreads|Auburn Tigers|14.0": [
    0.4931,
-   1795908622.642495
+   1795909523.7343094
   ],
   "5f74ef6944e660a91381ecf388633c69|spreads|Auburn Tigers|14.5": [
    0.5115,
@@ -8083,7 +8083,7 @@
   ],
   "5f74ef6944e660a91381ecf388633c69|totals|Over|52.5": [
    0.4961,
-   1795908622.642495
+   1795909523.7343094
   ],
   "5f74ef6944e660a91381ecf388633c69|totals|Under|49.5": [
    0.4789,
@@ -8099,7 +8099,7 @@
   ],
   "5f74ef6944e660a91381ecf388633c69|totals|Under|52.5": [
    0.5039,
-   1795908622.642495
+   1795909523.7343094
   ],
   "60d0c074801985c1062795362a24200e|h2h|Baltimore Ravens|None": [
    0.2753,
@@ -8175,11 +8175,11 @@
   ],
   "638cefeed67cdd691e1686e024981563|h2h|Milwaukee Bucks|None": [
    0.1707,
-   1795908622.642495
+   1795909523.7343094
   ],
   "638cefeed67cdd691e1686e024981563|h2h|Oklahoma City Thunder|None": [
    0.8293,
-   1795908622.642495
+   1795909523.7343094
   ],
   "638cefeed67cdd691e1686e024981563|spreads|Milwaukee Bucks|11.5": [
    0.4861,
@@ -8187,11 +8187,11 @@
   ],
   "638cefeed67cdd691e1686e024981563|spreads|Milwaukee Bucks|12.5": [
    0.4903,
-   1795908622.642495
+   1795909523.7343094
   ],
   "638cefeed67cdd691e1686e024981563|spreads|Milwaukee Bucks|13.0": [
    0.4954,
-   1795908622.642495
+   1795909523.7343094
   ],
   "638cefeed67cdd691e1686e024981563|spreads|Oklahoma City Thunder|-11.5": [
    0.5139,
@@ -8199,15 +8199,15 @@
   ],
   "638cefeed67cdd691e1686e024981563|spreads|Oklahoma City Thunder|-12.5": [
    0.5097,
-   1795908622.642495
+   1795909523.7343094
   ],
   "638cefeed67cdd691e1686e024981563|spreads|Oklahoma City Thunder|-13.0": [
    0.5046,
-   1795908622.642495
+   1795909523.7343094
   ],
   "638cefeed67cdd691e1686e024981563|totals|Over|222.5": [
    0.5087,
-   1795908622.642495
+   1795909523.7343094
   ],
   "638cefeed67cdd691e1686e024981563|totals|Over|228.5": [
    0.5023,
@@ -8215,7 +8215,7 @@
   ],
   "638cefeed67cdd691e1686e024981563|totals|Under|222.5": [
    0.4913,
-   1795908622.642495
+   1795909523.7343094
   ],
   "638cefeed67cdd691e1686e024981563|totals|Under|228.5": [
    0.4977,
@@ -8223,19 +8223,19 @@
   ],
   "6474599b7377102869153e25af140533|h2h|Oregon Ducks|None": [
    0.8211,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6474599b7377102869153e25af140533|h2h|Washington Huskies|None": [
    0.1789,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6474599b7377102869153e25af140533|spreads|Oregon Ducks|-13.5": [
    0.5069,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6474599b7377102869153e25af140533|spreads|Washington Huskies|13.5": [
    0.4931,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6474599b7377102869153e25af140533|totals|Over|50.5": [
    0.5134,
@@ -8243,7 +8243,7 @@
   ],
   "6474599b7377102869153e25af140533|totals|Over|51.5": [
    0.4889,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6474599b7377102869153e25af140533|totals|Under|50.5": [
    0.4866,
@@ -8251,7 +8251,7 @@
   ],
   "6474599b7377102869153e25af140533|totals|Under|51.5": [
    0.5111,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6530923d9380b559b3c0b49b4f770e5f|h2h|Florida International Panthers|None": [
    0.7959,
@@ -8351,11 +8351,11 @@
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|h2h|San Diego State Aztecs|None": [
    0.3982,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|h2h|Washington State Cougars|None": [
    0.6018,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|spreads|San Diego State Aztecs|3.0": [
    0.4931,
@@ -8363,7 +8363,7 @@
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|spreads|San Diego State Aztecs|3.5": [
    0.5102,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|spreads|Washington State Cougars|-3.0": [
    0.5069,
@@ -8371,15 +8371,15 @@
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|spreads|Washington State Cougars|-3.5": [
    0.4898,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|totals|Over|46.5": [
    0.5065,
-   1795908622.642495
+   1795909523.7343094
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|totals|Under|46.5": [
    0.4935,
-   1795908622.642495
+   1795909523.7343094
   ],
   "735be3d0a18e8d57cc515971a6735c7d|h2h|Kentucky Wildcats|None": [
    0.4313,
@@ -8567,27 +8567,27 @@
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|h2h|Indiana Hoosiers|None": [
    0.9253,
-   1795908622.642495
+   1795909523.7343094
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|h2h|Purdue Boilermakers|None": [
    0.0747,
-   1795908622.642495
+   1795909523.7343094
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|spreads|Indiana Hoosiers|-23.5": [
    0.5069,
-   1795908622.642495
+   1795909523.7343094
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|spreads|Purdue Boilermakers|23.5": [
    0.4931,
-   1795908622.642495
+   1795909523.7343094
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|totals|Over|52.5": [
    0.5122,
-   1795908622.642495
+   1795909523.7343094
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|totals|Under|52.5": [
    0.4878,
-   1795908622.642495
+   1795909523.7343094
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|h2h|Jacksonville Jaguars|None": [
    0.8763,
@@ -8623,35 +8623,35 @@
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|h2h|Texas State Bobcats|None": [
    0.7064,
-   1795908622.642495
+   1795909523.7343094
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|h2h|Utah State Aggies|None": [
    0.2936,
-   1795908622.642495
+   1795909523.7343094
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|spreads|Texas State Bobcats|-7.0": [
    0.4977,
-   1795908622.642495
+   1795909523.7343094
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|spreads|Texas State Bobcats|-7.5": [
    0.4783,
-   1795908622.642495
+   1795909523.7343094
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|spreads|Utah State Aggies|7.0": [
    0.5023,
-   1795908622.642495
+   1795909523.7343094
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|spreads|Utah State Aggies|7.5": [
    0.5217,
-   1795908622.642495
+   1795909523.7343094
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|totals|Over|52.5": [
    0.5065,
-   1795908622.642495
+   1795909523.7343094
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|totals|Under|52.5": [
    0.4935,
-   1795908622.642495
+   1795909523.7343094
   ],
   "94344b740781b59e4e387c487269635a|h2h|Edmonton Oilers|None": [
    0.5971,
@@ -8767,15 +8767,15 @@
   ],
   "a2ecd43208cb856c8d882906463fdbec|h2h|Nevada Wolf Pack|None": [
    0.3734,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a2ecd43208cb856c8d882906463fdbec|h2h|UNLV Rebels|None": [
    0.6266,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a2ecd43208cb856c8d882906463fdbec|spreads|Nevada Wolf Pack|4.5": [
    0.5138,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a2ecd43208cb856c8d882906463fdbec|spreads|Nevada Wolf Pack|5.5": [
    0.5092,
@@ -8783,7 +8783,7 @@
   ],
   "a2ecd43208cb856c8d882906463fdbec|spreads|UNLV Rebels|-4.5": [
    0.4862,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a2ecd43208cb856c8d882906463fdbec|spreads|UNLV Rebels|-5.5": [
    0.4908,
@@ -8791,11 +8791,11 @@
   ],
   "a2ecd43208cb856c8d882906463fdbec|totals|Over|44.5": [
    0.4933,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a2ecd43208cb856c8d882906463fdbec|totals|Under|44.5": [
    0.5067,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a35f041e96e693eba5737ef05a57c4db|h2h|NC State Wolfpack|None": [
    0.3427,
@@ -8863,27 +8863,27 @@
   ],
   "a61934112cd5b5c35c2887f1365af5ec|h2h|California Golden Bears|None": [
    0.2464,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a61934112cd5b5c35c2887f1365af5ec|h2h|Pittsburgh Panthers|None": [
    0.7536,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a61934112cd5b5c35c2887f1365af5ec|spreads|California Golden Bears|9.5": [
    0.5069,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a61934112cd5b5c35c2887f1365af5ec|spreads|Pittsburgh Panthers|-9.5": [
    0.4931,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a61934112cd5b5c35c2887f1365af5ec|totals|Over|47.5": [
    0.4933,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a61934112cd5b5c35c2887f1365af5ec|totals|Under|47.5": [
    0.5067,
-   1795908622.642495
+   1795909523.7343094
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|h2h|Old Dominion Monarchs|None": [
    0.6405,
@@ -9167,27 +9167,27 @@
   ],
   "bf095bfbd7595f50c6a6062add4655f6|h2h|Hawaii Rainbow Warriors|None": [
    0.8157,
-   1795908622.642495
+   1795909523.7343094
   ],
   "bf095bfbd7595f50c6a6062add4655f6|h2h|Sacramento State Hornets|None": [
    0.1843,
-   1795908622.642495
+   1795909523.7343094
   ],
   "bf095bfbd7595f50c6a6062add4655f6|spreads|Hawaii Rainbow Warriors|-13.5": [
    0.4977,
-   1795908622.642495
+   1795909523.7343094
   ],
   "bf095bfbd7595f50c6a6062add4655f6|spreads|Sacramento State Hornets|13.5": [
    0.5023,
-   1795908622.642495
+   1795909523.7343094
   ],
   "bf095bfbd7595f50c6a6062add4655f6|totals|Over|39.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "bf095bfbd7595f50c6a6062add4655f6|totals|Under|39.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "c074c1d28d172e0eb521dbb9d530462f|h2h|Ball State Cardinals|None": [
    0.3748,
@@ -9239,11 +9239,11 @@
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|h2h|Houston Rockets|None": [
    0.8239,
-   1795908622.642495
+   1795909523.7343094
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|h2h|Philadelphia 76ers|None": [
    0.1761,
-   1795908622.642495
+   1795909523.7343094
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|spreads|Houston Rockets|-12.5": [
    0.5116,
@@ -9251,7 +9251,7 @@
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|spreads|Houston Rockets|-13.5": [
    0.5023,
-   1795908622.642495
+   1795909523.7343094
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|spreads|Philadelphia 76ers|12.5": [
    0.4884,
@@ -9259,7 +9259,7 @@
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|spreads|Philadelphia 76ers|13.5": [
    0.4977,
-   1795908622.642495
+   1795909523.7343094
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Over|219.5": [
    0.5085,
@@ -9267,7 +9267,7 @@
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Over|220.5": [
    0.5046,
-   1795908622.642495
+   1795909523.7343094
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Over|221.5": [
    0.4809,
@@ -9279,7 +9279,7 @@
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Under|220.5": [
    0.4954,
-   1795908622.642495
+   1795909523.7343094
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Under|221.5": [
    0.5191,
@@ -9671,19 +9671,19 @@
   ],
   "ebe57bacdd38a77e9b672e58528b0fce|h2h|Boston Celtics|None": [
    0.3605,
-   1795908622.642495
+   1795909523.7343094
   ],
   "ebe57bacdd38a77e9b672e58528b0fce|h2h|San Antonio Spurs|None": [
    0.6395,
-   1795908622.642495
+   1795909523.7343094
   ],
   "ebe57bacdd38a77e9b672e58528b0fce|spreads|Boston Celtics|5.5": [
    0.5113,
-   1795908622.642495
+   1795909523.7343094
   ],
   "ebe57bacdd38a77e9b672e58528b0fce|spreads|San Antonio Spurs|-5.5": [
    0.4887,
-   1795908622.642495
+   1795909523.7343094
   ],
   "f670302d6ba6369545091e20bac24107|h2h|Boston College Eagles|None": [
    0.0603,
@@ -9815,11 +9815,11 @@
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|h2h|Arizona State Sun Devils|None": [
    0.2641,
-   1795908622.642495
+   1795909523.7343094
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|h2h|Arizona Wildcats|None": [
    0.7359,
-   1795908622.642495
+   1795909523.7343094
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|spreads|Arizona State Sun Devils|8.5": [
    0.5,
@@ -9827,7 +9827,7 @@
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|spreads|Arizona State Sun Devils|9.5": [
    0.4898,
-   1795908622.642495
+   1795909523.7343094
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|spreads|Arizona Wildcats|-8.5": [
    0.5,
@@ -9835,11 +9835,11 @@
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|spreads|Arizona Wildcats|-9.5": [
    0.5102,
-   1795908622.642495
+   1795909523.7343094
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|totals|Over|52.5": [
    0.5046,
-   1795908622.642495
+   1795909523.7343094
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|totals|Over|53.5": [
    0.5,
@@ -9847,7 +9847,7 @@
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|totals|Under|52.5": [
    0.4954,
-   1795908622.642495
+   1795909523.7343094
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|totals|Under|53.5": [
    0.5,
@@ -9855,11 +9855,11 @@
   ],
   "fc256824e407a09580ec73661749dc2e|h2h|Boise State Broncos|None": [
    0.9108,
-   1795908622.642495
+   1795909523.7343094
   ],
   "fc256824e407a09580ec73661749dc2e|h2h|Colorado State Rams|None": [
    0.0892,
-   1795908622.642495
+   1795909523.7343094
   ],
   "fc256824e407a09580ec73661749dc2e|spreads|Boise State Broncos|-21.0": [
    0.5146,
@@ -9867,7 +9867,7 @@
   ],
   "fc256824e407a09580ec73661749dc2e|spreads|Boise State Broncos|-21.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "fc256824e407a09580ec73661749dc2e|spreads|Colorado State Rams|21.0": [
    0.4854,
@@ -9875,7 +9875,7 @@
   ],
   "fc256824e407a09580ec73661749dc2e|spreads|Colorado State Rams|21.5": [
    0.5,
-   1795908622.642495
+   1795909523.7343094
   ],
   "fc256824e407a09580ec73661749dc2e|totals|Over|76.5": [
    0.5077,
@@ -9883,7 +9883,7 @@
   ],
   "fc256824e407a09580ec73661749dc2e|totals|Over|77.5": [
    0.4957,
-   1795908622.642495
+   1795909523.7343094
   ],
   "fc256824e407a09580ec73661749dc2e|totals|Under|76.5": [
    0.4923,
@@ -9891,10 +9891,10 @@
   ],
   "fc256824e407a09580ec73661749dc2e|totals|Under|77.5": [
    0.5043,
-   1795908622.642495
+   1795909523.7343094
   ]
  },
- "last_run": 1795908622.642495,
+ "last_run": 1795909523.7343094,
  "last_vote": {
   "approved": true,
   "label": "Milwaukee Bucks to win",
@@ -9906,7 +9906,7 @@
    ],
    "The Clock": [
     true,
-    "starts in 1.7h; odds 45 min old"
+    "starts in 1.4h; odds 60 min old"
    ],
    "The Insider": [
     true,
@@ -9925,7 +9925,7 @@
     "too much of a longshot/favorite"
    ]
   },
-  "when": 1795908622.642495
+  "when": 1795909523.7343094
  },
  "news": {
   "americanfootball_ncaaf": {
@@ -31587,6 +31587,6 @@
   "americanfootball_ncaaf": 9,
   "americanfootball_nfl": 10,
   "basketball_nba": 7,
-  "icehockey_nhl": 13
+  "icehockey_nhl": 7
  }
 }
