@@ -19,7 +19,7 @@
     ],
     "The Clock": [
      false,
-     "starts in -0.3h; odds 120 min old (stale: prices may have moved)"
+     "starts in -0.5h; odds 135 min old (stale: prices may have moved)"
     ],
     "The Insider": [
      true,
@@ -28,6 +28,84 @@
     "The Sharp": [
      true,
      "fair +668 vs FanDuel 760: +12.0% value"
+    ],
+    "The Shopper": [
+     true,
+     "9 books priced it; ours is the best price"
+    ],
+    "The Skeptic": [
+     false,
+     "too much of a longshot/favorite"
+    ]
+   }
+  },
+  {
+   "bet": "New Orleans Saints to win",
+   "book": "kalshi",
+   "book_name": "Kalshi",
+   "ev": 0.06427939030672802,
+   "fair": 0.19157029025521108,
+   "matchup": "Saints @ Bengals",
+   "odds": 17,
+   "ok": true,
+   "sport": "americanfootball_nfl",
+   "start": 1795975200.0,
+   "type": "straight",
+   "votes": {
+    "Line Watcher": [
+     true,
+     "fair chance moved +0.4% since last check"
+    ],
+    "The Clock": [
+     true,
+     "starts in 22.5h; odds 0 min old"
+    ],
+    "The Insider": [
+     true,
+     "no fresh injury news on our side"
+    ],
+    "The Sharp": [
+     true,
+     "fair +422 vs Kalshi 17\u00a2: +6.4% value"
+    ],
+    "The Shopper": [
+     true,
+     "9 books priced it; ours is the best price"
+    ],
+    "The Skeptic": [
+     false,
+     "too much of a longshot/favorite"
+    ]
+   }
+  },
+  {
+   "bet": "New Orleans Saints to win",
+   "book": "fanduel",
+   "book_name": "FanDuel",
+   "ev": 0.03447956737813995,
+   "fair": 0.19157029025521108,
+   "matchup": "Saints @ Bengals",
+   "odds": 440,
+   "ok": true,
+   "sport": "americanfootball_nfl",
+   "start": 1795975200.0,
+   "type": "straight",
+   "votes": {
+    "Line Watcher": [
+     true,
+     "fair chance moved +0.4% since last check"
+    ],
+    "The Clock": [
+     true,
+     "starts in 22.5h; odds 0 min old"
+    ],
+    "The Insider": [
+     true,
+     "no fresh injury news on our side"
+    ],
+    "The Sharp": [
+     true,
+     "fair +422 vs FanDuel 440: +3.4% value"
     ],
     "The Shopper": [
      true,
@@ -58,7 +136,7 @@
     ],
     "The Clock": [
      true,
-     "starts in 4.9h; odds 45 min old"
+     "starts in 4.7h; odds 60 min old"
     ],
     "The Insider": [
      true,
@@ -2022,9 +2100,9 @@
  "credits": {
   "day": "2026-11-28",
   "month": null,
-  "remaining": 365,
-  "spent_today": 69,
-  "used": 135
+  "remaining": 362,
+  "spent_today": 72,
+  "used": 138
  },
  "errors": [
   {
@@ -3865,6 +3943,647 @@
     }
    ],
    "t": 1793822423.5087562
+  },
+  "americanfootball_ncaaf|2026-11-28": {
+   "games": [
+    {
+     "away": {
+      "name": "Notre Dame Fighting Irish",
+      "score": 49.0
+     },
+     "done": false,
+     "home": {
+      "name": "Syracuse Orange",
+      "score": 10.0
+     },
+     "id": "401858314"
+    },
+    {
+     "away": {
+      "name": "Boston College Eagles",
+      "score": 11.0
+     },
+     "done": false,
+     "home": {
+      "name": "Miami Hurricanes",
+      "score": 38.0
+     },
+     "id": "401858311"
+    },
+    {
+     "away": {
+      "name": "Louisville Cardinals",
+      "score": 13.0
+     },
+     "done": false,
+     "home": {
+      "name": "Kentucky Wildcats",
+      "score": 21.0
+     },
+     "id": "401856761"
+    },
+    {
+     "away": {
+      "name": "Michigan Wolverines",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Ohio State Buckeyes",
+      "score": 24.0
+     },
+     "id": "401858540"
+    },
+    {
+     "away": {
+      "name": "NC State Wolfpack",
+      "score": 6.0
+     },
+     "done": false,
+     "home": {
+      "name": "North Carolina Tar Heels",
+      "score": 28.0
+     },
+     "id": "401858313"
+    },
+    {
+     "away": {
+      "name": "UConn Huskies",
+      "score": 17.0
+     },
+     "done": false,
+     "home": {
+      "name": "Wyoming Cowboys",
+      "score": 10.0
+     },
+     "id": "401861969"
+    },
+    {
+     "away": {
+      "name": "Navy Midshipmen",
+      "score": 21.0
+     },
+     "done": false,
+     "home": {
+      "name": "Charlotte 49ers",
+      "score": 20.0
+     },
+     "id": "401862842"
+    },
+    {
+     "away": {
+      "name": "Central Michigan Chippewas",
+      "score": 17.0
+     },
+     "done": false,
+     "home": {
+      "name": "Ball State Cardinals",
+      "score": 10.0
+     },
+     "id": "401866474"
+    },
+    {
+     "away": {
+      "name": "Louisiana Tech Bulldogs",
+      "score": 3.0
+     },
+     "done": false,
+     "home": {
+      "name": "Georgia Southern Eagles",
+      "score": 34.0
+     },
+     "id": "401869954"
+    },
+    {
+     "away": {
+      "name": "Illinois Fighting Illini",
+      "score": 10.0
+     },
+     "done": false,
+     "home": {
+      "name": "Northwestern Wildcats",
+      "score": 17.0
+     },
+     "id": "401858537"
+    },
+    {
+     "away": {
+      "name": "LSU Tigers",
+      "score": 10.0
+     },
+     "done": false,
+     "home": {
+      "name": "Arkansas Razorbacks",
+      "score": 10.0
+     },
+     "id": "401856758"
+    },
+    {
+     "away": {
+      "name": "Florida Atlantic Owls",
+      "score": 21.0
+     },
+     "done": false,
+     "home": {
+      "name": "East Carolina Pirates",
+      "score": 7.0
+     },
+     "id": "401862837"
+    },
+    {
+     "away": {
+      "name": "Kennesaw State Owls",
+      "score": 17.0
+     },
+     "done": false,
+     "home": {
+      "name": "Western Kentucky Hilltoppers",
+      "score": 10.0
+     },
+     "id": "401870804"
+    },
+    {
+     "away": {
+      "name": "Marshall Thundering Herd",
+      "score": 10.0
+     },
+     "done": false,
+     "home": {
+      "name": "UL Monroe Warhawks",
+      "score": 3.0
+     },
+     "id": "401871102"
+    },
+    {
+     "away": {
+      "name": "Southern Miss Golden Eagles",
+      "score": 14.0
+     },
+     "done": false,
+     "home": {
+      "name": "Old Dominion Monarchs",
+      "score": 7.0
+     },
+     "id": "401871103"
+    },
+    {
+     "away": {
+      "name": "UCF Knights",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Colorado Buffaloes",
+      "score": 7.0
+     },
+     "id": "401856875"
+    },
+    {
+     "away": {
+      "name": "Kansas State Wildcats",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Iowa State Cyclones",
+      "score": 0.0
+     },
+     "id": "401856878"
+    },
+    {
+     "away": {
+      "name": "Army Black Knights",
+      "score": 7.0
+     },
+     "done": false,
+     "home": {
+      "name": "Rice Owls",
+      "score": 3.0
+     },
+     "id": "401862841"
+    },
+    {
+     "away": {
+      "name": "Coastal Carolina Chanticleers",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "James Madison Dukes",
+      "score": 14.0
+     },
+     "id": "401869947"
+    },
+    {
+     "away": {
+      "name": "Louisiana Ragin' Cajuns",
+      "score": 7.0
+     },
+     "done": false,
+     "home": {
+      "name": "Georgia State Panthers",
+      "score": 7.0
+     },
+     "id": "401869959"
+    },
+    {
+     "away": {
+      "name": "Liberty Flames",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Missouri State Bears",
+      "score": 7.0
+     },
+     "id": "401871063"
+    },
+    {
+     "away": {
+      "name": "Sam Houston Bearkats",
+      "score": 3.0
+     },
+     "done": false,
+     "home": {
+      "name": "Florida International Panthers",
+      "score": 7.0
+     },
+     "id": "401871082"
+    },
+    {
+     "away": {
+      "name": "New Mexico State Aggies",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Middle Tennessee Blue Raiders",
+      "score": 14.0
+     },
+     "id": "401871083"
+    },
+    {
+     "away": {
+      "name": "Virginia Cavaliers",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Virginia Tech Hokies",
+      "score": 0.0
+     },
+     "id": "401858317"
+    },
+    {
+     "away": {
+      "name": "Troy Trojans",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Arkansas State Red Wolves",
+      "score": 0.0
+     },
+     "id": "401869939"
+    },
+    {
+     "away": {
+      "name": "South Carolina Gamecocks",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Clemson Tigers",
+      "score": 0.0
+     },
+     "id": "401856764"
+    },
+    {
+     "away": {
+      "name": "Georgia Tech Yellow Jackets",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Georgia Bulldogs",
+      "score": 0.0
+     },
+     "id": "401856760"
+    },
+    {
+     "away": {
+      "name": "Duke Blue Devils",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Wake Forest Demon Deacons",
+      "score": 0.0
+     },
+     "id": "401858312"
+    },
+    {
+     "away": {
+      "name": "USC Trojans",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "UCLA Bruins",
+      "score": 0.0
+     },
+     "id": "401858543"
+    },
+    {
+     "away": {
+      "name": "Cincinnati Bearcats",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "BYU Cougars",
+      "score": 0.0
+     },
+     "id": "401856876"
+    },
+    {
+     "away": {
+      "name": "SMU Mustangs",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Stanford Cardinal",
+      "score": 0.0
+     },
+     "id": "401858316"
+    },
+    {
+     "away": {
+      "name": "Penn State Nittany Lions",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Maryland Terrapins",
+      "score": 0.0
+     },
+     "id": "401858539"
+    },
+    {
+     "away": {
+      "name": "Tulane Green Wave",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "South Florida Bulls",
+      "score": 0.0
+     },
+     "id": "401862839"
+    },
+    {
+     "away": {
+      "name": "UTEP Miners",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Northern Illinois Huskies",
+      "score": 0.0
+     },
+     "id": "401864550"
+    },
+    {
+     "away": {
+      "name": "Massachusetts Minutemen",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Bowling Green Falcons",
+      "score": 0.0
+     },
+     "id": "401866475"
+    },
+    {
+     "away": {
+      "name": "Jacksonville State Gamecocks",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Delaware Blue Hens",
+      "score": 0.0
+     },
+     "id": "401871062"
+    },
+    {
+     "away": {
+      "name": "UAB Blazers",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "North Texas Mean Green",
+      "score": 0.0
+     },
+     "id": "401862843"
+    },
+    {
+     "away": {
+      "name": "Oklahoma Sooners",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Missouri Tigers",
+      "score": 0.0
+     },
+     "id": "401856763"
+    },
+    {
+     "away": {
+      "name": "Michigan State Spartans",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Rutgers Scarlet Knights",
+      "score": 0.0
+     },
+     "id": "401858542"
+    },
+    {
+     "away": {
+      "name": "Boise State Broncos",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Colorado State Rams",
+      "score": 0.0
+     },
+     "id": "401860926"
+    },
+    {
+     "away": {
+      "name": "Kansas Jayhawks",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Oklahoma State Cowboys",
+      "score": 0.0
+     },
+     "id": "401856877"
+    },
+    {
+     "away": {
+      "name": "San Diego State Aztecs",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Washington State Cougars",
+      "score": 0.0
+     },
+     "id": "401860929"
+    },
+    {
+     "away": {
+      "name": "Tennessee Volunteers",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Vanderbilt Commodores",
+      "score": 0.0
+     },
+     "id": "401856765"
+    },
+    {
+     "away": {
+      "name": "Purdue Boilermakers",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Indiana Hoosiers",
+      "score": 0.0
+     },
+     "id": "401858538"
+    },
+    {
+     "away": {
+      "name": "Auburn Tigers",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Alabama Crimson Tide",
+      "score": 0.0
+     },
+     "id": "401856757"
+    },
+    {
+     "away": {
+      "name": "Washington Huskies",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Oregon Ducks",
+      "score": 0.0
+     },
+     "id": "401858541"
+    },
+    {
+     "away": {
+      "name": "Pittsburgh Panthers",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "California Golden Bears",
+      "score": 0.0
+     },
+     "id": "401858315"
+    },
+    {
+     "away": {
+      "name": "Arizona State Sun Devils",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Arizona Wildcats",
+      "score": 0.0
+     },
+     "id": "401856873"
+    },
+    {
+     "away": {
+      "name": "Nevada Wolf Pack",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "UNLV Rebels",
+      "score": 0.0
+     },
+     "id": "401864548"
+    },
+    {
+     "away": {
+      "name": "Baylor Bears",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Houston Cougars",
+      "score": 0.0
+     },
+     "id": "401856874"
+    },
+    {
+     "away": {
+      "name": "Texas State Bobcats",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Utah State Aggies",
+      "score": 0.0
+     },
+     "id": "401860928"
+    },
+    {
+     "away": {
+      "name": "Oregon State Beavers",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Fresno State Bulldogs",
+      "score": 0.0
+     },
+     "id": "401860927"
+    },
+    {
+     "away": {
+      "name": "Sacramento State Hornets",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Hawai'i Rainbow Warriors",
+      "score": 0.0
+     },
+     "id": "401864547"
+    }
+   ],
+   "t": 1795894222.2227824
   },
   "americanfootball_nfl|2026-10-18": {
    "games": [
@@ -6322,23 +7041,23 @@
  "fair_hist": {
   "0a1027a4edb364b492a3fee67086e8bc|h2h|Tennessee Volunteers|None": [
    0.8129,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0a1027a4edb364b492a3fee67086e8bc|h2h|Vanderbilt Commodores|None": [
    0.1871,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0a1027a4edb364b492a3fee67086e8bc|spreads|Tennessee Volunteers|-13.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0a1027a4edb364b492a3fee67086e8bc|spreads|Vanderbilt Commodores|13.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0a1027a4edb364b492a3fee67086e8bc|totals|Over|43.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0a1027a4edb364b492a3fee67086e8bc|totals|Over|43.5": [
    0.4892,
@@ -6346,7 +7065,7 @@
   ],
   "0a1027a4edb364b492a3fee67086e8bc|totals|Under|43.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0a1027a4edb364b492a3fee67086e8bc|totals|Under|43.5": [
    0.5108,
@@ -6354,27 +7073,27 @@
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|h2h|Michigan State Spartans|None": [
    0.548,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|h2h|Rutgers Scarlet Knights|None": [
    0.452,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|spreads|Michigan State Spartans|-2.5": [
    0.5046,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|spreads|Rutgers Scarlet Knights|2.5": [
    0.4954,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|totals|Over|45.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|totals|Over|46.0": [
    0.4978,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|totals|Over|46.5": [
    0.4978,
@@ -6382,11 +7101,11 @@
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|totals|Under|45.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|totals|Under|46.0": [
    0.5022,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "0ebe196ce469f86aba61ded8de5fe9a8|totals|Under|46.5": [
    0.5022,
@@ -6394,11 +7113,11 @@
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|h2h|St Louis Blues|None": [
    0.4673,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|h2h|Washington Capitals|None": [
    0.5327,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|spreads|St Louis Blues|-1.5": [
    0.3053,
@@ -6406,11 +7125,11 @@
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|spreads|St Louis Blues|1.5": [
    0.6671,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|spreads|Washington Capitals|-1.5": [
    0.3329,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|spreads|Washington Capitals|1.5": [
    0.6947,
@@ -6418,35 +7137,35 @@
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|totals|Over|6.5": [
    0.5699,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|totals|Over|7.0": [
    0.4612,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|totals|Under|6.5": [
    0.4301,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "13c3edd2c9dc19cce0a916e9db43cc44|totals|Under|7.0": [
    0.5388,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1dc37c1023af4b0f098c76640445ae2e|h2h|Kennesaw State Owls|None": [
    0.6024,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1dc37c1023af4b0f098c76640445ae2e|h2h|Western Kentucky Hilltoppers|None": [
    0.3976,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1dc37c1023af4b0f098c76640445ae2e|spreads|Kennesaw State Owls|-3.5": [
    0.4892,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1dc37c1023af4b0f098c76640445ae2e|spreads|Western Kentucky Hilltoppers|3.5": [
    0.5108,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1dc37c1023af4b0f098c76640445ae2e|totals|Over|54.0": [
    0.5,
@@ -6454,7 +7173,7 @@
   ],
   "1dc37c1023af4b0f098c76640445ae2e|totals|Over|54.5": [
    0.4978,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1dc37c1023af4b0f098c76640445ae2e|totals|Under|54.0": [
    0.5,
@@ -6462,23 +7181,23 @@
   ],
   "1dc37c1023af4b0f098c76640445ae2e|totals|Under|54.5": [
    0.5022,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|h2h|Chicago Bulls|None": [
    0.5399,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|h2h|Indiana Pacers|None": [
    0.4601,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Chicago Bulls|-2.0": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Chicago Bulls|-2.5": [
    0.4848,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Chicago Bulls|-3.0": [
    0.4954,
@@ -6486,11 +7205,11 @@
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Indiana Pacers|2.0": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Indiana Pacers|2.5": [
    0.5152,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|spreads|Indiana Pacers|3.0": [
    0.5046,
@@ -6498,7 +7217,7 @@
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|totals|Over|232.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|totals|Over|234.5": [
    0.5,
@@ -6506,7 +7225,7 @@
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|totals|Under|232.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "1ef1f5b9c8c88c584772f64a0d9a9435|totals|Under|234.5": [
    0.5,
@@ -6514,15 +7233,15 @@
   ],
   "200466f41d944b2706e404635298ebf6|h2h|Middle Tennessee Blue Raiders|None": [
    0.589,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "200466f41d944b2706e404635298ebf6|h2h|New Mexico State Aggies|None": [
    0.411,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "200466f41d944b2706e404635298ebf6|spreads|Middle Tennessee Blue Raiders|-3.0": [
    0.5069,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "200466f41d944b2706e404635298ebf6|spreads|Middle Tennessee Blue Raiders|-3.5": [
    0.4892,
@@ -6530,7 +7249,7 @@
   ],
   "200466f41d944b2706e404635298ebf6|spreads|New Mexico State Aggies|3.0": [
    0.4931,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "200466f41d944b2706e404635298ebf6|spreads|New Mexico State Aggies|3.5": [
    0.5108,
@@ -6538,19 +7257,19 @@
   ],
   "200466f41d944b2706e404635298ebf6|totals|Over|51.5": [
    0.4945,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "200466f41d944b2706e404635298ebf6|totals|Under|51.5": [
    0.5055,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "20a5e90b65e1fec4a7be4a08260234a4|h2h|South Florida Bulls|None": [
    0.7115,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "20a5e90b65e1fec4a7be4a08260234a4|h2h|Tulane Green Wave|None": [
    0.2885,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "20a5e90b65e1fec4a7be4a08260234a4|spreads|South Florida Bulls|-6.5": [
    0.5217,
@@ -6558,7 +7277,7 @@
   ],
   "20a5e90b65e1fec4a7be4a08260234a4|spreads|South Florida Bulls|-7.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "20a5e90b65e1fec4a7be4a08260234a4|spreads|Tulane Green Wave|6.5": [
    0.4783,
@@ -6566,47 +7285,47 @@
   ],
   "20a5e90b65e1fec4a7be4a08260234a4|spreads|Tulane Green Wave|7.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "20a5e90b65e1fec4a7be4a08260234a4|totals|Over|44.5": [
    0.5033,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "20a5e90b65e1fec4a7be4a08260234a4|totals|Under|44.5": [
    0.4967,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "274d3542bf8eff313ed96f04ff26e743|h2h|New Jersey Devils|None": [
    0.6247,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "274d3542bf8eff313ed96f04ff26e743|h2h|Winnipeg Jets|None": [
    0.3753,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "274d3542bf8eff313ed96f04ff26e743|spreads|New Jersey Devils|-1.5": [
    0.4164,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "274d3542bf8eff313ed96f04ff26e743|spreads|Winnipeg Jets|1.5": [
    0.5836,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "274d3542bf8eff313ed96f04ff26e743|totals|Over|6.5": [
    0.4772,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "274d3542bf8eff313ed96f04ff26e743|totals|Under|6.5": [
    0.5228,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2981442fcc9375220d0f7959bcd9c084|h2h|East Carolina Pirates|None": [
    0.5715,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2981442fcc9375220d0f7959bcd9c084|h2h|Florida Atlantic Owls|None": [
    0.4285,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2981442fcc9375220d0f7959bcd9c084|spreads|East Carolina Pirates|-1.5": [
    0.4957,
@@ -6614,7 +7333,7 @@
   ],
   "2981442fcc9375220d0f7959bcd9c084|spreads|East Carolina Pirates|-2.5": [
    0.5193,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2981442fcc9375220d0f7959bcd9c084|spreads|Florida Atlantic Owls|1.5": [
    0.5043,
@@ -6622,7 +7341,7 @@
   ],
   "2981442fcc9375220d0f7959bcd9c084|spreads|Florida Atlantic Owls|2.5": [
    0.4807,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2981442fcc9375220d0f7959bcd9c084|totals|Over|57.5": [
    0.5089,
@@ -6630,7 +7349,7 @@
   ],
   "2981442fcc9375220d0f7959bcd9c084|totals|Over|58.5": [
    0.5067,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2981442fcc9375220d0f7959bcd9c084|totals|Under|57.5": [
    0.4911,
@@ -6638,19 +7357,19 @@
   ],
   "2981442fcc9375220d0f7959bcd9c084|totals|Under|58.5": [
    0.4933,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|h2h|New York Islanders|None": [
    0.5262,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|h2h|Philadelphia Flyers|None": [
    0.4738,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|spreads|New York Islanders|-1.5": [
    0.3086,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|spreads|New York Islanders|1.5": [
    0.7017,
@@ -6662,23 +7381,23 @@
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|spreads|Philadelphia Flyers|1.5": [
    0.6914,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|totals|Over|5.5": [
    0.5387,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|totals|Over|6.0": [
    0.4862,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|totals|Under|5.5": [
    0.4613,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2b6e5d5ff42cf859e0a34051ee14caf2|totals|Under|6.0": [
    0.5138,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2c9b4d03409441b9f41fed25a4801d2b|h2h|Georgia Southern Eagles|None": [
    0.5306,
@@ -6706,27 +7425,27 @@
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|h2h|Kansas Jayhawks|None": [
    0.3313,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|h2h|Oklahoma State Cowboys|None": [
    0.6687,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|spreads|Kansas Jayhawks|5.5": [
    0.4852,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|spreads|Kansas Jayhawks|6.0": [
    0.5022,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|spreads|Oklahoma State Cowboys|-5.5": [
    0.5148,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|spreads|Oklahoma State Cowboys|-6.0": [
    0.4978,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|totals|Over|64.5": [
    0.5108,
@@ -6738,7 +7457,7 @@
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|totals|Over|65.5": [
    0.4892,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|totals|Under|64.5": [
    0.4892,
@@ -6750,63 +7469,63 @@
   ],
   "2e180a350fe1c67db1b12cf36a1c1324|totals|Under|65.5": [
    0.5108,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2eb8dba3fd1115cc292ba861af377253|h2h|Pittsburgh Penguins|None": [
    0.546,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2eb8dba3fd1115cc292ba861af377253|h2h|Toronto Maple Leafs|None": [
    0.454,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2eb8dba3fd1115cc292ba861af377253|spreads|Pittsburgh Penguins|-1.5": [
    0.3365,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2eb8dba3fd1115cc292ba861af377253|spreads|Toronto Maple Leafs|1.5": [
    0.6635,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2eb8dba3fd1115cc292ba861af377253|totals|Over|6.5": [
    0.5477,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2eb8dba3fd1115cc292ba861af377253|totals|Under|6.5": [
    0.4523,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|h2h|Orlando Magic|None": [
    0.6054,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|h2h|Washington Wizards|None": [
    0.3946,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|spreads|Orlando Magic|-3.5": [
    0.5108,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|spreads|Orlando Magic|-4.0": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|spreads|Washington Wizards|3.5": [
    0.4892,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|spreads|Washington Wizards|4.0": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|totals|Over|218.0": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|totals|Over|218.5": [
    0.4979,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|totals|Over|219.5": [
    0.4954,
@@ -6814,11 +7533,11 @@
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|totals|Under|218.0": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|totals|Under|218.5": [
    0.5021,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "2f2c60fafdc3fd106d71517a9de4f2b1|totals|Under|219.5": [
    0.5046,
@@ -6826,19 +7545,19 @@
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|h2h|Baylor Bears|None": [
    0.4166,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|h2h|Houston Cougars|None": [
    0.5834,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|spreads|Baylor Bears|3.5": [
    0.5111,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|spreads|Houston Cougars|-3.5": [
    0.4889,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|totals|Over|55.5": [
    0.5077,
@@ -6846,7 +7565,7 @@
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|totals|Over|56.5": [
    0.4978,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|totals|Under|55.5": [
    0.4923,
@@ -6854,7 +7573,7 @@
   ],
   "3ed1c65f3b2b8392d0ca7c806c559898|totals|Under|56.5": [
    0.5022,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "426658869d8f93e891cad97029725975|h2h|Michigan Wolverines|None": [
    0.2283,
@@ -6898,67 +7617,67 @@
   ],
   "483beae9e865229fff02f961536b181e|spreads|Georgia Bulldogs|-35.5": [
    0.5123,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "483beae9e865229fff02f961536b181e|spreads|Georgia Tech Yellow Jackets|35.5": [
    0.4877,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "483beae9e865229fff02f961536b181e|totals|Over|55.5": [
    0.5067,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "483beae9e865229fff02f961536b181e|totals|Under|55.5": [
    0.4933,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "4a15b4432ef52d1717887e5badfdc0e3|h2h|Duke Blue Devils|None": [
    0.1607,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "4a15b4432ef52d1717887e5badfdc0e3|h2h|Wake Forest Demon Deacons|None": [
    0.8393,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "4a15b4432ef52d1717887e5badfdc0e3|spreads|Duke Blue Devils|14.5": [
    0.5046,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "4a15b4432ef52d1717887e5badfdc0e3|spreads|Wake Forest Demon Deacons|-14.5": [
    0.4954,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "4a15b4432ef52d1717887e5badfdc0e3|totals|Over|55.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "4a15b4432ef52d1717887e5badfdc0e3|totals|Under|55.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|h2h|Army Black Knights|None": [
    0.6447,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|h2h|Rice Owls|None": [
    0.3553,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|spreads|Army Black Knights|-4.5": [
    0.5011,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|spreads|Army Black Knights|-5.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|spreads|Rice Owls|4.5": [
    0.4989,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|spreads|Rice Owls|5.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|totals|Over|45.0": [
    0.5045,
@@ -6966,7 +7685,7 @@
   ],
   "559227d3ba70769111dd09490258af44|totals|Over|45.5": [
    0.4989,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|totals|Over|46.5": [
    0.4878,
@@ -6978,7 +7697,7 @@
   ],
   "559227d3ba70769111dd09490258af44|totals|Under|45.5": [
    0.5011,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "559227d3ba70769111dd09490258af44|totals|Under|46.5": [
    0.5122,
@@ -7066,15 +7785,15 @@
   ],
   "59c0c40d83de9865c9f8da6344349353|h2h|Fresno State Bulldogs|None": [
    0.55,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "59c0c40d83de9865c9f8da6344349353|h2h|Oregon State Beavers|None": [
    0.45,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "59c0c40d83de9865c9f8da6344349353|spreads|Fresno State Bulldogs|-2.5": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "59c0c40d83de9865c9f8da6344349353|spreads|Fresno State Bulldogs|-3.0": [
    0.4885,
@@ -7082,7 +7801,7 @@
   ],
   "59c0c40d83de9865c9f8da6344349353|spreads|Oregon State Beavers|2.5": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "59c0c40d83de9865c9f8da6344349353|spreads|Oregon State Beavers|3.0": [
    0.5115,
@@ -7090,83 +7809,83 @@
   ],
   "59c0c40d83de9865c9f8da6344349353|totals|Over|58.5": [
    0.51,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "59c0c40d83de9865c9f8da6344349353|totals|Over|59.5": [
    0.4946,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "59c0c40d83de9865c9f8da6344349353|totals|Under|58.5": [
    0.49,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "59c0c40d83de9865c9f8da6344349353|totals|Under|59.5": [
    0.5054,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5b55930ad4bc2fc98ab0d37fa53d7a59|h2h|Detroit Red Wings|None": [
    0.5093,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5b55930ad4bc2fc98ab0d37fa53d7a59|h2h|Nashville Predators|None": [
    0.4907,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5b55930ad4bc2fc98ab0d37fa53d7a59|spreads|Detroit Red Wings|-1.5": [
    0.2926,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5b55930ad4bc2fc98ab0d37fa53d7a59|spreads|Nashville Predators|1.5": [
    0.7074,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5b55930ad4bc2fc98ab0d37fa53d7a59|totals|Over|5.5": [
    0.5463,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5b55930ad4bc2fc98ab0d37fa53d7a59|totals|Under|5.5": [
    0.4537,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5ea0e3ea5944b0ad5169f21c0787b331|h2h|Miami Dolphins|None": [
    0.3194,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "5ea0e3ea5944b0ad5169f21c0787b331|h2h|New York Jets|None": [
    0.6806,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "5ea0e3ea5944b0ad5169f21c0787b331|spreads|Miami Dolphins|5.5": [
-   0.5,
-   1795888834.8062952
+   0.4954,
+   1795894221.4426944
   ],
   "5ea0e3ea5944b0ad5169f21c0787b331|spreads|New York Jets|-5.5": [
-   0.5,
-   1795888834.8062952
+   0.5046,
+   1795894221.4426944
   ],
   "5ea0e3ea5944b0ad5169f21c0787b331|totals|Over|40.0": [
-   0.5023,
-   1795888834.8062952
+   0.5,
+   1795894221.4426944
   ],
   "5ea0e3ea5944b0ad5169f21c0787b331|totals|Under|40.0": [
-   0.4977,
-   1795888834.8062952
+   0.5,
+   1795894221.4426944
   ],
   "5f57756fa0d07d889a7a6727b6f5da2d|h2h|Arkansas State Red Wolves|None": [
    0.6196,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f57756fa0d07d889a7a6727b6f5da2d|h2h|Troy Trojans|None": [
    0.3804,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f57756fa0d07d889a7a6727b6f5da2d|spreads|Arkansas State Red Wolves|-3.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f57756fa0d07d889a7a6727b6f5da2d|spreads|Troy Trojans|3.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f57756fa0d07d889a7a6727b6f5da2d|totals|Over|46.5": [
    0.5045,
@@ -7174,7 +7893,7 @@
   ],
   "5f57756fa0d07d889a7a6727b6f5da2d|totals|Over|47.5": [
    0.4923,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f57756fa0d07d889a7a6727b6f5da2d|totals|Under|46.5": [
    0.4955,
@@ -7182,19 +7901,19 @@
   ],
   "5f57756fa0d07d889a7a6727b6f5da2d|totals|Under|47.5": [
    0.5077,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f74ef6944e660a91381ecf388633c69|h2h|Alabama Crimson Tide|None": [
    0.8462,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f74ef6944e660a91381ecf388633c69|h2h|Auburn Tigers|None": [
    0.1538,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f74ef6944e660a91381ecf388633c69|spreads|Alabama Crimson Tide|-14.0": [
    0.5171,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f74ef6944e660a91381ecf388633c69|spreads|Alabama Crimson Tide|-14.5": [
    0.4885,
@@ -7202,7 +7921,7 @@
   ],
   "5f74ef6944e660a91381ecf388633c69|spreads|Auburn Tigers|14.0": [
    0.4829,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f74ef6944e660a91381ecf388633c69|spreads|Auburn Tigers|14.5": [
    0.5115,
@@ -7218,7 +7937,7 @@
   ],
   "5f74ef6944e660a91381ecf388633c69|totals|Over|51.5": [
    0.5022,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "5f74ef6944e660a91381ecf388633c69|totals|Under|49.5": [
    0.4789,
@@ -7230,39 +7949,39 @@
   ],
   "5f74ef6944e660a91381ecf388633c69|totals|Under|51.5": [
    0.4978,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "60d0c074801985c1062795362a24200e|h2h|Baltimore Ravens|None": [
    0.2753,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "60d0c074801985c1062795362a24200e|h2h|Houston Texans|None": [
    0.7247,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "60d0c074801985c1062795362a24200e|spreads|Baltimore Ravens|6.5": [
    0.4931,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "60d0c074801985c1062795362a24200e|spreads|Houston Texans|-6.5": [
    0.5069,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "60d0c074801985c1062795362a24200e|totals|Over|47.5": [
    0.4977,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "60d0c074801985c1062795362a24200e|totals|Under|47.5": [
    0.5023,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "61a2b3c7f905b33b86e1ea178a885325|h2h|Iowa State Cyclones|None": [
    0.6629,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "61a2b3c7f905b33b86e1ea178a885325|h2h|Kansas State Wildcats|None": [
    0.3371,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "61a2b3c7f905b33b86e1ea178a885325|spreads|Iowa State Cyclones|-4.0": [
    0.5213,
@@ -7274,7 +7993,7 @@
   ],
   "61a2b3c7f905b33b86e1ea178a885325|spreads|Iowa State Cyclones|-5.5": [
    0.5022,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "61a2b3c7f905b33b86e1ea178a885325|spreads|Kansas State Wildcats|4.0": [
    0.4787,
@@ -7286,11 +8005,11 @@
   ],
   "61a2b3c7f905b33b86e1ea178a885325|spreads|Kansas State Wildcats|5.5": [
    0.4978,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "61a2b3c7f905b33b86e1ea178a885325|totals|Over|51.5": [
    0.5044,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "61a2b3c7f905b33b86e1ea178a885325|totals|Over|52.5": [
    0.4924,
@@ -7298,7 +8017,7 @@
   ],
   "61a2b3c7f905b33b86e1ea178a885325|totals|Under|51.5": [
    0.4956,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "61a2b3c7f905b33b86e1ea178a885325|totals|Under|52.5": [
    0.5076,
@@ -7306,43 +8025,43 @@
   ],
   "638cefeed67cdd691e1686e024981563|h2h|Milwaukee Bucks|None": [
    0.19,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "638cefeed67cdd691e1686e024981563|h2h|Oklahoma City Thunder|None": [
    0.81,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "638cefeed67cdd691e1686e024981563|spreads|Milwaukee Bucks|11.5": [
    0.4861,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "638cefeed67cdd691e1686e024981563|spreads|Oklahoma City Thunder|-11.5": [
    0.5139,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "638cefeed67cdd691e1686e024981563|totals|Over|228.5": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "638cefeed67cdd691e1686e024981563|totals|Under|228.5": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6474599b7377102869153e25af140533|h2h|Oregon Ducks|None": [
    0.8228,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6474599b7377102869153e25af140533|h2h|Washington Huskies|None": [
    0.1772,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6474599b7377102869153e25af140533|spreads|Oregon Ducks|-13.5": [
    0.5043,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6474599b7377102869153e25af140533|spreads|Washington Huskies|13.5": [
    0.4957,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6474599b7377102869153e25af140533|totals|Over|50.5": [
    0.5134,
@@ -7350,7 +8069,7 @@
   ],
   "6474599b7377102869153e25af140533|totals|Over|51.5": [
    0.4955,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6474599b7377102869153e25af140533|totals|Under|50.5": [
    0.4866,
@@ -7358,103 +8077,127 @@
   ],
   "6474599b7377102869153e25af140533|totals|Under|51.5": [
    0.5045,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6530923d9380b559b3c0b49b4f770e5f|h2h|Florida International Panthers|None": [
    0.7959,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6530923d9380b559b3c0b49b4f770e5f|h2h|Sam Houston State Bearkats|None": [
    0.2041,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6530923d9380b559b3c0b49b4f770e5f|spreads|Florida International Panthers|-11.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6530923d9380b559b3c0b49b4f770e5f|spreads|Sam Houston State Bearkats|11.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6530923d9380b559b3c0b49b4f770e5f|totals|Over|41.5": [
    0.4911,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6530923d9380b559b3c0b49b4f770e5f|totals|Under|41.5": [
    0.5089,
-   1795893318.2196329
+   1795894221.4426944
+  ],
+  "69a1dbe9de3d3212c3a7a55be5d204ab|h2h|Arizona Cardinals|None": [
+   0.2625,
+   1795894221.4426944
+  ],
+  "69a1dbe9de3d3212c3a7a55be5d204ab|h2h|Washington Commanders|None": [
+   0.7375,
+   1795894221.4426944
+  ],
+  "69a1dbe9de3d3212c3a7a55be5d204ab|spreads|Arizona Cardinals|6.5": [
+   0.4931,
+   1795894221.4426944
+  ],
+  "69a1dbe9de3d3212c3a7a55be5d204ab|spreads|Washington Commanders|-6.5": [
+   0.5069,
+   1795894221.4426944
+  ],
+  "69a1dbe9de3d3212c3a7a55be5d204ab|totals|Over|41.5": [
+   0.5045,
+   1795894221.4426944
+  ],
+  "69a1dbe9de3d3212c3a7a55be5d204ab|totals|Under|41.5": [
+   0.4955,
+   1795894221.4426944
   ],
   "6a05021bdb6bab24b9bb381ffff10f0c|h2h|Atlanta Falcons|None": [
-   0.2646,
-   1795888834.8062952
+   0.266,
+   1795894221.4426944
   ],
   "6a05021bdb6bab24b9bb381ffff10f0c|h2h|Minnesota Vikings|None": [
-   0.7354,
-   1795888834.8062952
+   0.734,
+   1795894221.4426944
   ],
   "6a05021bdb6bab24b9bb381ffff10f0c|spreads|Atlanta Falcons|7.0": [
-   0.5092,
-   1795888834.8062952
+   0.5125,
+   1795894221.4426944
   ],
   "6a05021bdb6bab24b9bb381ffff10f0c|spreads|Minnesota Vikings|-7.0": [
-   0.4908,
-   1795888834.8062952
+   0.4875,
+   1795894221.4426944
   ],
   "6a05021bdb6bab24b9bb381ffff10f0c|totals|Over|41.5": [
    0.5,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "6a05021bdb6bab24b9bb381ffff10f0c|totals|Under|41.5": [
    0.5,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "6a172659dcbd6344e1b89ea63f20786c|h2h|Montr\u00e9al Canadiens|None": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6a172659dcbd6344e1b89ea63f20786c|h2h|Vegas Golden Knights|None": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6a172659dcbd6344e1b89ea63f20786c|spreads|Montr\u00e9al Canadiens|1.5": [
    0.6991,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6a172659dcbd6344e1b89ea63f20786c|spreads|Vegas Golden Knights|-1.5": [
    0.3009,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6a172659dcbd6344e1b89ea63f20786c|totals|Over|6.5": [
    0.4931,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6a172659dcbd6344e1b89ea63f20786c|totals|Under|6.5": [
    0.5069,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|h2h|San Diego State Aztecs|None": [
    0.4166,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|h2h|Washington State Cougars|None": [
    0.5834,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|spreads|San Diego State Aztecs|3.0": [
    0.4931,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|spreads|Washington State Cougars|-3.0": [
    0.5069,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|totals|Over|46.5": [
    0.5065,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "6f8b860fa7f8ce3ef4dd841450840e5f|totals|Under|46.5": [
    0.4935,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "735be3d0a18e8d57cc515971a6735c7d|h2h|Kentucky Wildcats|None": [
    0.4313,
@@ -7482,11 +8225,11 @@
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|h2h|BYU Cougars|None": [
    0.861,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|h2h|Cincinnati Bearcats|None": [
    0.139,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|spreads|BYU Cougars|-16.5": [
    0.5076,
@@ -7494,7 +8237,7 @@
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|spreads|BYU Cougars|-17.0": [
    0.5108,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|spreads|Cincinnati Bearcats|16.5": [
    0.4924,
@@ -7502,11 +8245,11 @@
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|spreads|Cincinnati Bearcats|17.0": [
    0.4892,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|totals|Over|54.5": [
    0.5022,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|totals|Over|55.5": [
    0.4892,
@@ -7514,7 +8257,7 @@
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|totals|Under|54.5": [
    0.4978,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7677bcc8f40717d8275f5fe3b5f5fb0e|totals|Under|55.5": [
    0.5108,
@@ -7522,39 +8265,39 @@
   ],
   "79a04197d6f55ccaf3fbccea1207874b|h2h|Calgary Flames|None": [
    0.3809,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "79a04197d6f55ccaf3fbccea1207874b|h2h|New York Rangers|None": [
    0.6191,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "79a04197d6f55ccaf3fbccea1207874b|spreads|Calgary Flames|1.5": [
    0.6076,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "79a04197d6f55ccaf3fbccea1207874b|spreads|New York Rangers|-1.5": [
    0.3924,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "79a04197d6f55ccaf3fbccea1207874b|totals|Over|5.5": [
    0.5288,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "79a04197d6f55ccaf3fbccea1207874b|totals|Under|5.5": [
    0.4712,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7ce20f289047e13b13c4a6517b10a4c2|h2h|Coastal Carolina Chanticleers|None": [
    0.1352,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7ce20f289047e13b13c4a6517b10a4c2|h2h|James Madison Dukes|None": [
    0.8648,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7ce20f289047e13b13c4a6517b10a4c2|spreads|Coastal Carolina Chanticleers|17.0": [
    0.4875,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7ce20f289047e13b13c4a6517b10a4c2|spreads|Coastal Carolina Chanticleers|17.5": [
    0.506,
@@ -7562,7 +8305,7 @@
   ],
   "7ce20f289047e13b13c4a6517b10a4c2|spreads|James Madison Dukes|-17.0": [
    0.5125,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7ce20f289047e13b13c4a6517b10a4c2|spreads|James Madison Dukes|-17.5": [
    0.494,
@@ -7570,19 +8313,19 @@
   ],
   "7ce20f289047e13b13c4a6517b10a4c2|totals|Over|54.5": [
    0.5045,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7ce20f289047e13b13c4a6517b10a4c2|totals|Under|54.5": [
    0.4955,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7da02c5fd7efe20c2f61f665def9cbef|h2h|Clemson Tigers|None": [
    0.2955,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7da02c5fd7efe20c2f61f665def9cbef|h2h|South Carolina Gamecocks|None": [
    0.7045,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7da02c5fd7efe20c2f61f665def9cbef|spreads|Clemson Tigers|6.5": [
    0.4908,
@@ -7590,7 +8333,7 @@
   ],
   "7da02c5fd7efe20c2f61f665def9cbef|spreads|Clemson Tigers|7.0": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7da02c5fd7efe20c2f61f665def9cbef|spreads|South Carolina Gamecocks|-6.5": [
    0.5092,
@@ -7598,35 +8341,35 @@
   ],
   "7da02c5fd7efe20c2f61f665def9cbef|spreads|South Carolina Gamecocks|-7.0": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7da02c5fd7efe20c2f61f665def9cbef|totals|Over|42.5": [
    0.5043,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7da02c5fd7efe20c2f61f665def9cbef|totals|Under|42.5": [
    0.4957,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7e42ee2b96752d8e1bc6fab8c0ad998f|h2h|North Texas Mean Green|None": [
    0.544,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7e42ee2b96752d8e1bc6fab8c0ad998f|h2h|UAB Blazers|None": [
    0.456,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7e42ee2b96752d8e1bc6fab8c0ad998f|spreads|North Texas Mean Green|-2.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7e42ee2b96752d8e1bc6fab8c0ad998f|spreads|UAB Blazers|2.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7e42ee2b96752d8e1bc6fab8c0ad998f|totals|Over|44.5": [
    0.5043,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7e42ee2b96752d8e1bc6fab8c0ad998f|totals|Over|45.5": [
    0.4903,
@@ -7634,7 +8377,7 @@
   ],
   "7e42ee2b96752d8e1bc6fab8c0ad998f|totals|Under|44.5": [
    0.4957,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7e42ee2b96752d8e1bc6fab8c0ad998f|totals|Under|45.5": [
    0.5097,
@@ -7642,123 +8385,123 @@
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|h2h|Indiana Hoosiers|None": [
    0.9237,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|h2h|Purdue Boilermakers|None": [
    0.0763,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|spreads|Indiana Hoosiers|-23.5": [
    0.4954,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|spreads|Purdue Boilermakers|23.5": [
    0.5046,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|totals|Over|52.5": [
    0.5022,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "7f3768e75aa0ea31e6a30cff6cf631be|totals|Under|52.5": [
    0.4978,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|h2h|Jacksonville Jaguars|None": [
-   0.8757,
-   1795888834.8062952
+   0.8763,
+   1795894221.4426944
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|h2h|Tennessee Titans|None": [
-   0.1243,
-   1795888834.8062952
+   0.1237,
+   1795894221.4426944
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|spreads|Jacksonville Jaguars|-14.0": [
    0.4892,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|spreads|Tennessee Titans|14.0": [
    0.5108,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|totals|Over|48.0": [
-   0.5066,
-   1795888834.8062952
+   0.5054,
+   1795894221.4426944
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|totals|Over|48.5": [
-   0.4864,
-   1795888834.8062952
+   0.4854,
+   1795894221.4426944
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|totals|Under|48.0": [
-   0.4934,
-   1795888834.8062952
+   0.4946,
+   1795894221.4426944
   ],
   "81a8fee5b649a3ad5ad59e9528f2f376|totals|Under|48.5": [
-   0.5136,
-   1795888834.8062952
+   0.5146,
+   1795894221.4426944
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|h2h|Texas State Bobcats|None": [
    0.7045,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|h2h|Utah State Aggies|None": [
    0.2955,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|spreads|Texas State Bobcats|-7.0": [
    0.4954,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|spreads|Texas State Bobcats|-7.5": [
    0.4783,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|spreads|Utah State Aggies|7.0": [
    0.5046,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|spreads|Utah State Aggies|7.5": [
    0.5217,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|totals|Over|52.5": [
    0.5065,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "8e7c8bc1e0c6b7514f811010faaec76d|totals|Under|52.5": [
    0.4935,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "94344b740781b59e4e387c487269635a|h2h|Edmonton Oilers|None": [
    0.5971,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "94344b740781b59e4e387c487269635a|h2h|Seattle Kraken|None": [
    0.4029,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "94344b740781b59e4e387c487269635a|spreads|Edmonton Oilers|-1.5": [
    0.3803,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "94344b740781b59e4e387c487269635a|spreads|Seattle Kraken|1.5": [
    0.6197,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "94344b740781b59e4e387c487269635a|totals|Over|6.5": [
    0.4829,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "94344b740781b59e4e387c487269635a|totals|Under|6.5": [
    0.5171,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a05c295062d5e2b8e9fa633c2797880e|h2h|Brooklyn Nets|None": [
    0.2901,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a05c295062d5e2b8e9fa633c2797880e|h2h|Charlotte Hornets|None": [
    0.7099,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a05c295062d5e2b8e9fa633c2797880e|spreads|Brooklyn Nets|5.5": [
    0.4914,
@@ -7770,7 +8513,7 @@
   ],
   "a05c295062d5e2b8e9fa633c2797880e|spreads|Brooklyn Nets|6.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a05c295062d5e2b8e9fa633c2797880e|spreads|Charlotte Hornets|-5.5": [
    0.5086,
@@ -7782,11 +8525,11 @@
   ],
   "a05c295062d5e2b8e9fa633c2797880e|spreads|Charlotte Hornets|-6.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a05c295062d5e2b8e9fa633c2797880e|totals|Over|212.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a05c295062d5e2b8e9fa633c2797880e|totals|Over|213.5": [
    0.5023,
@@ -7794,7 +8537,7 @@
   ],
   "a05c295062d5e2b8e9fa633c2797880e|totals|Under|212.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a05c295062d5e2b8e9fa633c2797880e|totals|Under|213.5": [
    0.4977,
@@ -7802,11 +8545,11 @@
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|h2h|Liberty Flames|None": [
    0.8697,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|h2h|Missouri State Bears|None": [
    0.1303,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|spreads|Liberty Flames|-17.5": [
    0.5235,
@@ -7814,7 +8557,7 @@
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|spreads|Liberty Flames|-18.5": [
    0.4852,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|spreads|Missouri State Bears|17.5": [
    0.4765,
@@ -7822,7 +8565,7 @@
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|spreads|Missouri State Bears|18.5": [
    0.5148,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|totals|Over|52.5": [
    0.5076,
@@ -7830,7 +8573,7 @@
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|totals|Over|53.5": [
    0.4935,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|totals|Under|52.5": [
    0.4924,
@@ -7838,19 +8581,19 @@
   ],
   "a0fe49c990d1497e1cb34eb9c2b73ef1|totals|Under|53.5": [
    0.5065,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a2ecd43208cb856c8d882906463fdbec|h2h|Nevada Wolf Pack|None": [
    0.365,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a2ecd43208cb856c8d882906463fdbec|h2h|UNLV Rebels|None": [
    0.635,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a2ecd43208cb856c8d882906463fdbec|spreads|Nevada Wolf Pack|4.5": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a2ecd43208cb856c8d882906463fdbec|spreads|Nevada Wolf Pack|5.5": [
    0.5092,
@@ -7858,7 +8601,7 @@
   ],
   "a2ecd43208cb856c8d882906463fdbec|spreads|UNLV Rebels|-4.5": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a2ecd43208cb856c8d882906463fdbec|spreads|UNLV Rebels|-5.5": [
    0.4908,
@@ -7866,11 +8609,11 @@
   ],
   "a2ecd43208cb856c8d882906463fdbec|totals|Over|44.5": [
    0.4933,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a2ecd43208cb856c8d882906463fdbec|totals|Under|44.5": [
    0.5067,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a35f041e96e693eba5737ef05a57c4db|h2h|NC State Wolfpack|None": [
    0.3427,
@@ -7906,23 +8649,23 @@
   ],
   "a57feac04a5d9404de66cd40c004fa51|h2h|Maryland Terrapins|None": [
    0.2791,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a57feac04a5d9404de66cd40c004fa51|h2h|Penn State Nittany Lions|None": [
    0.7209,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a57feac04a5d9404de66cd40c004fa51|spreads|Maryland Terrapins|7.5": [
    0.5138,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a57feac04a5d9404de66cd40c004fa51|spreads|Penn State Nittany Lions|-7.5": [
    0.4862,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a57feac04a5d9404de66cd40c004fa51|totals|Over|47.5": [
    0.5067,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a57feac04a5d9404de66cd40c004fa51|totals|Over|48.5": [
    0.4978,
@@ -7930,7 +8673,7 @@
   ],
   "a57feac04a5d9404de66cd40c004fa51|totals|Under|47.5": [
    0.4933,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a57feac04a5d9404de66cd40c004fa51|totals|Under|48.5": [
    0.5022,
@@ -7938,39 +8681,39 @@
   ],
   "a61934112cd5b5c35c2887f1365af5ec|h2h|California Golden Bears|None": [
    0.2444,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a61934112cd5b5c35c2887f1365af5ec|h2h|Pittsburgh Panthers|None": [
    0.7556,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a61934112cd5b5c35c2887f1365af5ec|spreads|California Golden Bears|9.5": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a61934112cd5b5c35c2887f1365af5ec|spreads|Pittsburgh Panthers|-9.5": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a61934112cd5b5c35c2887f1365af5ec|totals|Over|47.5": [
    0.4933,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a61934112cd5b5c35c2887f1365af5ec|totals|Under|47.5": [
    0.5067,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|h2h|Old Dominion Monarchs|None": [
    0.6405,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|h2h|Southern Mississippi Golden Eagles|None": [
    0.3595,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|spreads|Old Dominion Monarchs|-4.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|spreads|Old Dominion Monarchs|-5.5": [
    0.5022,
@@ -7978,7 +8721,7 @@
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|spreads|Southern Mississippi Golden Eagles|4.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|spreads|Southern Mississippi Golden Eagles|5.5": [
    0.4978,
@@ -7986,7 +8729,7 @@
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|totals|Over|48.5": [
    0.5011,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|totals|Over|49.5": [
    0.4856,
@@ -7994,7 +8737,7 @@
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|totals|Under|48.5": [
    0.4989,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "a89bafbbfbc300c0005e20bfb7acfb90|totals|Under|49.5": [
    0.5144,
@@ -8002,15 +8745,15 @@
   ],
   "ab91c66dfce2e452eb546cde1cf61879|h2h|UCLA Bruins|None": [
    0.3553,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "ab91c66dfce2e452eb546cde1cf61879|h2h|USC Trojans|None": [
    0.6447,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "ab91c66dfce2e452eb546cde1cf61879|spreads|UCLA Bruins|4.5": [
    0.4862,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "ab91c66dfce2e452eb546cde1cf61879|spreads|UCLA Bruins|5.5": [
    0.5115,
@@ -8018,7 +8761,7 @@
   ],
   "ab91c66dfce2e452eb546cde1cf61879|spreads|USC Trojans|-4.5": [
    0.5138,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "ab91c66dfce2e452eb546cde1cf61879|spreads|USC Trojans|-5.5": [
    0.4885,
@@ -8026,7 +8769,7 @@
   ],
   "ab91c66dfce2e452eb546cde1cf61879|totals|Over|45.5": [
    0.5156,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "ab91c66dfce2e452eb546cde1cf61879|totals|Over|46.5": [
    0.4967,
@@ -8034,7 +8777,7 @@
   ],
   "ab91c66dfce2e452eb546cde1cf61879|totals|Under|45.5": [
    0.4844,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "ab91c66dfce2e452eb546cde1cf61879|totals|Under|46.5": [
    0.5033,
@@ -8042,35 +8785,35 @@
   ],
   "b23cbb8c5378e792e7ac624fec34b7f5|h2h|Colorado Avalanche|None": [
    0.6929,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b23cbb8c5378e792e7ac624fec34b7f5|h2h|San Jose Sharks|None": [
    0.3071,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b23cbb8c5378e792e7ac624fec34b7f5|spreads|Colorado Avalanche|-1.5": [
    0.4784,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b23cbb8c5378e792e7ac624fec34b7f5|spreads|San Jose Sharks|1.5": [
    0.5216,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b23cbb8c5378e792e7ac624fec34b7f5|totals|Over|6.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b23cbb8c5378e792e7ac624fec34b7f5|totals|Under|6.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b34efc2b710eb260f25df93e02c86a0e|h2h|Bowling Green Falcons|None": [
    0.6084,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b34efc2b710eb260f25df93e02c86a0e|h2h|UMass Minutemen|None": [
    0.3916,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b34efc2b710eb260f25df93e02c86a0e|spreads|Bowling Green Falcons|-3.0": [
    0.5217,
@@ -8078,7 +8821,7 @@
   ],
   "b34efc2b710eb260f25df93e02c86a0e|spreads|Bowling Green Falcons|-3.5": [
    0.4931,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b34efc2b710eb260f25df93e02c86a0e|spreads|UMass Minutemen|3.0": [
    0.4783,
@@ -8086,31 +8829,31 @@
   ],
   "b34efc2b710eb260f25df93e02c86a0e|spreads|UMass Minutemen|3.5": [
    0.5069,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b34efc2b710eb260f25df93e02c86a0e|totals|Over|41.0": [
    0.5045,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b34efc2b710eb260f25df93e02c86a0e|totals|Over|41.5": [
    0.4826,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b34efc2b710eb260f25df93e02c86a0e|totals|Under|41.0": [
    0.4955,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b34efc2b710eb260f25df93e02c86a0e|totals|Under|41.5": [
    0.5174,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b59311f602e67a25e81604f9b895a8b1|h2h|Marshall Thundering Herd|None": [
    0.7053,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b59311f602e67a25e81604f9b895a8b1|h2h|UL Monroe Warhawks|None": [
    0.2947,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b59311f602e67a25e81604f9b895a8b1|spreads|Marshall Thundering Herd|-6.0": [
    0.5076,
@@ -8122,7 +8865,7 @@
   ],
   "b59311f602e67a25e81604f9b895a8b1|spreads|Marshall Thundering Herd|-7.0": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b59311f602e67a25e81604f9b895a8b1|spreads|UL Monroe Warhawks|6.0": [
    0.4924,
@@ -8134,39 +8877,39 @@
   ],
   "b59311f602e67a25e81604f9b895a8b1|spreads|UL Monroe Warhawks|7.0": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b59311f602e67a25e81604f9b895a8b1|totals|Over|51.5": [
    0.4957,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b59311f602e67a25e81604f9b895a8b1|totals|Under|51.5": [
    0.5043,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b593db6702ca42144f478008ba894214|h2h|Anaheim Ducks|None": [
    0.4332,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b593db6702ca42144f478008ba894214|h2h|Los Angeles Kings|None": [
    0.5668,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b593db6702ca42144f478008ba894214|spreads|Anaheim Ducks|1.5": [
    0.6537,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b593db6702ca42144f478008ba894214|spreads|Los Angeles Kings|-1.5": [
    0.3463,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b593db6702ca42144f478008ba894214|totals|Over|6.5": [
    0.4862,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "b593db6702ca42144f478008ba894214|totals|Under|6.5": [
    0.5138,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "bdf272babe96ca5f2c4ad03eea790eb2|h2h|Charlotte 49ers|None": [
    0.1431,
@@ -8202,11 +8945,11 @@
   ],
   "be399d75e553dc20697cf8f734b0f233|h2h|Delaware Blue Hens|None": [
    0.5834,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "be399d75e553dc20697cf8f734b0f233|h2h|Jacksonville State Gamecocks|None": [
    0.4166,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "be399d75e553dc20697cf8f734b0f233|spreads|Delaware Blue Hens|-2.5": [
    0.5178,
@@ -8214,7 +8957,7 @@
   ],
   "be399d75e553dc20697cf8f734b0f233|spreads|Delaware Blue Hens|-3.0": [
    0.5046,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "be399d75e553dc20697cf8f734b0f233|spreads|Jacksonville State Gamecocks|2.5": [
    0.4822,
@@ -8222,7 +8965,7 @@
   ],
   "be399d75e553dc20697cf8f734b0f233|spreads|Jacksonville State Gamecocks|3.0": [
    0.4954,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "be399d75e553dc20697cf8f734b0f233|totals|Over|57.5": [
    0.5108,
@@ -8230,7 +8973,7 @@
   ],
   "be399d75e553dc20697cf8f734b0f233|totals|Over|58.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "be399d75e553dc20697cf8f734b0f233|totals|Under|57.5": [
    0.4892,
@@ -8238,31 +8981,31 @@
   ],
   "be399d75e553dc20697cf8f734b0f233|totals|Under|58.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "bf095bfbd7595f50c6a6062add4655f6|h2h|Hawaii Rainbow Warriors|None": [
    0.8175,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "bf095bfbd7595f50c6a6062add4655f6|h2h|Sacramento State Hornets|None": [
    0.1825,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "bf095bfbd7595f50c6a6062add4655f6|spreads|Hawaii Rainbow Warriors|-13.5": [
    0.5046,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "bf095bfbd7595f50c6a6062add4655f6|spreads|Sacramento State Hornets|13.5": [
    0.4954,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "bf095bfbd7595f50c6a6062add4655f6|totals|Over|39.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "bf095bfbd7595f50c6a6062add4655f6|totals|Under|39.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c074c1d28d172e0eb521dbb9d530462f|h2h|Ball State Cardinals|None": [
    0.3748,
@@ -8290,47 +9033,47 @@
   ],
   "c424e58ad3ce3e391a33c0495aa52690|h2h|Georgia State Panthers|None": [
    0.3663,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c424e58ad3ce3e391a33c0495aa52690|h2h|Louisiana Ragin Cajuns|None": [
    0.6337,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c424e58ad3ce3e391a33c0495aa52690|spreads|Georgia State Panthers|4.5": [
    0.4977,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c424e58ad3ce3e391a33c0495aa52690|spreads|Louisiana Ragin Cajuns|-4.5": [
    0.5023,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c424e58ad3ce3e391a33c0495aa52690|totals|Over|55.5": [
    0.4911,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c424e58ad3ce3e391a33c0495aa52690|totals|Under|55.5": [
    0.5089,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|h2h|Houston Rockets|None": [
    0.8096,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|h2h|Philadelphia 76ers|None": [
    0.1904,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|spreads|Houston Rockets|-12.5": [
    0.5116,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|spreads|Philadelphia 76ers|12.5": [
    0.4884,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Over|219.5": [
    0.5085,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Over|221.5": [
    0.4809,
@@ -8338,7 +9081,7 @@
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Under|219.5": [
    0.4915,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c4b53c6aebbd7b81fd821526ad9503e8|totals|Under|221.5": [
    0.5191,
@@ -8369,68 +9112,68 @@
    1795884318.793359
   ],
   "c64ceba13ede564e8658693e3171e7f9|h2h|Los Angeles Chargers|None": [
-   0.4114,
-   1795888834.8062952
+   0.4147,
+   1795894221.4426944
   ],
   "c64ceba13ede564e8658693e3171e7f9|h2h|New England Patriots|None": [
-   0.5886,
-   1795888834.8062952
+   0.5853,
+   1795894221.4426944
   ],
   "c64ceba13ede564e8658693e3171e7f9|spreads|Los Angeles Chargers|3.0": [
-   0.5108,
-   1795888834.8062952
+   0.5112,
+   1795894221.4426944
   ],
   "c64ceba13ede564e8658693e3171e7f9|spreads|New England Patriots|-3.0": [
-   0.4892,
-   1795888834.8062952
+   0.4888,
+   1795894221.4426944
   ],
   "c64ceba13ede564e8658693e3171e7f9|totals|Over|35.0": [
    0.5,
    1795888834.8062952
   ],
   "c64ceba13ede564e8658693e3171e7f9|totals|Over|35.5": [
-   0.4787,
-   1795888834.8062952
+   0.5045,
+   1795894221.4426944
   ],
   "c64ceba13ede564e8658693e3171e7f9|totals|Under|35.0": [
    0.5,
    1795888834.8062952
   ],
   "c64ceba13ede564e8658693e3171e7f9|totals|Under|35.5": [
-   0.5213,
-   1795888834.8062952
+   0.4955,
+   1795894221.4426944
   ],
   "c7d8345f0df3b99a79c00eefada5673a|h2h|Dallas Stars|None": [
    0.581,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c7d8345f0df3b99a79c00eefada5673a|h2h|Utah Mammoth|None": [
    0.419,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c7d8345f0df3b99a79c00eefada5673a|spreads|Dallas Stars|-1.5": [
    0.3554,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c7d8345f0df3b99a79c00eefada5673a|spreads|Utah Mammoth|1.5": [
    0.6446,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c7d8345f0df3b99a79c00eefada5673a|totals|Over|5.5": [
    0.5432,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c7d8345f0df3b99a79c00eefada5673a|totals|Over|6.0": [
    0.4954,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c7d8345f0df3b99a79c00eefada5673a|totals|Under|5.5": [
    0.4568,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c7d8345f0df3b99a79c00eefada5673a|totals|Under|6.0": [
    0.5046,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "c8b7cbe64e2914e579ab55c34db57da2|h2h|Arkansas Razorbacks|None": [
    0.1637,
@@ -8458,11 +9201,11 @@
   ],
   "caa1c061c2ace9568a038a36abf48a25|h2h|Florida Panthers|None": [
    0.4884,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "caa1c061c2ace9568a038a36abf48a25|h2h|Tampa Bay Lightning|None": [
    0.5116,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "caa1c061c2ace9568a038a36abf48a25|spreads|Florida Panthers|-1.5": [
    0.2932,
@@ -8470,11 +9213,11 @@
   ],
   "caa1c061c2ace9568a038a36abf48a25|spreads|Florida Panthers|1.5": [
    0.703,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "caa1c061c2ace9568a038a36abf48a25|spreads|Tampa Bay Lightning|-1.5": [
    0.297,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "caa1c061c2ace9568a038a36abf48a25|spreads|Tampa Bay Lightning|1.5": [
    0.7068,
@@ -8482,27 +9225,59 @@
   ],
   "caa1c061c2ace9568a038a36abf48a25|totals|Over|6.5": [
    0.4556,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "caa1c061c2ace9568a038a36abf48a25|totals|Under|6.5": [
    0.5444,
-   1795893318.2196329
+   1795894221.4426944
+  ],
+  "d68dced0b26726890b9c79bd19a5ffe5|h2h|San Francisco 49ers|None": [
+   0.4697,
+   1795894221.4426944
+  ],
+  "d68dced0b26726890b9c79bd19a5ffe5|h2h|Seattle Seahawks|None": [
+   0.5303,
+   1795894221.4426944
+  ],
+  "d68dced0b26726890b9c79bd19a5ffe5|spreads|San Francisco 49ers|1.0": [
+   0.4829,
+   1795894221.4426944
+  ],
+  "d68dced0b26726890b9c79bd19a5ffe5|spreads|San Francisco 49ers|1.5": [
+   0.5022,
+   1795894221.4426944
+  ],
+  "d68dced0b26726890b9c79bd19a5ffe5|spreads|Seattle Seahawks|-1.0": [
+   0.5171,
+   1795894221.4426944
+  ],
+  "d68dced0b26726890b9c79bd19a5ffe5|spreads|Seattle Seahawks|-1.5": [
+   0.4978,
+   1795894221.4426944
+  ],
+  "d68dced0b26726890b9c79bd19a5ffe5|totals|Over|42.0": [
+   0.5023,
+   1795894221.4426944
+  ],
+  "d68dced0b26726890b9c79bd19a5ffe5|totals|Under|42.0": [
+   0.4977,
+   1795894221.4426944
   ],
   "e52a03fb10019b305f480dbb4b76f824|h2h|Carolina Hurricanes|None": [
    0.7017,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e52a03fb10019b305f480dbb4b76f824|h2h|Ottawa Senators|None": [
    0.2983,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e52a03fb10019b305f480dbb4b76f824|spreads|Carolina Hurricanes|-1.5": [
    0.4875,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e52a03fb10019b305f480dbb4b76f824|spreads|Ottawa Senators|1.5": [
    0.5125,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e52a03fb10019b305f480dbb4b76f824|totals|Over|6.0": [
    0.5267,
@@ -8510,7 +9285,7 @@
   ],
   "e52a03fb10019b305f480dbb4b76f824|totals|Over|6.5": [
    0.4697,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e52a03fb10019b305f480dbb4b76f824|totals|Under|6.0": [
    0.4733,
@@ -8518,35 +9293,35 @@
   ],
   "e52a03fb10019b305f480dbb4b76f824|totals|Under|6.5": [
    0.5303,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|h2h|SMU Mustangs|None": [
    0.7256,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|h2h|Stanford Cardinal|None": [
    0.2744,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|spreads|SMU Mustangs|-7.0": [
    0.5108,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|spreads|SMU Mustangs|-7.5": [
    0.4885,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|spreads|Stanford Cardinal|7.0": [
    0.4892,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|spreads|Stanford Cardinal|7.5": [
    0.5115,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|totals|Over|59.5": [
    0.5065,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|totals|Over|60.5": [
    0.5074,
@@ -8554,7 +9329,7 @@
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|totals|Under|59.5": [
    0.4935,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e55fde0bfbebc4cfd4ccc010b0e858b4|totals|Under|60.5": [
    0.4926,
@@ -8562,23 +9337,23 @@
   ],
   "e82b8ac931ff74f03744aa4ae6072a51|h2h|Colorado Buffaloes|None": [
    0.542,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e82b8ac931ff74f03744aa4ae6072a51|h2h|UCF Knights|None": [
    0.458,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e82b8ac931ff74f03744aa4ae6072a51|spreads|Colorado Buffaloes|-2.5": [
    0.5046,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e82b8ac931ff74f03744aa4ae6072a51|spreads|UCF Knights|2.5": [
    0.4954,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e82b8ac931ff74f03744aa4ae6072a51|totals|Over|45.5": [
    0.5011,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e82b8ac931ff74f03744aa4ae6072a51|totals|Over|46.5": [
    0.4989,
@@ -8594,7 +9369,7 @@
   ],
   "e82b8ac931ff74f03744aa4ae6072a51|totals|Under|45.5": [
    0.4989,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "e82b8ac931ff74f03744aa4ae6072a51|totals|Under|46.5": [
    0.5011,
@@ -8610,19 +9385,19 @@
   ],
   "e9da808e36e1b7475698a57465ad4519|h2h|Indianapolis Colts|None": [
    0.3043,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "e9da808e36e1b7475698a57465ad4519|h2h|New York Giants|None": [
    0.6957,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "e9da808e36e1b7475698a57465ad4519|spreads|Indianapolis Colts|5.5": [
    0.5092,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "e9da808e36e1b7475698a57465ad4519|spreads|New York Giants|-5.5": [
    0.4908,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "e9da808e36e1b7475698a57465ad4519|totals|Over|41.5": [
    0.4957,
@@ -8630,7 +9405,7 @@
   ],
   "e9da808e36e1b7475698a57465ad4519|totals|Over|42.0": [
    0.4932,
-   1795888834.8062952
+   1795894221.4426944
   ],
   "e9da808e36e1b7475698a57465ad4519|totals|Under|41.5": [
    0.5043,
@@ -8638,15 +9413,31 @@
   ],
   "e9da808e36e1b7475698a57465ad4519|totals|Under|42.0": [
    0.5068,
-   1795888834.8062952
+   1795894221.4426944
+  ],
+  "eaa993c3d62d6b5aeb6142cdd7862fd5|h2h|Cleveland Browns|None": [
+   0.6719,
+   1795894221.4426944
+  ],
+  "eaa993c3d62d6b5aeb6142cdd7862fd5|h2h|Las Vegas Raiders|None": [
+   0.3281,
+   1795894221.4426944
+  ],
+  "eaa993c3d62d6b5aeb6142cdd7862fd5|spreads|Cleveland Browns|-4.5": [
+   0.5046,
+   1795894221.4426944
+  ],
+  "eaa993c3d62d6b5aeb6142cdd7862fd5|spreads|Las Vegas Raiders|4.5": [
+   0.4954,
+   1795894221.4426944
   ],
   "eb0172d64d648f5f0697ee382c039564|h2h|Northern Illinois Huskies|None": [
    0.6573,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "eb0172d64d648f5f0697ee382c039564|h2h|UTEP Miners|None": [
    0.3427,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "eb0172d64d648f5f0697ee382c039564|spreads|Northern Illinois Huskies|-4.5": [
    0.4957,
@@ -8654,7 +9445,7 @@
   ],
   "eb0172d64d648f5f0697ee382c039564|spreads|Northern Illinois Huskies|-5.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "eb0172d64d648f5f0697ee382c039564|spreads|UTEP Miners|4.5": [
    0.5043,
@@ -8662,7 +9453,7 @@
   ],
   "eb0172d64d648f5f0697ee382c039564|spreads|UTEP Miners|5.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "eb0172d64d648f5f0697ee382c039564|totals|Over|50.5": [
    0.5032,
@@ -8670,7 +9461,7 @@
   ],
   "eb0172d64d648f5f0697ee382c039564|totals|Over|51.5": [
    0.4933,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "eb0172d64d648f5f0697ee382c039564|totals|Under|50.5": [
    0.4968,
@@ -8678,7 +9469,7 @@
   ],
   "eb0172d64d648f5f0697ee382c039564|totals|Under|51.5": [
    0.5067,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f670302d6ba6369545091e20bac24107|h2h|Boston College Eagles|None": [
    0.0603,
@@ -8714,15 +9505,15 @@
   ],
   "f6a2121d820ed6135db2f9ea131c3115|h2h|Virginia Cavaliers|None": [
    0.4414,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f6a2121d820ed6135db2f9ea131c3115|h2h|Virginia Tech Hokies|None": [
    0.5586,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f6a2121d820ed6135db2f9ea131c3115|spreads|Virginia Cavaliers|2.5": [
    0.4817,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f6a2121d820ed6135db2f9ea131c3115|spreads|Virginia Cavaliers|3.0": [
    0.5068,
@@ -8730,7 +9521,7 @@
   ],
   "f6a2121d820ed6135db2f9ea131c3115|spreads|Virginia Tech Hokies|-2.5": [
    0.5183,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f6a2121d820ed6135db2f9ea131c3115|spreads|Virginia Tech Hokies|-3.0": [
    0.4932,
@@ -8738,83 +9529,83 @@
   ],
   "f6a2121d820ed6135db2f9ea131c3115|totals|Over|50.5": [
    0.5005,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f6a2121d820ed6135db2f9ea131c3115|totals|Under|50.5": [
    0.4995,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f77049eaeb5b3c0945c4bc2790dda6e6|h2h|Missouri Tigers|None": [
    0.507,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f77049eaeb5b3c0945c4bc2790dda6e6|h2h|Oklahoma Sooners|None": [
    0.493,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f77049eaeb5b3c0945c4bc2790dda6e6|spreads|Missouri Tigers|-1.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f77049eaeb5b3c0945c4bc2790dda6e6|spreads|Missouri Tigers|-1.5": [
    0.4817,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f77049eaeb5b3c0945c4bc2790dda6e6|spreads|Oklahoma Sooners|1.0": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f77049eaeb5b3c0945c4bc2790dda6e6|spreads|Oklahoma Sooners|1.5": [
    0.5183,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f77049eaeb5b3c0945c4bc2790dda6e6|totals|Over|41.5": [
    0.5122,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f77049eaeb5b3c0945c4bc2790dda6e6|totals|Under|41.5": [
    0.4878,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f7d3ae7a8fe2438cef7d7d7bc67e31db|h2h|Cincinnati Bengals|None": [
-   0.8122,
-   1795888834.8062952
+   0.8084,
+   1795894221.4426944
   ],
   "f7d3ae7a8fe2438cef7d7d7bc67e31db|h2h|New Orleans Saints|None": [
-   0.1878,
-   1795888834.8062952
+   0.1916,
+   1795894221.4426944
   ],
   "f7d3ae7a8fe2438cef7d7d7bc67e31db|spreads|Cincinnati Bengals|-10.0": [
    0.4853,
    1795878024.6018376
   ],
   "f7d3ae7a8fe2438cef7d7d7bc67e31db|spreads|Cincinnati Bengals|-9.5": [
-   0.5093,
-   1795888834.8062952
+   0.5085,
+   1795894221.4426944
   ],
   "f7d3ae7a8fe2438cef7d7d7bc67e31db|spreads|New Orleans Saints|10.0": [
    0.5147,
    1795878024.6018376
   ],
   "f7d3ae7a8fe2438cef7d7d7bc67e31db|spreads|New Orleans Saints|9.5": [
-   0.4907,
-   1795888834.8062952
+   0.4915,
+   1795894221.4426944
   ],
   "f7d3ae7a8fe2438cef7d7d7bc67e31db|totals|Over|48.5": [
-   0.4989,
-   1795888834.8062952
+   0.4984,
+   1795894221.4426944
   ],
   "f7d3ae7a8fe2438cef7d7d7bc67e31db|totals|Under|48.5": [
-   0.5011,
-   1795888834.8062952
+   0.5016,
+   1795894221.4426944
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|h2h|Arizona State Sun Devils|None": [
    0.2753,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|h2h|Arizona Wildcats|None": [
    0.7247,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|spreads|Arizona State Sun Devils|8.5": [
    0.5,
@@ -8822,7 +9613,7 @@
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|spreads|Arizona State Sun Devils|9.5": [
    0.5092,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|spreads|Arizona Wildcats|-8.5": [
    0.5,
@@ -8830,50 +9621,50 @@
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|spreads|Arizona Wildcats|-9.5": [
    0.4908,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|totals|Over|53.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "f825e4c4d512e1c0a6db6ac7d8bc0326|totals|Under|53.5": [
    0.5,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "fc256824e407a09580ec73661749dc2e|h2h|Boise State Broncos|None": [
    0.9085,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "fc256824e407a09580ec73661749dc2e|h2h|Colorado State Rams|None": [
    0.0915,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "fc256824e407a09580ec73661749dc2e|spreads|Boise State Broncos|-21.0": [
    0.5146,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "fc256824e407a09580ec73661749dc2e|spreads|Boise State Broncos|-21.5": [
    0.4839,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "fc256824e407a09580ec73661749dc2e|spreads|Colorado State Rams|21.0": [
    0.4854,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "fc256824e407a09580ec73661749dc2e|spreads|Colorado State Rams|21.5": [
    0.5161,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "fc256824e407a09580ec73661749dc2e|totals|Over|76.5": [
    0.5077,
-   1795893318.2196329
+   1795894221.4426944
   ],
   "fc256824e407a09580ec73661749dc2e|totals|Under|76.5": [
    0.4923,
-   1795893318.2196329
+   1795894221.4426944
   ]
  },
- "last_run": 1795893318.2196329,
+ "last_run": 1795894221.4426944,
  "last_vote": {
   "approved": true,
   "label": "Missouri State Bears to win",
@@ -8885,7 +9676,7 @@
    ],
    "The Clock": [
     false,
-    "starts in -0.3h; odds 120 min old (stale: prices may have moved)"
+    "starts in -0.5h; odds 135 min old (stale: prices may have moved)"
    ],
    "The Insider": [
     true,
@@ -8904,13 +9695,17 @@
     "too much of a longshot/favorite"
    ]
   },
-  "when": 1795893318.2196329
+  "when": 1795894221.4426944
  },
  "news": {
   "americanfootball_ncaaf": {
    "items": [
     {
-     "t": 1795890860.0,
+     "t": 1795891745.0,
+     "text": "Rivalry Week live: Top plays and playoff analysis It's the final week of the regular season. Here are the best plays, moments and CFP implications."
+    },
+    {
+     "t": 1795891886.0,
      "text": "Louisville top RB Isaac Brown hurts knee on opening kickoff Louisville running back Isaac Brown, the team's leading rusher, suffered a knee injury on the opening kickoff against Kentucky and did not return to the game."
     },
     {
@@ -8918,12 +9713,8 @@
      "text": "Tracking Ohio State WR Jeremiah Smith's record-setting 2026 season Ohio State's superstar receiver has made breaking records a weekly occurrence this fall."
     },
     {
-     "t": 1795890782.0,
+     "t": 1795892653.0,
      "text": "Jeremiah Smith sets Ohio State record with 18th touchdown Jeremiah Smith broke Terry Glenn's Ohio State season record with his 18th touchdown reception during the second quarter against Michigan."
-    },
-    {
-     "t": 1795888534.0,
-     "text": "Rivalry Week live: Top plays and playoff analysis It's the final week of the regular season. Here are the best plays, moments and CFP implications."
     },
     {
      "t": 1795886730.0,
@@ -8954,7 +9745,7 @@
      "text": "Michigan, Ohio State exchange words pregame Michigan, Ohio State exchange words pregame "
     },
     {
-     "t": 1795880451.0,
+     "t": 1795893468.0,
      "text": "Sources: UCLA QB Ty Dieffenbach likely available vs. USC UCLA QB Ty Dieffenbach, who was carted off the field last week, is expected to be available and will be a game-time decision against USC, sources told ESPN."
     },
     {
@@ -9110,10 +9901,22 @@
      "text": "Nebraska Cornhuskers vs. Iowa Hawkeyes: Full Highlights Nebraska Cornhuskers vs. Iowa Hawkeyes: Full Highlights"
     }
    ],
-   "t": 1795891519.8341374
+   "t": 1795894222.9295661
   },
   "americanfootball_nfl": {
    "items": [
+    {
+     "t": 1795893774.0,
+     "text": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers Panthers outside linebacker Patrick Jones II has been ruled out for Monday's game against the Bucs because of an ankle injury."
+    },
+    {
+     "t": 1795892561.0,
+     "text": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint The Falcons have released Tua Tagovailoa, ending the veteran quarterback's time in Atlanta after less than nine months."
+    },
+    {
+     "t": 1795892087.0,
+     "text": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury The injuries to the Rams' tight end room continue, with Davis Allen heading to IR after injuring his ankle and Tyler Higbee dealing with a pulmonary contusion."
+    },
     {
      "t": 1795888052.0,
      "text": "Josh Johnson to start for the Cardinals Joshua Weinfuss details Arizona's preparation this week with Johnson stepping in at QB following Carson Beck's injury."
@@ -9301,21 +10104,9 @@
     {
      "t": 1795788607.0,
      "text": "Fantasy buzz: Joe Milton, Jahmyr Gibbs served up a fantasy feast on Thanksgiving What a fantasy football feast we saw on Thursday! Adam Rank breaks it all down."
-    },
-    {
-     "t": 1795788741.0,
-     "text": "Need fantasy football trade deadline advice? Join our live Q&A, noon ET ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET."
-    },
-    {
-     "t": 1795780310.0,
-     "text": "Fantasy playbook: Week 12 Shadow Reports, lineup locks and projected scores An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games."
-    },
-    {
-     "t": 1795780004.0,
-     "text": "DraftKings DFS cheat sheet: Best values for Sunday's main slate Build a winning DFS lineup with our DraftKings NFL Week 12 cheat sheet identifying the best stacks and values"
     }
    ],
-   "t": 1795888836.5118525
+   "t": 1795894222.8714979
   },
   "basketball_nba": {
    "items": [
@@ -9520,7 +10311,7 @@
      "text": "Why Walker Kessler is the X factor for Luka Doncic and the Lakers this season Doncic's first request when he became a Laker? Get an 'A-list' big man. It took a year, but Kessler is that man in Los Angeles."
     }
    ],
-   "t": 1795891519.9146645
+   "t": 1795894223.107972
   },
   "icehockey_nhl": {
    "items": [
@@ -30052,18 +30843,18 @@
    ]
   },
   "americanfootball_nfl": {
-   "fetched": 1795878918.2671092,
+   "fetched": 1795894222.6815352,
    "games": [
     {
      "away_team": "Atlanta Falcons",
      "bookmakers": [
       {
        "key": "draftkings",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30077,7 +30868,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30093,7 +30884,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30112,11 +30903,11 @@
       },
       {
        "key": "fanduel",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:14Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30130,7 +30921,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30146,7 +30937,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30165,11 +30956,11 @@
       },
       {
        "key": "betrivers",
-       "last_update": "2026-11-28T15:15:04Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30183,7 +30974,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30199,7 +30990,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30218,11 +31009,11 @@
       },
       {
        "key": "lowvig",
-       "last_update": "2026-11-28T15:14:32Z",
+       "last_update": "2026-11-28T19:29:48Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30236,7 +31027,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30252,7 +31043,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30271,11 +31062,11 @@
       },
       {
        "key": "betonlineag",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30289,7 +31080,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30305,7 +31096,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30324,11 +31115,11 @@
       },
       {
        "key": "betmgm",
-       "last_update": "2026-11-28T15:14:31Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30342,7 +31133,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30358,17 +31149,17 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 41.5,
-           "price": -108
+           "price": -110
           },
           {
            "name": "Under",
            "point": 41.5,
-           "price": -110
+           "price": -108
           }
          ]
         }
@@ -30377,11 +31168,11 @@
       },
       {
        "key": "espnbet",
-       "last_update": "2026-11-28T15:15:02Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30395,23 +31186,23 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
-           "point": 7.0,
-           "price": -115
+           "point": 6.5,
+           "price": -105
           },
           {
            "name": "Minnesota Vikings",
-           "point": -7.0,
-           "price": -105
+           "point": -6.5,
+           "price": -115
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30430,11 +31221,11 @@
       },
       {
        "key": "bovada",
-       "last_update": "2026-11-28T15:14:06Z",
+       "last_update": "2026-11-28T19:28:27Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
@@ -30448,23 +31239,23 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
-           "point": 7.0,
-           "price": -115
+           "point": 6.5,
+           "price": -105
           },
           {
            "name": "Minnesota Vikings",
-           "point": -7.0,
-           "price": -105
+           "point": -6.5,
+           "price": -115
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30483,41 +31274,41 @@
       },
       {
        "key": "pinnacle",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:13Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
-           "price": 265
+           "price": 263
           },
           {
            "name": "Minnesota Vikings",
-           "price": -319
+           "price": -317
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Atlanta Falcons",
            "point": 7.0,
-           "price": -110
+           "price": -112
           },
           {
            "name": "Minnesota Vikings",
            "point": -7.0,
-           "price": -102
+           "price": -101
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30546,25 +31337,25 @@
      "bookmakers": [
       {
        "key": "draftkings",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
-           "price": 268
+           "price": 260
           },
           {
            "name": "Houston Texans",
-           "price": -335
+           "price": -323
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30580,7 +31371,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30599,11 +31390,11 @@
       },
       {
        "key": "fanduel",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:14Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30617,7 +31408,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30633,7 +31424,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30652,11 +31443,11 @@
       },
       {
        "key": "betrivers",
-       "last_update": "2026-11-28T15:15:04Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30670,7 +31461,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30686,7 +31477,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30705,11 +31496,11 @@
       },
       {
        "key": "lowvig",
-       "last_update": "2026-11-28T15:14:32Z",
+       "last_update": "2026-11-28T19:29:48Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30723,7 +31514,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30739,7 +31530,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30758,11 +31549,11 @@
       },
       {
        "key": "betonlineag",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30776,7 +31567,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30792,7 +31583,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30811,11 +31602,11 @@
       },
       {
        "key": "betmgm",
-       "last_update": "2026-11-28T15:14:31Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30829,7 +31620,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30845,7 +31636,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30864,11 +31655,11 @@
       },
       {
        "key": "espnbet",
-       "last_update": "2026-11-28T15:15:02Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30882,7 +31673,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30898,7 +31689,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30917,11 +31708,11 @@
       },
       {
        "key": "pinnacle",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:13Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30935,7 +31726,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30951,7 +31742,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Over",
@@ -30970,11 +31761,11 @@
       },
       {
        "key": "bovada",
-       "last_update": "2026-11-28T15:14:06Z",
+       "last_update": "2026-11-28T19:28:27Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -30988,7 +31779,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Baltimore Ravens",
@@ -31004,7 +31795,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31033,41 +31824,41 @@
      "bookmakers": [
       {
        "key": "draftkings",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
-           "price": -551
+           "price": -539
           },
           {
            "name": "New Orleans Saints",
-           "price": 418
+           "price": 411
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
            "point": -9.5,
-           "price": -115
+           "price": -110
           },
           {
            "name": "New Orleans Saints",
            "point": 9.5,
-           "price": -105
+           "price": -109
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31086,51 +31877,51 @@
       },
       {
        "key": "fanduel",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:14Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
-           "price": -620
+           "price": -590
           },
           {
            "name": "New Orleans Saints",
-           "price": 460
+           "price": 440
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
            "point": -9.5,
-           "price": -120
+           "price": -115
           },
           {
            "name": "New Orleans Saints",
            "point": 9.5,
-           "price": 100
+           "price": -105
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 48.5,
-           "price": -112
+           "price": -108
           },
           {
            "name": "Under",
            "point": 48.5,
-           "price": -108
+           "price": -112
           }
          ]
         }
@@ -31139,11 +31930,11 @@
       },
       {
        "key": "betrivers",
-       "last_update": "2026-11-28T15:15:04Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
@@ -31157,33 +31948,33 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
            "point": -10.0,
-           "price": -108
+           "price": -106
           },
           {
            "name": "New Orleans Saints",
            "point": 10.0,
-           "price": -113
+           "price": -115
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 49.0,
-           "price": -108
+           "point": 48.5,
+           "price": -113
           },
           {
            "name": "Under",
-           "point": 49.0,
-           "price": -113
+           "point": 48.5,
+           "price": -108
           }
          ]
         }
@@ -31192,11 +31983,11 @@
       },
       {
        "key": "lowvig",
-       "last_update": "2026-11-28T15:14:32Z",
+       "last_update": "2026-11-28T19:29:48Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
@@ -31210,7 +32001,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
@@ -31226,7 +32017,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31245,11 +32036,11 @@
       },
       {
        "key": "betonlineag",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
@@ -31263,7 +32054,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
@@ -31279,7 +32070,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31298,11 +32089,11 @@
       },
       {
        "key": "betmgm",
-       "last_update": "2026-11-28T15:14:31Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
@@ -31316,23 +32107,23 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
-           "point": -10.0,
-           "price": -105
+           "point": -9.5,
+           "price": -112
           },
           {
            "name": "New Orleans Saints",
-           "point": 10.0,
-           "price": -112
+           "point": 9.5,
+           "price": -105
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31351,41 +32142,41 @@
       },
       {
        "key": "espnbet",
-       "last_update": "2026-11-28T15:15:02Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
-           "price": -650
+           "price": -600
           },
           {
            "name": "New Orleans Saints",
-           "price": 425
+           "price": 400
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
-           "point": -9.5,
-           "price": -110
+           "point": -8.5,
+           "price": -115
           },
           {
            "name": "New Orleans Saints",
-           "point": 9.5,
-           "price": -110
+           "point": 8.5,
+           "price": -105
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31404,41 +32195,41 @@
       },
       {
        "key": "bovada",
-       "last_update": "2026-11-28T15:14:06Z",
+       "last_update": "2026-11-28T19:28:27Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
-           "price": -550
+           "price": -540
           },
           {
            "name": "New Orleans Saints",
-           "price": 410
+           "price": 400
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
-           "point": -9.5,
+           "point": -9.0,
            "price": -112
           },
           {
            "name": "New Orleans Saints",
-           "point": 9.5,
+           "point": 9.0,
            "price": -108
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31457,51 +32248,51 @@
       },
       {
        "key": "pinnacle",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:13Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
-           "price": -537
+           "price": -521
           },
           {
            "name": "New Orleans Saints",
-           "price": 413
+           "price": 403
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Cincinnati Bengals",
            "point": -10.5,
-           "price": 111
+           "price": 116
           },
           {
            "name": "New Orleans Saints",
            "point": 10.5,
-           "price": -125
+           "price": -131
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 49.0,
-           "price": 102
+           "price": 103
           },
           {
            "name": "Under",
            "point": 49.0,
-           "price": -117
+           "price": -118
           }
          ]
         }
@@ -31520,25 +32311,25 @@
      "bookmakers": [
       {
        "key": "draftkings",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
-           "price": 221
+           "price": 218
           },
           {
            "name": "New York Giants",
-           "price": -267
+           "price": -263
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31554,7 +32345,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31573,11 +32364,11 @@
       },
       {
        "key": "fanduel",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:14Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31591,7 +32382,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31607,7 +32398,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31626,11 +32417,11 @@
       },
       {
        "key": "betrivers",
-       "last_update": "2026-11-28T15:15:04Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31644,33 +32435,33 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
            "point": 5.0,
-           "price": -110
+           "price": -109
           },
           {
            "name": "New York Giants",
            "point": -5.0,
-           "price": -112
+           "price": -113
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 41.5,
-           "price": -107
+           "point": 40.5,
+           "price": -122
           },
           {
            "name": "Under",
-           "point": 41.5,
-           "price": -115
+           "point": 40.5,
+           "price": -108
           }
          ]
         }
@@ -31679,11 +32470,11 @@
       },
       {
        "key": "lowvig",
-       "last_update": "2026-11-28T15:14:32Z",
+       "last_update": "2026-11-28T19:29:48Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31697,7 +32488,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31713,7 +32504,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31732,11 +32523,11 @@
       },
       {
        "key": "betonlineag",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31750,7 +32541,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31766,7 +32557,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31785,11 +32576,11 @@
       },
       {
        "key": "betmgm",
-       "last_update": "2026-11-28T15:14:31Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31803,7 +32594,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31819,7 +32610,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31838,11 +32629,11 @@
       },
       {
        "key": "espnbet",
-       "last_update": "2026-11-28T15:15:02Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31856,7 +32647,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31872,7 +32663,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31891,11 +32682,11 @@
       },
       {
        "key": "pinnacle",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:13Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31909,7 +32700,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31925,7 +32716,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Over",
@@ -31944,11 +32735,11 @@
       },
       {
        "key": "bovada",
-       "last_update": "2026-11-28T15:14:06Z",
+       "last_update": "2026-11-28T19:28:27Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31962,7 +32753,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Indianapolis Colts",
@@ -31978,7 +32769,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32007,25 +32798,25 @@
      "bookmakers": [
       {
        "key": "draftkings",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
-           "price": -930
+           "price": -960
           },
           {
            "name": "Tennessee Titans",
-           "price": 630
+           "price": 640
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32041,7 +32832,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32060,25 +32851,25 @@
       },
       {
        "key": "fanduel",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:14Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
-           "price": -1100
+           "price": -1000
           },
           {
            "name": "Tennessee Titans",
-           "price": 700
+           "price": 660
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32094,7 +32885,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32113,11 +32904,11 @@
       },
       {
        "key": "betrivers",
-       "last_update": "2026-11-28T15:15:04Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32131,7 +32922,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32147,7 +32938,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32166,11 +32957,11 @@
       },
       {
        "key": "betonlineag",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32184,7 +32975,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32200,7 +32991,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32219,11 +33010,11 @@
       },
       {
        "key": "lowvig",
-       "last_update": "2026-11-28T15:14:32Z",
+       "last_update": "2026-11-28T19:29:48Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32237,7 +33028,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32253,7 +33044,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32272,11 +33063,11 @@
       },
       {
        "key": "betmgm",
-       "last_update": "2026-11-28T15:14:31Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32290,7 +33081,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32306,7 +33097,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32316,7 +33107,7 @@
           {
            "name": "Under",
            "point": 48.0,
-           "price": -105
+           "price": -108
           }
          ]
         }
@@ -32325,11 +33116,11 @@
       },
       {
        "key": "espnbet",
-       "last_update": "2026-11-28T15:15:02Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32343,7 +33134,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32359,7 +33150,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32378,11 +33169,11 @@
       },
       {
        "key": "bovada",
-       "last_update": "2026-11-28T15:14:06Z",
+       "last_update": "2026-11-28T19:28:27Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32396,7 +33187,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
@@ -32412,7 +33203,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32431,41 +33222,41 @@
       },
       {
        "key": "pinnacle",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:13Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
-           "price": -996
+           "price": -1004
           },
           {
            "name": "Tennessee Titans",
-           "price": 675
+           "price": 679
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Jacksonville Jaguars",
            "point": -14.5,
-           "price": 111
+           "price": 110
           },
           {
            "name": "Tennessee Titans",
            "point": 14.5,
-           "price": -125
+           "price": -123
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32475,7 +33266,7 @@
           {
            "name": "Under",
            "point": 48.5,
-           "price": -113
+           "price": -114
           }
          ]
         }
@@ -32494,11 +33285,11 @@
      "bookmakers": [
       {
        "key": "draftkings",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32512,7 +33303,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32528,7 +33319,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32547,11 +33338,11 @@
       },
       {
        "key": "fanduel",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:14Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32565,7 +33356,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32581,7 +33372,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32600,15 +33391,15 @@
       },
       {
        "key": "betrivers",
-       "last_update": "2026-11-28T15:15:04Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
-           "price": 195
+           "price": 190
           },
           {
            "name": "New York Jets",
@@ -32618,7 +33409,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32628,23 +33419,23 @@
           {
            "name": "New York Jets",
            "point": -5.0,
-           "price": -110
+           "price": -109
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 40.5,
-           "price": -108
+           "price": -106
           },
           {
            "name": "Under",
            "point": 40.5,
-           "price": -114
+           "price": -117
           }
          ]
         }
@@ -32653,11 +33444,11 @@
       },
       {
        "key": "lowvig",
-       "last_update": "2026-11-28T15:14:32Z",
+       "last_update": "2026-11-28T19:29:48Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32671,7 +33462,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32687,7 +33478,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32706,11 +33497,11 @@
       },
       {
        "key": "betonlineag",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32724,7 +33515,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32740,7 +33531,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32759,11 +33550,11 @@
       },
       {
        "key": "betmgm",
-       "last_update": "2026-11-28T15:14:31Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32777,7 +33568,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32793,7 +33584,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
@@ -32812,11 +33603,11 @@
       },
       {
        "key": "espnbet",
-       "last_update": "2026-11-28T15:15:02Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32830,7 +33621,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32846,12 +33637,12 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 39.5,
-           "price": -120
+           "price": -115
           },
           {
            "name": "Under",
@@ -32865,11 +33656,11 @@
       },
       {
        "key": "bovada",
-       "last_update": "2026-11-28T15:14:06Z",
+       "last_update": "2026-11-28T19:28:27Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32883,7 +33674,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32899,17 +33690,17 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 40.0,
-           "price": -112
+           "price": -110
           },
           {
            "name": "Under",
            "point": 40.0,
-           "price": -108
+           "price": -110
           }
          ]
         }
@@ -32918,11 +33709,11 @@
       },
       {
        "key": "pinnacle",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:13Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
@@ -32936,33 +33727,33 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Miami Dolphins",
-           "point": 5.0,
-           "price": 101
+           "point": 5.5,
+           "price": -104
           },
           {
            "name": "New York Jets",
-           "point": -5.0,
-           "price": -114
+           "point": -5.5,
+           "price": -108
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 40.0,
-           "price": -108
+           "price": -107
           },
           {
            "name": "Under",
            "point": 40.0,
-           "price": -106
+           "price": -107
           }
          ]
         }
@@ -32981,51 +33772,51 @@
      "bookmakers": [
       {
        "key": "draftkings",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
-           "price": 127
+           "price": 130
           },
           {
            "name": "New England Patriots",
-           "price": -150
+           "price": -154
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
            "point": 3.0,
-           "price": -118
+           "price": -117
           },
           {
            "name": "New England Patriots",
            "point": -3.0,
-           "price": -101
+           "price": -102
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 34.5,
-           "price": -116
+           "point": 35.5,
+           "price": -104
           },
           {
            "name": "Under",
-           "point": 34.5,
-           "price": -103
+           "point": 35.5,
+           "price": -116
           }
          ]
         }
@@ -33034,11 +33825,11 @@
       },
       {
        "key": "fanduel",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:14Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33052,7 +33843,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33068,7 +33859,7 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:14Z",
          "outcomes": [
           {
            "name": "Over",
@@ -33087,51 +33878,51 @@
       },
       {
        "key": "betrivers",
-       "last_update": "2026-11-28T15:15:04Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
-           "price": 120
+           "price": 123
           },
           {
            "name": "New England Patriots",
-           "price": -148
+           "price": -150
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
            "point": 3.0,
-           "price": -118
+           "price": -117
           },
           {
            "name": "New England Patriots",
            "point": -3.0,
-           "price": -104
+           "price": -106
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:04Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 35.5,
-           "price": -108
+           "price": -112
           },
           {
            "name": "Under",
            "point": 35.5,
-           "price": -114
+           "price": -112
           }
          ]
         }
@@ -33140,11 +33931,11 @@
       },
       {
        "key": "lowvig",
-       "last_update": "2026-11-28T15:14:32Z",
+       "last_update": "2026-11-28T19:29:48Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33158,7 +33949,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33174,17 +33965,17 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:32Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 35.0,
-           "price": -107
+           "point": 34.5,
+           "price": -113
           },
           {
            "name": "Under",
-           "point": 35.0,
-           "price": -107
+           "point": 34.5,
+           "price": -102
           }
          ]
         }
@@ -33193,11 +33984,11 @@
       },
       {
        "key": "betonlineag",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33211,7 +34002,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33227,17 +34018,17 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 35.0,
-           "price": -110
+           "point": 34.5,
+           "price": -115
           },
           {
            "name": "Under",
-           "point": 35.0,
-           "price": -110
+           "point": 34.5,
+           "price": -105
           }
          ]
         }
@@ -33246,11 +34037,11 @@
       },
       {
        "key": "betmgm",
-       "last_update": "2026-11-28T15:14:31Z",
+       "last_update": "2026-11-28T19:29:20Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33264,7 +34055,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33280,17 +34071,17 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:31Z",
+         "last_update": "2026-11-28T19:29:20Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 35.0,
-           "price": -110
+           "point": 35.5,
+           "price": -108
           },
           {
            "name": "Under",
-           "point": 35.0,
-           "price": -108
+           "point": 35.5,
+           "price": -110
           }
          ]
         }
@@ -33299,11 +34090,11 @@
       },
       {
        "key": "espnbet",
-       "last_update": "2026-11-28T15:15:02Z",
+       "last_update": "2026-11-28T19:29:47Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33317,7 +34108,7 @@
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
@@ -33333,17 +34124,17 @@
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:02Z",
+         "last_update": "2026-11-28T19:29:47Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 35.5,
-           "price": -105
+           "price": -110
           },
           {
            "name": "Under",
            "point": 35.5,
-           "price": -115
+           "price": -110
           }
          ]
         }
@@ -33352,51 +34143,51 @@
       },
       {
        "key": "bovada",
-       "last_update": "2026-11-28T15:14:06Z",
+       "last_update": "2026-11-28T19:28:27Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
-           "price": 135
+           "price": 132
           },
           {
            "name": "New England Patriots",
-           "price": -160
+           "price": -155
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
            "point": 3.0,
-           "price": -115
+           "price": -117
           },
           {
            "name": "New England Patriots",
            "point": -3.0,
-           "price": -105
+           "price": -103
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:14:06Z",
+         "last_update": "2026-11-28T19:28:27Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 35.0,
-           "price": -110
+           "point": 35.5,
+           "price": -112
           },
           {
            "name": "Under",
-           "point": 35.0,
-           "price": -110
+           "point": 35.5,
+           "price": -108
           }
          ]
         }
@@ -33405,51 +34196,51 @@
       },
       {
        "key": "pinnacle",
-       "last_update": "2026-11-28T15:15:01Z",
+       "last_update": "2026-11-28T19:30:13Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
-           "price": 136
+           "price": 134
           },
           {
            "name": "New England Patriots",
-           "price": -154
+           "price": -152
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Los Angeles Chargers",
            "point": 2.5,
-           "price": 105
+           "price": 104
           },
           {
            "name": "New England Patriots",
            "point": -2.5,
-           "price": -119
+           "price": -117
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-11-28T15:15:01Z",
+         "last_update": "2026-11-28T19:30:13Z",
          "outcomes": [
           {
            "name": "Over",
            "point": 35.5,
-           "price": 102
+           "price": -109
           },
           {
            "name": "Under",
            "point": 35.5,
-           "price": -117
+           "price": -105
           }
          ]
         }
@@ -33460,6 +34251,1467 @@
      "commence_time": "2026-11-29T21:05:00Z",
      "home_team": "Los Angeles Chargers",
      "id": "c64ceba13ede564e8658693e3171e7f9",
+     "sport_key": "americanfootball_nfl",
+     "sport_title": "NFL"
+    },
+    {
+     "away_team": "Washington Commanders",
+     "bookmakers": [
+      {
+       "key": "draftkings",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 278
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -346
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 6.5,
+           "price": -102
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -6.5,
+           "price": -118
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -111
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -108
+          }
+         ]
+        }
+       ],
+       "title": "DraftKings"
+      },
+      {
+       "key": "fanduel",
+       "last_update": "2026-11-28T19:30:14Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 270
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -335
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 7.0,
+           "price": -116
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -7.0,
+           "price": -104
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -114
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -106
+          }
+         ]
+        }
+       ],
+       "title": "FanDuel"
+      },
+      {
+       "key": "betrivers",
+       "last_update": "2026-11-28T19:29:47Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 260
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -335
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 6.5,
+           "price": -110
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -6.5,
+           "price": -113
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -108
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -114
+          }
+         ]
+        }
+       ],
+       "title": "BetRivers"
+      },
+      {
+       "key": "lowvig",
+       "last_update": "2026-11-28T19:29:48Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 270
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -335
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 6.5,
+           "price": -105
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -6.5,
+           "price": -105
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -107
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -107
+          }
+         ]
+        }
+       ],
+       "title": "LowVig.ag"
+      },
+      {
+       "key": "betonlineag",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 270
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -335
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 6.5,
+           "price": -110
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -6.5,
+           "price": -110
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -110
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -110
+          }
+         ]
+        }
+       ],
+       "title": "BetOnline.ag"
+      },
+      {
+       "key": "betmgm",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 270
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -325
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 6.5,
+           "price": -105
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -6.5,
+           "price": -115
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -110
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -108
+          }
+         ]
+        }
+       ],
+       "title": "BetMGM"
+      },
+      {
+       "key": "espnbet",
+       "last_update": "2026-11-28T19:29:47Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 270
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -340
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 6.5,
+           "price": -110
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -6.5,
+           "price": -110
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -110
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -110
+          }
+         ]
+        }
+       ],
+       "title": "theScore Bet"
+      },
+      {
+       "key": "bovada",
+       "last_update": "2026-11-28T19:28:27Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 265
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -330
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 6.5,
+           "price": -108
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -6.5,
+           "price": -112
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -112
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -108
+          }
+         ]
+        }
+       ],
+       "title": "Bovada"
+      },
+      {
+       "key": "pinnacle",
+       "last_update": "2026-11-28T19:30:13Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "price": 268
+          },
+          {
+           "name": "Washington Commanders",
+           "price": -323
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "Arizona Cardinals",
+           "point": 6.5,
+           "price": -103
+          },
+          {
+           "name": "Washington Commanders",
+           "point": -6.5,
+           "price": -109
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -109
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": -105
+          }
+         ]
+        }
+       ],
+       "title": "Pinnacle"
+      }
+     ],
+     "commence_time": "2026-11-29T21:25:00Z",
+     "home_team": "Arizona Cardinals",
+     "id": "69a1dbe9de3d3212c3a7a55be5d204ab",
+     "sport_key": "americanfootball_nfl",
+     "sport_title": "NFL"
+    },
+    {
+     "away_team": "Seattle Seahawks",
+     "bookmakers": [
+      {
+       "key": "draftkings",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": 104
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -122
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.5,
+           "price": -111
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.5,
+           "price": -108
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 42.5,
+           "price": -104
+          },
+          {
+           "name": "Under",
+           "point": 42.5,
+           "price": -115
+          }
+         ]
+        }
+       ],
+       "title": "DraftKings"
+      },
+      {
+       "key": "fanduel",
+       "last_update": "2026-11-28T19:30:14Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": 100
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -118
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.5,
+           "price": -115
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.5,
+           "price": -105
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 42.5,
+           "price": -110
+          },
+          {
+           "name": "Under",
+           "point": 42.5,
+           "price": -110
+          }
+         ]
+        }
+       ],
+       "title": "FanDuel"
+      },
+      {
+       "key": "betrivers",
+       "last_update": "2026-11-28T19:29:47Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": -105
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -117
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.0,
+           "price": -110
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.0,
+           "price": -110
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 42.5,
+           "price": -114
+          },
+          {
+           "name": "Under",
+           "point": 42.5,
+           "price": -107
+          }
+         ]
+        }
+       ],
+       "title": "BetRivers"
+      },
+      {
+       "key": "lowvig",
+       "last_update": "2026-11-28T19:29:48Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": 105
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -125
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.0,
+           "price": -102
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.0,
+           "price": -108
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 42.0,
+           "price": -102
+          },
+          {
+           "name": "Under",
+           "point": 42.0,
+           "price": -113
+          }
+         ]
+        }
+       ],
+       "title": "LowVig.ag"
+      },
+      {
+       "key": "betonlineag",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": 105
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -125
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.0,
+           "price": -105
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.0,
+           "price": -115
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 42.0,
+           "price": -105
+          },
+          {
+           "name": "Under",
+           "point": 42.0,
+           "price": -115
+          }
+         ]
+        }
+       ],
+       "title": "BetOnline.ag"
+      },
+      {
+       "key": "betmgm",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": 100
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -120
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.5,
+           "price": -110
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.5,
+           "price": -108
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 42.0,
+           "price": -108
+          },
+          {
+           "name": "Under",
+           "point": 42.0,
+           "price": -110
+          }
+         ]
+        }
+       ],
+       "title": "BetMGM"
+      },
+      {
+       "key": "espnbet",
+       "last_update": "2026-11-28T19:29:47Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": 105
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -125
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.5,
+           "price": -110
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.5,
+           "price": -110
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 41.5,
+           "price": -120
+          },
+          {
+           "name": "Under",
+           "point": 41.5,
+           "price": 100
+          }
+         ]
+        }
+       ],
+       "title": "theScore Bet"
+      },
+      {
+       "key": "bovada",
+       "last_update": "2026-11-28T19:28:27Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": 105
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -125
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.5,
+           "price": -110
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.5,
+           "price": -110
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 42.0,
+           "price": -112
+          },
+          {
+           "name": "Under",
+           "point": 42.0,
+           "price": -108
+          }
+         ]
+        }
+       ],
+       "title": "Bovada"
+      },
+      {
+       "key": "pinnacle",
+       "last_update": "2026-11-28T19:30:13Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "price": 107
+          },
+          {
+           "name": "Seattle Seahawks",
+           "price": -120
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "San Francisco 49ers",
+           "point": 1.0,
+           "price": 101
+          },
+          {
+           "name": "Seattle Seahawks",
+           "point": -1.0,
+           "price": -114
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 42.0,
+           "price": -108
+          },
+          {
+           "name": "Under",
+           "point": 42.0,
+           "price": -106
+          }
+         ]
+        }
+       ],
+       "title": "Pinnacle"
+      }
+     ],
+     "commence_time": "2026-11-29T21:25:00Z",
+     "home_team": "San Francisco 49ers",
+     "id": "d68dced0b26726890b9c79bd19a5ffe5",
+     "sport_key": "americanfootball_nfl",
+     "sport_title": "NFL"
+    },
+    {
+     "away_team": "Las Vegas Raiders",
+     "bookmakers": [
+      {
+       "key": "draftkings",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -237
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 196
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -105
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -114
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 38.5,
+           "price": -114
+          },
+          {
+           "name": "Under",
+           "point": 38.5,
+           "price": -106
+          }
+         ]
+        }
+       ],
+       "title": "DraftKings"
+      },
+      {
+       "key": "fanduel",
+       "last_update": "2026-11-28T19:30:14Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -225
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 188
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -115
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -105
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:30:14Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 39.5,
+           "price": 100
+          },
+          {
+           "name": "Under",
+           "point": 39.5,
+           "price": -120
+          }
+         ]
+        }
+       ],
+       "title": "FanDuel"
+      },
+      {
+       "key": "betrivers",
+       "last_update": "2026-11-28T19:29:47Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -230
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 185
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -112
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -109
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 39.5,
+           "price": -113
+          },
+          {
+           "name": "Under",
+           "point": 39.5,
+           "price": -107
+          }
+         ]
+        }
+       ],
+       "title": "BetRivers"
+      },
+      {
+       "key": "betonlineag",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -235
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 195
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -113
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -107
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 39.0,
+           "price": -110
+          },
+          {
+           "name": "Under",
+           "point": 39.0,
+           "price": -110
+          }
+         ]
+        }
+       ],
+       "title": "BetOnline.ag"
+      },
+      {
+       "key": "lowvig",
+       "last_update": "2026-11-28T19:29:48Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -235
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 195
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -108
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -102
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 39.0,
+           "price": -107
+          },
+          {
+           "name": "Under",
+           "point": 39.0,
+           "price": -107
+          }
+         ]
+        }
+       ],
+       "title": "LowVig.ag"
+      },
+      {
+       "key": "betmgm",
+       "last_update": "2026-11-28T19:29:20Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -235
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 190
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -110
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -108
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:20Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 38.5,
+           "price": -110
+          },
+          {
+           "name": "Under",
+           "point": 38.5,
+           "price": -108
+          }
+         ]
+        }
+       ],
+       "title": "BetMGM"
+      },
+      {
+       "key": "espnbet",
+       "last_update": "2026-11-28T19:29:47Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -225
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 190
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -115
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -105
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:29:47Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 38.5,
+           "price": -115
+          },
+          {
+           "name": "Under",
+           "point": 38.5,
+           "price": -105
+          }
+         ]
+        }
+       ],
+       "title": "theScore Bet"
+      },
+      {
+       "key": "pinnacle",
+       "last_update": "2026-11-28T19:30:13Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -227
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 195
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -108
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -104
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:30:13Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 39.5,
+           "price": 100
+          },
+          {
+           "name": "Under",
+           "point": 39.5,
+           "price": -114
+          }
+         ]
+        }
+       ],
+       "title": "Pinnacle"
+      },
+      {
+       "key": "bovada",
+       "last_update": "2026-11-28T19:28:27Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "price": -230
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "price": 190
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "Cleveland Browns",
+           "point": -4.5,
+           "price": -112
+          },
+          {
+           "name": "Las Vegas Raiders",
+           "point": 4.5,
+           "price": -108
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-11-28T19:28:27Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 39.0,
+           "price": -110
+          },
+          {
+           "name": "Under",
+           "point": 39.0,
+           "price": -110
+          }
+         ]
+        }
+       ],
+       "title": "Bovada"
+      }
+     ],
+     "commence_time": "2026-11-30T01:20:00Z",
+     "home_team": "Cleveland Browns",
+     "id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
      "sport_key": "americanfootball_nfl",
      "sport_title": "NFL"
     }
@@ -43135,8 +45387,8 @@
   "wins": 13
  },
  "schedule": {
-  "americanfootball_ncaaf": 30,
-  "americanfootball_nfl": 9,
+  "americanfootball_ncaaf": 27,
+  "americanfootball_nfl": 10,
   "basketball_nba": 5,
   "icehockey_nhl": 15
  }
