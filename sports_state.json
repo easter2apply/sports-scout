@@ -1,45 +1,6 @@
 {
  "board": [
   {
-   "bet": "Louisville Cardinals to win",
-   "book": "kalshi",
-   "book_name": "Kalshi",
-   "ev": 0.060153643423892955,
-   "fair": 0.19082765581630076,
-   "matchup": "Cardinals @ Tigers",
-   "odds": 17,
-   "ok": true,
-   "sport": "americanfootball_ncaaf",
-   "start": 1798648200.0,
-   "type": "straight",
-   "votes": {
-    "Line Watcher": [
-     true,
-     "fair chance moved +0.4% since last check"
-    ],
-    "The Clock": [
-     true,
-     "starts in 0.7h; odds 0 min old"
-    ],
-    "The Insider": [
-     true,
-     "no fresh injury news on our side"
-    ],
-    "The Sharp": [
-     true,
-     "fair +424 vs Kalshi 17\u00a2: +6.0% value"
-    ],
-    "The Shopper": [
-     false,
-     "9 books priced it; another book pays more"
-    ],
-    "The Skeptic": [
-     false,
-     "too much of a longshot/favorite"
-    ]
-   }
-  },
-  {
    "bet": "Golden State Warriors to win",
    "book": "fanduel",
    "book_name": "FanDuel",
@@ -58,7 +19,7 @@
     ],
     "The Clock": [
      true,
-     "starts in 11.4h; odds 74 min old"
+     "starts in 11.2h; odds 90 min old"
     ],
     "The Insider": [
      true,
@@ -86,18 +47,18 @@
    "fair": 0.19082765581630076,
    "matchup": "Cardinals @ Tigers",
    "odds": 450,
-   "ok": true,
+   "ok": false,
    "sport": "americanfootball_ncaaf",
    "start": 1798648200.0,
    "type": "straight",
    "votes": {
     "Line Watcher": [
      true,
-     "fair chance moved +0.4% since last check"
+     "fair chance moved +0.0% since last check"
     ],
     "The Clock": [
-     true,
-     "starts in 0.7h; odds 0 min old"
+     false,
+     "starts in 0.5h; odds 15 min old"
     ],
     "The Insider": [
      true,
@@ -8287,39 +8248,39 @@
  "fair_hist": {
   "07ccd6d514e65a8a31a3dd41323b6560|h2h|Buffalo Sabres|None": [
    0.3982,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|h2h|Florida Panthers|None": [
    0.6018,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|spreads|Buffalo Sabres|1.5": [
    0.612,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|spreads|Florida Panthers|-1.5": [
    0.388,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|totals|Over|6.5": [
    0.5023,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|totals|Under|6.5": [
    0.4977,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|h2h|Seattle Kraken|None": [
    0.5093,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|h2h|Vancouver Canucks|None": [
    0.4907,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|spreads|Seattle Kraken|-1.5": [
    0.3054,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|spreads|Seattle Kraken|1.5": [
    0.6947,
@@ -8331,23 +8292,23 @@
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|spreads|Vancouver Canucks|1.5": [
    0.6946,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|totals|Over|6.5": [
    0.5,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|totals|Under|6.5": [
    0.5,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2067f17f6f4960ab53cebd83111bac60|h2h|Philadelphia 76ers|None": [
    0.3975,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2067f17f6f4960ab53cebd83111bac60|h2h|Phoenix Suns|None": [
    0.6025,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2067f17f6f4960ab53cebd83111bac60|spreads|Philadelphia 76ers|3.5": [
    0.4875,
@@ -8355,7 +8316,7 @@
   ],
   "2067f17f6f4960ab53cebd83111bac60|spreads|Philadelphia 76ers|4.5": [
    0.5046,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2067f17f6f4960ab53cebd83111bac60|spreads|Phoenix Suns|-3.5": [
    0.5125,
@@ -8363,7 +8324,7 @@
   ],
   "2067f17f6f4960ab53cebd83111bac60|spreads|Phoenix Suns|-4.5": [
    0.4954,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2067f17f6f4960ab53cebd83111bac60|totals|Over|218.5": [
    0.5108,
@@ -8371,7 +8332,7 @@
   ],
   "2067f17f6f4960ab53cebd83111bac60|totals|Over|219.5": [
    0.4989,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2067f17f6f4960ab53cebd83111bac60|totals|Under|218.5": [
    0.4892,
@@ -8379,43 +8340,43 @@
   ],
   "2067f17f6f4960ab53cebd83111bac60|totals|Under|219.5": [
    0.5011,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2e4a59a16f781cbe48729602229c826b|h2h|Kentucky Wildcats|None": [
    0.5262,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2e4a59a16f781cbe48729602229c826b|h2h|Penn State Nittany Lions|None": [
    0.4738,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2e4a59a16f781cbe48729602229c826b|spreads|Kentucky Wildcats|-1.5": [
    0.4966,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2e4a59a16f781cbe48729602229c826b|spreads|Penn State Nittany Lions|1.5": [
    0.5034,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2e4a59a16f781cbe48729602229c826b|totals|Over|43.5": [
    0.4955,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "2e4a59a16f781cbe48729602229c826b|totals|Under|43.5": [
    0.5045,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a1916abebfd93832e2e4509c09135a8|h2h|New York Knicks|None": [
    0.64,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a1916abebfd93832e2e4509c09135a8|h2h|Utah Jazz|None": [
    0.36,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a1916abebfd93832e2e4509c09135a8|spreads|New York Knicks|-4.5": [
    0.5117,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a1916abebfd93832e2e4509c09135a8|spreads|New York Knicks|-5.0": [
    0.5046,
@@ -8427,7 +8388,7 @@
   ],
   "3a1916abebfd93832e2e4509c09135a8|spreads|Utah Jazz|4.5": [
    0.4883,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a1916abebfd93832e2e4509c09135a8|spreads|Utah Jazz|5.0": [
    0.4954,
@@ -8439,19 +8400,19 @@
   ],
   "3a1916abebfd93832e2e4509c09135a8|totals|Over|226.5": [
    0.5,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a1916abebfd93832e2e4509c09135a8|totals|Under|226.5": [
    0.5,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a6f1aa778073678bf480e7ea6a4f2a5|h2h|Miami Hurricanes|None": [
    0.5023,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a6f1aa778073678bf480e7ea6a4f2a5|h2h|Utah Utes|None": [
    0.4977,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "3a6f1aa778073678bf480e7ea6a4f2a5|totals|Over|63.5": [
    0.4955,
@@ -8463,47 +8424,47 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|h2h|SMU Mustangs|None": [
    0.2793,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|h2h|UCLA Bruins|None": [
    0.7207,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|SMU Mustangs|7.5": [
    0.4933,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|UCLA Bruins|-7.5": [
    0.5067,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Over|49.0": [
    0.4978,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Over|49.5": [
    0.4892,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Under|49.0": [
    0.5022,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Under|49.5": [
    0.5108,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|h2h|Toronto Raptors|None": [
    0.7208,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|h2h|Washington Wizards|None": [
    0.2792,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|spreads|Toronto Raptors|-7.5": [
    0.5183,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|spreads|Toronto Raptors|-8.5": [
    0.4946,
@@ -8511,7 +8472,7 @@
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|spreads|Washington Wizards|7.5": [
    0.4817,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|spreads|Washington Wizards|8.5": [
    0.5054,
@@ -8519,7 +8480,7 @@
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|totals|Over|219.5": [
    0.5023,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|totals|Over|220.5": [
    0.5,
@@ -8527,7 +8488,7 @@
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|totals|Under|219.5": [
    0.4977,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|totals|Under|220.5": [
    0.5,
@@ -8535,83 +8496,83 @@
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|h2h|Boston Bruins|None": [
    0.4414,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|h2h|Edmonton Oilers|None": [
    0.5586,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|spreads|Boston Bruins|1.5": [
    0.6613,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|spreads|Edmonton Oilers|-1.5": [
    0.3387,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|totals|Over|6.5": [
    0.474,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|totals|Under|6.5": [
    0.526,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "6fb5560b2b032d7240a494cbc5000df2|h2h|Ole Miss Rebels|None": [
    0.6197,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "6fb5560b2b032d7240a494cbc5000df2|h2h|USC Trojans|None": [
    0.3803,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "6fb5560b2b032d7240a494cbc5000df2|spreads|Ole Miss Rebels|-3.5": [
    0.4887,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "6fb5560b2b032d7240a494cbc5000df2|spreads|USC Trojans|3.5": [
    0.5113,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "6fb5560b2b032d7240a494cbc5000df2|totals|Over|67.5": [
    0.5043,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "6fb5560b2b032d7240a494cbc5000df2|totals|Under|67.5": [
    0.4957,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "74d55d760fa01449a948b2394e5f9b75|h2h|Florida Gators|None": [
    0.5437,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "74d55d760fa01449a948b2394e5f9b75|h2h|Nebraska Cornhuskers|None": [
    0.4563,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "74d55d760fa01449a948b2394e5f9b75|spreads|Florida Gators|-2.5": [
    0.4932,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "74d55d760fa01449a948b2394e5f9b75|spreads|Nebraska Cornhuskers|2.5": [
    0.5068,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "74d55d760fa01449a948b2394e5f9b75|totals|Over|47.5": [
    0.4962,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "74d55d760fa01449a948b2394e5f9b75|totals|Under|47.5": [
    0.5038,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|h2h|Boston Celtics|None": [
    0.8131,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|h2h|Chicago Bulls|None": [
    0.1869,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|spreads|Boston Celtics|-11.5": [
    0.5011,
@@ -8619,7 +8580,7 @@
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|spreads|Boston Celtics|-12.0": [
    0.4977,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|spreads|Chicago Bulls|11.5": [
    0.4989,
@@ -8627,7 +8588,7 @@
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|spreads|Chicago Bulls|12.0": [
    0.5023,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|totals|Over|225.5": [
    0.5023,
@@ -8647,35 +8608,35 @@
   ],
   "82accebb69088402498766087ab25628|h2h|New York Islanders|None": [
    0.426,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "82accebb69088402498766087ab25628|h2h|Washington Capitals|None": [
    0.574,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "82accebb69088402498766087ab25628|spreads|New York Islanders|1.5": [
    0.6537,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "82accebb69088402498766087ab25628|spreads|Washington Capitals|-1.5": [
    0.3463,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "82accebb69088402498766087ab25628|totals|Over|6.0": [
    0.4908,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "82accebb69088402498766087ab25628|totals|Under|6.0": [
    0.5092,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9391e1cfef8d16e9f36568a37301f825|h2h|Golden State Warriors|None": [
    0.2938,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9391e1cfef8d16e9f36568a37301f825|h2h|Houston Rockets|None": [
    0.7062,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9391e1cfef8d16e9f36568a37301f825|spreads|Golden State Warriors|6.5": [
    0.4892,
@@ -8687,7 +8648,7 @@
   ],
   "9391e1cfef8d16e9f36568a37301f825|spreads|Golden State Warriors|7.5": [
    0.5054,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9391e1cfef8d16e9f36568a37301f825|spreads|Houston Rockets|-6.5": [
    0.5108,
@@ -8699,7 +8660,7 @@
   ],
   "9391e1cfef8d16e9f36568a37301f825|spreads|Houston Rockets|-7.5": [
    0.4946,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9391e1cfef8d16e9f36568a37301f825|totals|Over|220.5": [
    0.4918,
@@ -8707,7 +8668,7 @@
   ],
   "9391e1cfef8d16e9f36568a37301f825|totals|Over|221.5": [
    0.4977,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9391e1cfef8d16e9f36568a37301f825|totals|Over|222.5": [
    0.5,
@@ -8719,7 +8680,7 @@
   ],
   "9391e1cfef8d16e9f36568a37301f825|totals|Under|221.5": [
    0.5023,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9391e1cfef8d16e9f36568a37301f825|totals|Under|222.5": [
    0.5,
@@ -8727,31 +8688,31 @@
   ],
   "9a72878e17a23550f37b45ef493181a6|h2h|Detroit Pistons|None": [
    0.7479,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9a72878e17a23550f37b45ef493181a6|h2h|New Orleans Pelicans|None": [
    0.2521,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9a72878e17a23550f37b45ef493181a6|spreads|Detroit Pistons|-9.0": [
    0.4954,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9a72878e17a23550f37b45ef493181a6|spreads|Detroit Pistons|-9.5": [
    0.4848,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9a72878e17a23550f37b45ef493181a6|spreads|New Orleans Pelicans|9.0": [
    0.5046,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9a72878e17a23550f37b45ef493181a6|spreads|New Orleans Pelicans|9.5": [
    0.5152,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9a72878e17a23550f37b45ef493181a6|totals|Over|219.5": [
    0.4977,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9a72878e17a23550f37b45ef493181a6|totals|Over|220.5": [
    0.4831,
@@ -8759,7 +8720,7 @@
   ],
   "9a72878e17a23550f37b45ef493181a6|totals|Under|219.5": [
    0.5023,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "9a72878e17a23550f37b45ef493181a6|totals|Under|220.5": [
    0.5169,
@@ -8767,35 +8728,35 @@
   ],
   "a0fd3f9821500a51ecf57afc386f6547|h2h|Los Angeles Kings|None": [
    0.6177,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "a0fd3f9821500a51ecf57afc386f6547|h2h|Toronto Maple Leafs|None": [
    0.3823,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "a0fd3f9821500a51ecf57afc386f6547|spreads|Los Angeles Kings|-1.5": [
    0.4012,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "a0fd3f9821500a51ecf57afc386f6547|spreads|Toronto Maple Leafs|1.5": [
    0.5988,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "a0fd3f9821500a51ecf57afc386f6547|totals|Over|6.5": [
    0.459,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "a0fd3f9821500a51ecf57afc386f6547|totals|Under|6.5": [
    0.541,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "bf2ce709283431569460ec0071bc947b|h2h|Auburn Tigers|None": [
    0.8092,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "bf2ce709283431569460ec0071bc947b|h2h|Louisville Cardinals|None": [
    0.1908,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "bf2ce709283431569460ec0071bc947b|spreads|Auburn Tigers|-14.0": [
    0.5108,
@@ -8803,7 +8764,7 @@
   ],
   "bf2ce709283431569460ec0071bc947b|spreads|Auburn Tigers|-14.5": [
    0.4908,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "bf2ce709283431569460ec0071bc947b|spreads|Louisville Cardinals|14.0": [
    0.4892,
@@ -8811,7 +8772,7 @@
   ],
   "bf2ce709283431569460ec0071bc947b|spreads|Louisville Cardinals|14.5": [
    0.5092,
-   1798645521.0485003
+   1798646437.4570923
   ],
   "bf2ce709283431569460ec0071bc947b|totals|Over|50.5": [
    0.5045,
@@ -8822,19 +8783,19 @@
    1798644639.909137
   ]
  },
- "last_run": 1798645521.0485003,
+ "last_run": 1798646437.4570923,
  "last_vote": {
   "approved": true,
-  "label": "Louisville Cardinals to win",
-  "sub": "Cardinals @ Tigers \u00b7 Kalshi 17\u00a2",
+  "label": "Golden State Warriors to win",
+  "sub": "Rockets @ Warriors \u00b7 FanDuel +260",
   "votes": {
    "Line Watcher": [
     true,
-    "fair chance moved +0.4% since last check"
+    "fair chance moved +0.0% since last check"
    ],
    "The Clock": [
     true,
-    "starts in 0.7h; odds 0 min old"
+    "starts in 11.2h; odds 90 min old"
    ],
    "The Insider": [
     true,
@@ -8842,22 +8803,34 @@
    ],
    "The Sharp": [
     true,
-    "fair +424 vs Kalshi 17\u00a2: +6.0% value"
+    "fair +240 vs FanDuel 260: +5.8% value"
    ],
    "The Shopper": [
-    false,
-    "9 books priced it; another book pays more"
+    true,
+    "9 books priced it; ours is the best price"
    ],
    "The Skeptic": [
-    false,
-    "too much of a longshot/favorite"
+    true,
+    "edge holds vs the market average too"
    ]
   },
-  "when": 1798645521.0485003
+  "when": 1798646437.4570923
  },
  "news": {
   "americanfootball_ncaaf": {
    "items": [
+    {
+     "t": 1798645690.0,
+     "text": "Notre Dame backup WR Logan Saldate available for CFP despite recent OWI arrest Notre Dame backup receiver Logan Saldate will be available for Friday's CFP quarterfinal vs. Iowa despite his OWI arrest earlier this month."
+    },
+    {
+     "t": 1798644240.0,
+     "text": "Whose U is best? Miami and Utah's respective lore with the hand sign Fans of both schools competing in the Fiesta Bowl throw up the \"U\" hand motion as a show of support, though the two fanbases do the gesture differently."
+    },
+    {
+     "t": 1798644178.0,
+     "text": "Every team's uniforms for the College Football Playoff quarterfinals Utah and Wake Forest's sleek alternate helmets lead the way as teams will don their best looks for the College Football Playoff quarterfinals."
+    },
     {
      "t": 1798642817.0,
      "text": "Tracking the best available players planning to transfer The transfer portal opens soon. We're tracking those that have announced their plans."
@@ -8911,7 +8884,7 @@
      "text": "Northern Arizona hires Arizona State tight ends coach Jason Mohns as head coach Jason Mohns, who has spent the past four seasons under Arizona State coach Kenny Dillingham, has been named Northern Arizona's head football coach."
     },
     {
-     "t": 1798632439.0,
+     "t": 1798644455.0,
      "text": "Utah RB Wayshawn Parker to enter 2027 NFL draft Utah running back Wayshawn Parker will enter the 2027 NFL draft, he announced Tuesday."
     },
     {
@@ -9045,21 +9018,9 @@
     {
      "t": 1798483701.0,
      "text": "NCAA football transfer window extended through Feb. 8 The college football transfer window has been extended from an expected 10 days to a five-week period to comply with the PCSA. The window is Jan. 4 to Feb. 8."
-    },
-    {
-     "t": 1798508975.0,
-     "text": "Sources: USC freshman DE Wafle not with team at Las Vegas Bowl USC star freshman defensive end Luke Wafle is not with the team at the Las Vegas Bowl and intends to enter the transfer portal, sources told ESPN's Pete Thamel on Monday."
-    },
-    {
-     "t": 1798479698.0,
-     "text": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah Michael Irvin delivers inspirational pep talk to Miami before it faces Utah"
-    },
-    {
-     "t": 1798494724.0,
-     "text": "Wake Forest hires Florida QB coach Joe Craddock as offensive coordinator Wake Forest has hired Florida quarterbacks coach Joe Craddock as its new offensive coordinator."
     }
    ],
-   "t": 1798643723.5658493
+   "t": 1798646439.8696635
   },
   "americanfootball_nfl": {
    "items": [
@@ -9269,6 +9230,18 @@
   "basketball_nba": {
    "items": [
     {
+     "t": 1798646120.0,
+     "text": "Malik Beasley sued for $1.7 million over unpaid debt Former NBA player Malik Beasley, who is awaiting sentencing next year after pleading guilty to wire fraud conspiracy, has been sued by a sports finance company over an unpaid debt."
+    },
+    {
+     "t": 1798645232.0,
+     "text": "Why Mad Dog thinks getting AD is 'excellent' for Warriors Why Mad Dog thinks getting AD is 'excellent' for Warriors"
+    },
+    {
+     "t": 1798643928.0,
+     "text": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline."
+    },
+    {
      "t": 1798641670.0,
      "text": "Bobby Marks: CBA prevents Draymond from going back to Warriors this season Bobby Marks: CBA prevents Draymond from going back to Warriors this season "
     },
@@ -9405,10 +9378,6 @@
      "text": "Giddey and Daniels explode in Aussie showdown Dyson Daniels and Josh Giddey go off in their battle in Atlanta, with Daniels posting 18 points and 15 rebounds up against Giddey's 15-11-12 triple-double."
     },
     {
-     "t": 1798641723.0,
-     "text": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline."
-    },
-    {
      "t": 1798599572.0,
      "text": "Kelly Oubre Jr. hits game-winning 3 as Pacers rally past Clippers 120-118 \u2014 Kelly Oubre Jr. hit the winning 3-point shot as the Indiana Pacers used a 40-point fourth quarter to erase a 23-point deficit and beat the Los Angeles Clippers 120-118 on Tuesday night."
     },
@@ -9459,17 +9428,9 @@
     {
      "t": 1798578257.0,
      "text": "2026-27 NBA trade grades: Anthony Davis, Aaron Gordon and more We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn."
-    },
-    {
-     "t": 1798641714.0,
-     "text": "NBA trade grades: Anthony Davis to Warriors, Draymond Green to Wizards Breaking down the stunning blockbuster that sent Anthony Davis to the Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-rounder."
-    },
-    {
-     "t": 1798572924.0,
-     "text": "Anthony Davis-Draymond Green trade leads list of surprising NBA deals The NBA has seen its fair share of shocking trades this century -- the latest being Anthony Davis to the Warriors."
     }
    ],
-   "t": 1798643723.7623267
+   "t": 1798646439.9675732
   },
   "icehockey_nhl": {
    "items": [
@@ -9674,7 +9635,7 @@
      "text": "Doughty, Kempe score as Kings rally to defeat Canucks 3-2 \u2014 Drew Doughty and Adrian Kempe scored third-period goals as the Los Angeles Kings rallied to defeat the Vancouver Canucks 3-2 on Monday."
     }
    ],
-   "t": 1798643723.8778589
+   "t": 1798646440.1905575
   }
  },
  "odds": {
@@ -18670,7 +18631,7 @@
   "wins": 17
  },
  "schedule": {
-  "americanfootball_ncaaf": 6,
+  "americanfootball_ncaaf": 5,
   "basketball_nba": 6,
   "icehockey_nhl": 5
  }
