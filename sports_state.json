@@ -1,6 +1,45 @@
 {
  "board": [
   {
+   "bet": "Baltimore Ravens to win",
+   "book": "fanduel",
+   "book_name": "FanDuel",
+   "ev": 0.14172880350028705,
+   "fair": 0.19351335652547236,
+   "matchup": "Ravens @ Bengals",
+   "odds": 490,
+   "ok": true,
+   "sport": "americanfootball_nfl",
+   "start": 1798766160.0,
+   "type": "straight",
+   "votes": {
+    "Line Watcher": [
+     null,
+     "first look at this line"
+    ],
+    "The Clock": [
+     true,
+     "starts in 29.8h; odds 0 min old"
+    ],
+    "The Insider": [
+     true,
+     "no fresh injury news on our side"
+    ],
+    "The Sharp": [
+     true,
+     "fair +417 vs FanDuel 490: +14.2% value"
+    ],
+    "The Shopper": [
+     true,
+     "9 books priced it; ours is the best price"
+    ],
+    "The Skeptic": [
+     false,
+     "too much of a longshot/favorite"
+    ]
+   }
+  },
+  {
    "bet": "New Orleans Pelicans to win",
    "book": "fanduel",
    "book_name": "FanDuel",
@@ -19,7 +58,7 @@
     ],
     "The Clock": [
      true,
-     "starts in 4.9h; odds 45 min old"
+     "starts in 4.7h; odds 55 min old"
     ],
     "The Insider": [
      true,
@@ -36,6 +75,45 @@
     "The Skeptic": [
      true,
      "edge holds vs the market average too"
+    ]
+   }
+  },
+  {
+   "bet": "Baltimore Ravens to win",
+   "book": "kalshi",
+   "book_name": "Kalshi",
+   "ev": 0.07507420291929057,
+   "fair": 0.19351335652547236,
+   "matchup": "Ravens @ Bengals",
+   "odds": 17,
+   "ok": false,
+   "sport": "americanfootball_nfl",
+   "start": 1798766160.0,
+   "type": "straight",
+   "votes": {
+    "Line Watcher": [
+     null,
+     "first look at this line"
+    ],
+    "The Clock": [
+     true,
+     "starts in 29.8h; odds 0 min old"
+    ],
+    "The Insider": [
+     true,
+     "no fresh injury news on our side"
+    ],
+    "The Sharp": [
+     true,
+     "fair +417 vs Kalshi 17\u00a2: +7.5% value"
+    ],
+    "The Shopper": [
+     false,
+     "9 books priced it; another book pays more"
+    ],
+    "The Skeptic": [
+     false,
+     "too much of a longshot/favorite"
     ]
    }
   },
@@ -58,7 +136,7 @@
     ],
     "The Clock": [
      false,
-     "starts in 23.7h; odds 90 min old (stale: prices may have moved)"
+     "starts in 23.6h; odds 101 min old (stale: prices may have moved)"
     ],
     "The Insider": [
      true,
@@ -2742,9 +2820,9 @@
  "credits": {
   "day": "2026-12-30",
   "month": null,
-  "remaining": 341,
-  "spent_today": 99,
-  "used": 159
+  "remaining": 338,
+  "spent_today": 102,
+  "used": 162
  },
  "errors": [
   {
@@ -5237,7 +5315,7 @@
      "done": false,
      "home": {
       "name": "Auburn Tigers",
-      "score": 45.0
+      "score": 51.0
      },
      "id": "401874427"
     },
@@ -5266,7 +5344,7 @@
      "id": "401874299"
     }
    ],
-   "t": 1798658143.5465727
+   "t": 1798658753.0774672
   },
   "americanfootball_nfl|2026-10-18": {
    "games": [
@@ -8289,39 +8367,39 @@
  "fair_hist": {
   "07ccd6d514e65a8a31a3dd41323b6560|h2h|Buffalo Sabres|None": [
    0.3721,
-   1798658142.4411747
+   1798658752.387297
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|h2h|Florida Panthers|None": [
    0.6279,
-   1798658142.4411747
+   1798658752.387297
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|spreads|Buffalo Sabres|1.5": [
    0.5957,
-   1798658142.4411747
+   1798658752.387297
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|spreads|Florida Panthers|-1.5": [
    0.4043,
-   1798658142.4411747
+   1798658752.387297
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|totals|Over|6.5": [
    0.5046,
-   1798658142.4411747
+   1798658752.387297
   ],
   "07ccd6d514e65a8a31a3dd41323b6560|totals|Under|6.5": [
    0.4954,
-   1798658142.4411747
+   1798658752.387297
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|h2h|Seattle Kraken|None": [
    0.5162,
-   1798658142.4411747
+   1798658752.387297
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|h2h|Vancouver Canucks|None": [
    0.4838,
-   1798658142.4411747
+   1798658752.387297
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|spreads|Seattle Kraken|-1.5": [
    0.3086,
-   1798658142.4411747
+   1798658752.387297
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|spreads|Seattle Kraken|1.5": [
    0.6947,
@@ -8333,27 +8411,27 @@
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|spreads|Vancouver Canucks|1.5": [
    0.6914,
-   1798658142.4411747
+   1798658752.387297
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|totals|Over|6.5": [
    0.5115,
-   1798658142.4411747
+   1798658752.387297
   ],
   "0b27e75fa01799a7ccb12fc471360ca3|totals|Under|6.5": [
    0.4885,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2067f17f6f4960ab53cebd83111bac60|h2h|Philadelphia 76ers|None": [
    0.4225,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2067f17f6f4960ab53cebd83111bac60|h2h|Phoenix Suns|None": [
    0.5775,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2067f17f6f4960ab53cebd83111bac60|spreads|Philadelphia 76ers|3.5": [
    0.5023,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2067f17f6f4960ab53cebd83111bac60|spreads|Philadelphia 76ers|4.5": [
    0.5046,
@@ -8361,7 +8439,7 @@
   ],
   "2067f17f6f4960ab53cebd83111bac60|spreads|Phoenix Suns|-3.5": [
    0.4977,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2067f17f6f4960ab53cebd83111bac60|spreads|Phoenix Suns|-4.5": [
    0.4954,
@@ -8381,7 +8459,7 @@
   ],
   "2067f17f6f4960ab53cebd83111bac60|totals|Over|221.5": [
    0.5108,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2067f17f6f4960ab53cebd83111bac60|totals|Under|218.5": [
    0.4892,
@@ -8397,15 +8475,15 @@
   ],
   "2067f17f6f4960ab53cebd83111bac60|totals|Under|221.5": [
    0.4892,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2e4a59a16f781cbe48729602229c826b|h2h|Kentucky Wildcats|None": [
    0.5668,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2e4a59a16f781cbe48729602229c826b|h2h|Penn State Nittany Lions|None": [
    0.4332,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2e4a59a16f781cbe48729602229c826b|spreads|Kentucky Wildcats|-1.5": [
    0.4966,
@@ -8413,7 +8491,7 @@
   ],
   "2e4a59a16f781cbe48729602229c826b|spreads|Kentucky Wildcats|-2.5": [
    0.5115,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2e4a59a16f781cbe48729602229c826b|spreads|Penn State Nittany Lions|1.5": [
    0.5034,
@@ -8421,7 +8499,7 @@
   ],
   "2e4a59a16f781cbe48729602229c826b|spreads|Penn State Nittany Lions|2.5": [
    0.4885,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2e4a59a16f781cbe48729602229c826b|totals|Over|43.5": [
    0.4955,
@@ -8429,11 +8507,11 @@
   ],
   "2e4a59a16f781cbe48729602229c826b|totals|Over|44.0": [
    0.5022,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2e4a59a16f781cbe48729602229c826b|totals|Over|44.5": [
    0.4892,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2e4a59a16f781cbe48729602229c826b|totals|Under|43.5": [
    0.5045,
@@ -8441,47 +8519,47 @@
   ],
   "2e4a59a16f781cbe48729602229c826b|totals|Under|44.0": [
    0.4978,
-   1798658142.4411747
+   1798658752.387297
   ],
   "2e4a59a16f781cbe48729602229c826b|totals|Under|44.5": [
    0.5108,
-   1798658142.4411747
+   1798658752.387297
   ],
   "302ea8c3354a7e856039f838aeeeaaf9|h2h|Montr\u00e9al Canadiens|None": [
    0.4514,
-   1798658142.4411747
+   1798658752.387297
   ],
   "302ea8c3354a7e856039f838aeeeaaf9|h2h|Tampa Bay Lightning|None": [
    0.5486,
-   1798658142.4411747
+   1798658752.387297
   ],
   "302ea8c3354a7e856039f838aeeeaaf9|spreads|Montr\u00e9al Canadiens|1.5": [
    0.6636,
-   1798658142.4411747
+   1798658752.387297
   ],
   "302ea8c3354a7e856039f838aeeeaaf9|spreads|Tampa Bay Lightning|-1.5": [
    0.3364,
-   1798658142.4411747
+   1798658752.387297
   ],
   "302ea8c3354a7e856039f838aeeeaaf9|totals|Over|5.5": [
    0.5325,
-   1798658142.4411747
+   1798658752.387297
   ],
   "302ea8c3354a7e856039f838aeeeaaf9|totals|Under|5.5": [
    0.4675,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a1916abebfd93832e2e4509c09135a8|h2h|New York Knicks|None": [
    0.6459,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a1916abebfd93832e2e4509c09135a8|h2h|Utah Jazz|None": [
    0.3541,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a1916abebfd93832e2e4509c09135a8|spreads|New York Knicks|-4.5": [
    0.5108,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a1916abebfd93832e2e4509c09135a8|spreads|New York Knicks|-5.0": [
    0.5046,
@@ -8493,7 +8571,7 @@
   ],
   "3a1916abebfd93832e2e4509c09135a8|spreads|Utah Jazz|4.5": [
    0.4892,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a1916abebfd93832e2e4509c09135a8|spreads|Utah Jazz|5.0": [
    0.4954,
@@ -8505,7 +8583,7 @@
   ],
   "3a1916abebfd93832e2e4509c09135a8|totals|Over|225.5": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a1916abebfd93832e2e4509c09135a8|totals|Over|226.5": [
    0.5,
@@ -8513,7 +8591,7 @@
   ],
   "3a1916abebfd93832e2e4509c09135a8|totals|Under|225.5": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a1916abebfd93832e2e4509c09135a8|totals|Under|226.5": [
    0.5,
@@ -8521,11 +8599,11 @@
   ],
   "3a6f1aa778073678bf480e7ea6a4f2a5|h2h|Miami Hurricanes|None": [
    0.5023,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a6f1aa778073678bf480e7ea6a4f2a5|h2h|Utah Utes|None": [
    0.4977,
-   1798658142.4411747
+   1798658752.387297
   ],
   "3a6f1aa778073678bf480e7ea6a4f2a5|totals|Over|63.5": [
    0.4955,
@@ -8537,11 +8615,11 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|h2h|SMU Mustangs|None": [
    0.2793,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|h2h|UCLA Bruins|None": [
    0.7207,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|SMU Mustangs|7.5": [
    0.4933,
@@ -8549,7 +8627,7 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|SMU Mustangs|8.5": [
    0.5065,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|UCLA Bruins|-7.5": [
    0.5067,
@@ -8557,11 +8635,11 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|UCLA Bruins|-8.5": [
    0.4935,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Over|49.0": [
    0.4967,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Over|49.5": [
    0.4892,
@@ -8569,7 +8647,7 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Under|49.0": [
    0.5033,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Under|49.5": [
    0.5108,
@@ -8577,11 +8655,11 @@
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|h2h|Toronto Raptors|None": [
    0.7295,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|h2h|Washington Wizards|None": [
    0.2705,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|spreads|Toronto Raptors|-7.5": [
    0.5183,
@@ -8593,7 +8671,7 @@
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|spreads|Toronto Raptors|-8.5": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|spreads|Washington Wizards|7.5": [
    0.4817,
@@ -8605,11 +8683,11 @@
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|spreads|Washington Wizards|8.5": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|totals|Over|218.0": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|totals|Over|219.5": [
    0.5023,
@@ -8621,7 +8699,7 @@
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|totals|Under|218.0": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "4e10de9a396f152d6bb6b718c7a30d2f|totals|Under|219.5": [
    0.4977,
@@ -8633,107 +8711,107 @@
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|h2h|Boston Bruins|None": [
    0.4376,
-   1798658142.4411747
+   1798658752.387297
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|h2h|Edmonton Oilers|None": [
    0.5624,
-   1798658142.4411747
+   1798658752.387297
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|spreads|Boston Bruins|1.5": [
    0.6587,
-   1798658142.4411747
+   1798658752.387297
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|spreads|Edmonton Oilers|-1.5": [
    0.3413,
-   1798658142.4411747
+   1798658752.387297
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|totals|Over|6.5": [
    0.4762,
-   1798658142.4411747
+   1798658752.387297
   ],
   "52c5f49ae1d74d56519ccc29c09e94ce|totals|Under|6.5": [
    0.5238,
-   1798658142.4411747
+   1798658752.387297
   ],
   "66a76c7f11627c9a53b23b6e705da200|h2h|Ottawa Senators|None": [
    0.6418,
-   1798658142.4411747
+   1798658752.387297
   ],
   "66a76c7f11627c9a53b23b6e705da200|h2h|Pittsburgh Penguins|None": [
    0.3582,
-   1798658142.4411747
+   1798658752.387297
   ],
   "66a76c7f11627c9a53b23b6e705da200|spreads|Ottawa Senators|-1.5": [
    0.4324,
-   1798658142.4411747
+   1798658752.387297
   ],
   "66a76c7f11627c9a53b23b6e705da200|spreads|Pittsburgh Penguins|1.5": [
    0.5676,
-   1798658142.4411747
+   1798658752.387297
   ],
   "66a76c7f11627c9a53b23b6e705da200|totals|Over|6.5": [
    0.4613,
-   1798658142.4411747
+   1798658752.387297
   ],
   "66a76c7f11627c9a53b23b6e705da200|totals|Under|6.5": [
    0.5387,
-   1798658142.4411747
+   1798658752.387297
   ],
   "6fb5560b2b032d7240a494cbc5000df2|h2h|Ole Miss Rebels|None": [
    0.6115,
-   1798658142.4411747
+   1798658752.387297
   ],
   "6fb5560b2b032d7240a494cbc5000df2|h2h|USC Trojans|None": [
    0.3885,
-   1798658142.4411747
+   1798658752.387297
   ],
   "6fb5560b2b032d7240a494cbc5000df2|spreads|Ole Miss Rebels|-3.5": [
    0.4887,
-   1798658142.4411747
+   1798658752.387297
   ],
   "6fb5560b2b032d7240a494cbc5000df2|spreads|USC Trojans|3.5": [
    0.5113,
-   1798658142.4411747
+   1798658752.387297
   ],
   "6fb5560b2b032d7240a494cbc5000df2|totals|Over|67.5": [
    0.5022,
-   1798658142.4411747
+   1798658752.387297
   ],
   "6fb5560b2b032d7240a494cbc5000df2|totals|Under|67.5": [
    0.4978,
-   1798658142.4411747
+   1798658752.387297
   ],
   "74d55d760fa01449a948b2394e5f9b75|h2h|Florida Gators|None": [
    0.5426,
-   1798658142.4411747
+   1798658752.387297
   ],
   "74d55d760fa01449a948b2394e5f9b75|h2h|Nebraska Cornhuskers|None": [
    0.4574,
-   1798658142.4411747
+   1798658752.387297
   ],
   "74d55d760fa01449a948b2394e5f9b75|spreads|Florida Gators|-2.5": [
    0.4932,
-   1798658142.4411747
+   1798658752.387297
   ],
   "74d55d760fa01449a948b2394e5f9b75|spreads|Nebraska Cornhuskers|2.5": [
    0.5068,
-   1798658142.4411747
+   1798658752.387297
   ],
   "74d55d760fa01449a948b2394e5f9b75|totals|Over|47.5": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "74d55d760fa01449a948b2394e5f9b75|totals|Under|47.5": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|h2h|Boston Celtics|None": [
    0.8232,
-   1798658142.4411747
+   1798658752.387297
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|h2h|Chicago Bulls|None": [
    0.1768,
-   1798658142.4411747
+   1798658752.387297
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|spreads|Boston Celtics|-11.5": [
    0.5108,
@@ -8745,7 +8823,7 @@
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|spreads|Boston Celtics|-12.5": [
    0.4892,
-   1798658142.4411747
+   1798658752.387297
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|spreads|Chicago Bulls|11.5": [
    0.4892,
@@ -8757,7 +8835,7 @@
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|spreads|Chicago Bulls|12.5": [
    0.5108,
-   1798658142.4411747
+   1798658752.387297
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|totals|Over|225.5": [
    0.5023,
@@ -8765,7 +8843,7 @@
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|totals|Over|226.5": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|totals|Under|225.5": [
    0.4977,
@@ -8773,87 +8851,87 @@
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|totals|Under|226.5": [
    0.5,
-   1798658142.4411747
+   1798658752.387297
   ],
   "7f574a0b266a333e413928b1db45dea6|h2h|St Louis Blues|None": [
    0.3982,
-   1798658142.4411747
+   1798658752.387297
   ],
   "7f574a0b266a333e413928b1db45dea6|h2h|Vegas Golden Knights|None": [
    0.6018,
-   1798658142.4411747
+   1798658752.387297
   ],
   "7f574a0b266a333e413928b1db45dea6|spreads|St Louis Blues|1.5": [
    0.5912,
-   1798658142.4411747
+   1798658752.387297
   ],
   "7f574a0b266a333e413928b1db45dea6|spreads|Vegas Golden Knights|-1.5": [
    0.4088,
-   1798658142.4411747
+   1798658752.387297
   ],
   "7f574a0b266a333e413928b1db45dea6|totals|Over|6.5": [
    0.4913,
-   1798658142.4411747
+   1798658752.387297
   ],
   "7f574a0b266a333e413928b1db45dea6|totals|Under|6.5": [
    0.5087,
-   1798658142.4411747
+   1798658752.387297
   ],
   "82accebb69088402498766087ab25628|h2h|New York Islanders|None": [
    0.426,
-   1798658142.4411747
+   1798658752.387297
   ],
   "82accebb69088402498766087ab25628|h2h|Washington Capitals|None": [
    0.574,
-   1798658142.4411747
+   1798658752.387297
   ],
   "82accebb69088402498766087ab25628|spreads|New York Islanders|1.5": [
    0.6537,
-   1798658142.4411747
+   1798658752.387297
   ],
   "82accebb69088402498766087ab25628|spreads|Washington Capitals|-1.5": [
    0.3463,
-   1798658142.4411747
+   1798658752.387297
   ],
   "82accebb69088402498766087ab25628|totals|Over|6.0": [
    0.4807,
-   1798658142.4411747
+   1798658752.387297
   ],
   "82accebb69088402498766087ab25628|totals|Under|6.0": [
    0.5193,
-   1798658142.4411747
+   1798658752.387297
   ],
   "91d9b5450820012394d4b3a0bd87590e|h2h|Colorado Avalanche|None": [
    0.5468,
-   1798658142.4411747
+   1798658752.387297
   ],
   "91d9b5450820012394d4b3a0bd87590e|h2h|Utah Mammoth|None": [
    0.4532,
-   1798658142.4411747
+   1798658752.387297
   ],
   "91d9b5450820012394d4b3a0bd87590e|spreads|Colorado Avalanche|-1.5": [
    0.3374,
-   1798658142.4411747
+   1798658752.387297
   ],
   "91d9b5450820012394d4b3a0bd87590e|spreads|Utah Mammoth|1.5": [
    0.6626,
-   1798658142.4411747
+   1798658752.387297
   ],
   "91d9b5450820012394d4b3a0bd87590e|totals|Over|6.5": [
    0.4586,
-   1798658142.4411747
+   1798658752.387297
   ],
   "91d9b5450820012394d4b3a0bd87590e|totals|Under|6.5": [
    0.5414,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9391e1cfef8d16e9f36568a37301f825|h2h|Golden State Warriors|None": [
    0.2723,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9391e1cfef8d16e9f36568a37301f825|h2h|Houston Rockets|None": [
    0.7277,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9391e1cfef8d16e9f36568a37301f825|spreads|Golden State Warriors|6.5": [
    0.4892,
@@ -8869,7 +8947,7 @@
   ],
   "9391e1cfef8d16e9f36568a37301f825|spreads|Golden State Warriors|8.5": [
    0.507,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9391e1cfef8d16e9f36568a37301f825|spreads|Houston Rockets|-6.5": [
    0.5108,
@@ -8885,7 +8963,7 @@
   ],
   "9391e1cfef8d16e9f36568a37301f825|spreads|Houston Rockets|-8.5": [
    0.493,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9391e1cfef8d16e9f36568a37301f825|totals|Over|220.5": [
    0.4918,
@@ -8913,11 +8991,11 @@
   ],
   "9a72878e17a23550f37b45ef493181a6|h2h|Detroit Pistons|None": [
    0.7645,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a72878e17a23550f37b45ef493181a6|h2h|New Orleans Pelicans|None": [
    0.2355,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a72878e17a23550f37b45ef493181a6|spreads|Detroit Pistons|-9.0": [
    0.4977,
@@ -8925,7 +9003,7 @@
   ],
   "9a72878e17a23550f37b45ef493181a6|spreads|Detroit Pistons|-9.5": [
    0.5065,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a72878e17a23550f37b45ef493181a6|spreads|New Orleans Pelicans|9.0": [
    0.5023,
@@ -8933,11 +9011,11 @@
   ],
   "9a72878e17a23550f37b45ef493181a6|spreads|New Orleans Pelicans|9.5": [
    0.4935,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a72878e17a23550f37b45ef493181a6|totals|Over|218.5": [
    0.4892,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a72878e17a23550f37b45ef493181a6|totals|Over|219.5": [
    0.5023,
@@ -8949,7 +9027,7 @@
   ],
   "9a72878e17a23550f37b45ef493181a6|totals|Under|218.5": [
    0.5108,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a72878e17a23550f37b45ef493181a6|totals|Under|219.5": [
    0.4977,
@@ -8961,67 +9039,91 @@
   ],
   "9a7c53c18b811a8aff90aaea0aff9b3f|h2h|Carolina Hurricanes|None": [
    0.7078,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a7c53c18b811a8aff90aaea0aff9b3f|h2h|Detroit Red Wings|None": [
    0.2922,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a7c53c18b811a8aff90aaea0aff9b3f|spreads|Carolina Hurricanes|-1.5": [
    0.4913,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a7c53c18b811a8aff90aaea0aff9b3f|spreads|Detroit Red Wings|1.5": [
    0.5087,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a7c53c18b811a8aff90aaea0aff9b3f|totals|Over|6.5": [
    0.4569,
-   1798658142.4411747
+   1798658752.387297
   ],
   "9a7c53c18b811a8aff90aaea0aff9b3f|totals|Under|6.5": [
    0.5431,
-   1798658142.4411747
+   1798658752.387297
   ],
   "a0fd3f9821500a51ecf57afc386f6547|h2h|Los Angeles Kings|None": [
    0.5884,
-   1798658142.4411747
+   1798658752.387297
   ],
   "a0fd3f9821500a51ecf57afc386f6547|h2h|Toronto Maple Leafs|None": [
    0.4116,
-   1798658142.4411747
+   1798658752.387297
   ],
   "a0fd3f9821500a51ecf57afc386f6547|spreads|Los Angeles Kings|-1.5": [
    0.3836,
-   1798658142.4411747
+   1798658752.387297
   ],
   "a0fd3f9821500a51ecf57afc386f6547|spreads|Toronto Maple Leafs|1.5": [
    0.6164,
-   1798658142.4411747
+   1798658752.387297
   ],
   "a0fd3f9821500a51ecf57afc386f6547|totals|Over|6.5": [
    0.4807,
-   1798658142.4411747
+   1798658752.387297
   ],
   "a0fd3f9821500a51ecf57afc386f6547|totals|Under|6.5": [
    0.5193,
-   1798658142.4411747
+   1798658752.387297
   ],
   "b99000fb6de5782563a48e05c5a88e8c|h2h|Columbus Blue Jackets|None": [
    0.4864,
-   1798658142.4411747
+   1798658752.387297
   ],
   "b99000fb6de5782563a48e05c5a88e8c|h2h|Washington Capitals|None": [
    0.5136,
-   1798658142.4411747
+   1798658752.387297
   ],
   "b99000fb6de5782563a48e05c5a88e8c|totals|Over|6.5": [
    0.5108,
-   1798658142.4411747
+   1798658752.387297
   ],
   "b99000fb6de5782563a48e05c5a88e8c|totals|Under|6.5": [
    0.4892,
-   1798658142.4411747
+   1798658752.387297
+  ],
+  "be268ce293cf4fad1c0c867a3ca4c257|h2h|Baltimore Ravens|None": [
+   0.1935,
+   1798658752.387297
+  ],
+  "be268ce293cf4fad1c0c867a3ca4c257|h2h|Cincinnati Bengals|None": [
+   0.8065,
+   1798658752.387297
+  ],
+  "be268ce293cf4fad1c0c867a3ca4c257|spreads|Baltimore Ravens|10.5": [
+   0.4957,
+   1798658752.387297
+  ],
+  "be268ce293cf4fad1c0c867a3ca4c257|spreads|Cincinnati Bengals|-10.5": [
+   0.5043,
+   1798658752.387297
+  ],
+  "be268ce293cf4fad1c0c867a3ca4c257|totals|Over|51.5": [
+   0.5134,
+   1798658752.387297
+  ],
+  "be268ce293cf4fad1c0c867a3ca4c257|totals|Under|51.5": [
+   0.4866,
+   1798658752.387297
   ],
   "bf2ce709283431569460ec0071bc947b|h2h|Auburn Tigers|None": [
    0.8092,
@@ -9056,19 +9158,19 @@
    1798644639.909137
   ]
  },
- "last_run": 1798658142.4411747,
+ "last_run": 1798658752.387297,
  "last_vote": {
   "approved": true,
-  "label": "New Orleans Pelicans to win",
-  "sub": "Pelicans @ Pistons \u00b7 FanDuel +360",
+  "label": "Baltimore Ravens to win",
+  "sub": "Ravens @ Bengals \u00b7 FanDuel +490",
   "votes": {
    "Line Watcher": [
-    true,
-    "fair chance moved -0.0% since last check"
+    null,
+    "first look at this line"
    ],
    "The Clock": [
     true,
-    "starts in 4.9h; odds 45 min old"
+    "starts in 29.8h; odds 0 min old"
    ],
    "The Insider": [
     true,
@@ -9076,18 +9178,18 @@
    ],
    "The Sharp": [
     true,
-    "fair +325 vs FanDuel 360: +8.3% value"
+    "fair +417 vs FanDuel 490: +14.2% value"
    ],
    "The Shopper": [
     true,
     "9 books priced it; ours is the best price"
    ],
    "The Skeptic": [
-    true,
-    "edge holds vs the market average too"
+    false,
+    "too much of a longshot/favorite"
    ]
   },
-  "when": 1798658142.4411747
+  "when": 1798658752.387297
  },
  "news": {
   "americanfootball_ncaaf": {
@@ -9298,207 +9400,207 @@
   "americanfootball_nfl": {
    "items": [
     {
-     "t": 1796083022.0,
-     "text": "Sources: MRI on Jets star rookie OLB David Bailey's knee comes back fine Jets standout rookie edge rusher David Bailey checked out fine after his MRI on his knee, sources said told ESPN's Adam Schefter and NFL Network's Ian Rapoport."
+     "t": 1798658111.0,
+     "text": "Colts LT Bernhard Raimann won't play again in 2026 due to lingering hip injury Colts left tackle Bernhard Raimann will miss the team's final two games with a hip injury that will require surgery."
     },
     {
-     "t": 1796081939.0,
-     "text": "Mike McCarthy says he's not worried about losing Steelers' locker room Mike McCarthy said he didn't have any concerns about losing the Steelers' locker room in the wake of Aaron Rodgers' explosive allegations."
+     "t": 1798658208.0,
+     "text": "Sirianni declines to say if he's received assurances from Eagles on job status Eagles coach Nick Sirianni on Wednesday declined to say whether he has received assurances about his job security from owner Jeffrey Lurie."
     },
     {
-     "t": 1796082454.0,
-     "text": "Seahawks decide to stick with QB Darnold next week vs. Cowboys The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys."
+     "t": 1798655550.0,
+     "text": "Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17 Falcons RB Bijan Robinson said he will play in Week 17 after missing last week's game with a knee injury."
     },
     {
-     "t": 1796079820.0,
-     "text": "Cardinals to start Kedon Slovis at QB if Carson Beck is out Cardinals quarterback Carson Beck is expected to start Sunday after missing the past two games with back spasms. If Beck can't go, Kedon Slovis would start."
+     "t": 1798648572.0,
+     "text": "Why Mad Dog has more questions about about the Bears than the Lions Why Mad Dog has more questions about about the Bears than the Lions"
     },
     {
-     "t": 1796080347.0,
-     "text": "Vikings waive WR Jauan Jennings, claim WR Cody White The Vikings waived Jauan Jennings on Monday, weeks after he expressed his desire remain with Minnesota after the 49ers tried to reacquire him in a trade."
+     "t": 1798648200.0,
+     "text": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?"
     },
     {
-     "t": 1796081195.0,
-     "text": "Ravens GM Eric DeCosta: 'I have a lot of faith' in coach Jesse Minter Amid the Ravens' seven-game losing streak, general manager Eric DeCosta gave a strong vote of confidence in first-year head coach Jesse Minter."
+     "t": 1798645550.0,
+     "text": "Jordan Rodgers calls for the Giants to sign his brother Aaron Jordan Rodgers calls for the Giants to sign his brother Aaron "
     },
     {
-     "t": 1796077665.0,
-     "text": "Mike LaFleur: If Beck can't go, Slovis will start for Cardinals Mike LaFleur: If Beck can't go, Slovis will start for Cardinals"
+     "t": 1798644343.0,
+     "text": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach Jordan Rodgers: Cowboys should hire Kirby Smart as head coach"
     },
     {
-     "t": 1796077801.0,
-     "text": "49ers optimistic QB Purdy will return to practice this week 49ers quarterback Brock Purdy could return to practice as early as Wednesday this week, Kyle Shanahan said Monday."
+     "t": 1798643292.0,
+     "text": "Does Eli Manning deserve to be in the Hall of Fame? Does Eli Manning deserve to be in the Hall of Fame?"
     },
     {
-     "t": 1796075400.0,
-     "text": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says Zac Taylor said there isn't any concern from his end about whether Joe Burrow will be able to play against the Browns in Cleveland this weekend."
+     "t": 1798640563.0,
+     "text": "Week 17 odds for every game: Bears early favorites over Lions Odds, spreads, totals and FPI predictions for every NFL game in Week 17."
     },
     {
-     "t": 1796075054.0,
-     "text": "Can Shedeur Sanders dissuade Browns from adding another QB this offseason? With Deshaun Watson out for the year, the second-year QB will have a six-game runway to present a convincing body of work to Cleveland's brass."
+     "t": 1798645484.0,
+     "text": "Who's most to blame for Vikings' offensive struggles? Who's most to blame for Vikings' offensive struggles?"
     },
     {
-     "t": 1796068368.0,
-     "text": "Daniel Jones signs with Atlanta Falcons Ian Rapoport details Jones move to the Falcons' practice squad ten days after his release from the Colts."
+     "t": 1798647910.0,
+     "text": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season."
     },
     {
-     "t": 1796068467.0,
-     "text": "Why Schefter considers Daniel Jones to Falcons an interesting move Why Schefter considers Daniel Jones to Falcons an interesting move"
+     "t": 1798646255.0,
+     "text": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a sources told ESPN and NFL Network."
     },
     {
-     "t": 1796070553.0,
-     "text": "Seahawks' Macdonald not ready to make call on QB but says OC Fleury's job safe Seahawks coach Mike Macdonald says he's not ready to make a decision about whether to stick with QB Sam Darnold but he's sure he's not firing OC Brian Fleury."
+     "t": 1798635143.0,
+     "text": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard? The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions."
     },
     {
-     "t": 1796072365.0,
-     "text": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says Browns quarterback Deshaun Watson suffered a fractured left tibial plateau and ligament damage to his knee during Sunday night's loss."
+     "t": 1798633489.0,
+     "text": "Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers) Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry."
     },
     {
-     "t": 1796073030.0,
-     "text": "Broncos defensive line coach Jamar Cain dies at 46 Denver Broncos defensive line coach Jamar Cain has died, the team announced Monday. He was 46 years old."
+     "t": 1798638056.0,
+     "text": "Kirk Cousins' 'critical errors' leave Vikings in tough spot Cousins' bad plays at critical times are causing the Vikings to search for answers as the postseason nears."
     },
     {
-     "t": 1796065272.0,
-     "text": "Texans 'optimistic' DE Anderson will play vs. Steelers Texans coach DeMeco Ryans is \"optimistic\" that All-Pro defensive end Will Anderson Jr. will be available to play against the Steelers."
+     "t": 1798628403.0,
+     "text": "Why the Cowboys' offense isn't as good as you might think Dallas has piled up a lot of offensive stats, but it hasn't come through when needed most."
     },
     {
-     "t": 1796077360.0,
-     "text": "Former Colts QB Daniel Jones signing with Falcons, sources say The Falcons are signing free agent quarterback Daniel Jones, sources told ESPN's Adam Schefter and NFL Network's Ian Rapoport."
+     "t": 1798616116.0,
+     "text": "Will the New York Jets be able to hold onto Enagbare in the NFL offseason? The New York Jets may be out of postseason contention, but Kingsley Enagbare's stock is only going up after a huge performance in a comfortable win over the New England Patriots."
     },
     {
-     "t": 1796074071.0,
-     "text": "Commanders rookie WR Antonio Williams to have surgery on meniscus Commanders rookie wide receiver Antonio Williams is expected to have surgery on his meniscus in his right knee in the coming days."
+     "t": 1798639481.0,
+     "text": "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger."
     },
     {
-     "t": 1796060053.0,
-     "text": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets Dolphins wide receiver Malik Washington tore an ACL in Sunday's 23-12 loss to the Jets, coach Jeff Hafley announced Monday."
+     "t": 1798586750.0,
+     "text": "Cockcroft: Make sure you start DeMarcco Hellams in Week 17 Cockcroft: Make sure you start DeMarcco Hellams in Week 17"
     },
     {
-     "t": 1796059177.0,
-     "text": "Why Field Yates thinks Rhamondre Stevenson just does 'well' for fantasy Why Field Yates thinks Rhamondre Stevenson just does 'well' for fantasy "
+     "t": 1798586601.0,
+     "text": "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals"
     },
     {
-     "t": 1796058308.0,
-     "text": "Field Yates: This season has been too rollercoastery for Ja'Marr Chase Field Yates: This season has been too rollercoastery for Ja'Marr Chase"
+     "t": 1798586103.0,
+     "text": "Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17 Why Cockcroft is encouraging fantasy managers to take the Raiders' defense in Week 17"
     },
     {
-     "t": 1796057278.0,
-     "text": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos"
+     "t": 1798591523.0,
+     "text": "Chiefs second-year DE Ashton Gillotte records two sacks, forced fumble vs. 49ers If Kansas City wants to continue leaning on its defense in the playoffs, Ashton Gillotte will need to continue his stellar play."
     },
     {
-     "t": 1796058000.0,
-     "text": "Has Josh Allen been worth a high fantasy draft pick this season? Has Josh Allen been worth a high fantasy draft pick this season?"
+     "t": 1798631553.0,
+     "text": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition."
     },
     {
-     "t": 1796055911.0,
-     "text": "NFL Week 13 odds for every game: Nine road teams favored Odds, spreads, totals and FPI predictions for every NFL game in Week 13."
+     "t": 1798609800.0,
+     "text": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury Bears coach Ben Johnson, addressing the actions of Packers linebacker Zaire Franklin that led to running back Kyle Monangai's knee injury on Christmas Day, said Tuesday, \"When I turned on the tape, I was not happy with what I saw.\""
     },
     {
-     "t": 1796057332.0,
-     "text": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason"
+     "t": 1798589670.0,
+     "text": "Jacory Croskey-Merritt has given Commanders' run game a needed spark With a host of receivers down, Jacory Croskey-Merritt and the Washington run game are beginning to step up."
     },
     {
-     "t": 1796057545.0,
-     "text": "Why Jahmyr Gibbs has been the best player in fantasy this season Why Jahmyr Gibbs has been the best player in fantasy this season"
+     "t": 1798629395.0,
+     "text": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL."
     },
     {
-     "t": 1796059417.0,
-     "text": "Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch Michael Irvin's Cowboys' loyalty has him seeking help in skit on Stephen A.'s couch"
+     "t": 1798581322.0,
+     "text": "Ian Rapoport: Giants haven't ruled out Jaxson Dart's return for the playoffs Ian Rapoport: Giants haven't ruled out Jaxson Dart's return for the playoffs"
     },
     {
-     "t": 1796061747.0,
-     "text": "Early bets for Week 13: Vikings stay in NFC North hunt, Cowboys hang with Seahawks? Which Week 13 lines offered immediate value once odds came out? Here are two games we're jumping on now."
+     "t": 1798631622.0,
+     "text": "Source: Former All-Pro LB Matt Milano signs with Bears on practice squad Former All-Pro linebacker Matt Milano has signed with the Bears on their practice squad, a source told ESPN's Adam Schefter on Tuesday."
     },
     {
-     "t": 1796052919.0,
-     "text": "Stephen A. and Orlovsky get heated during Sam Darnold debate Stephen A. and Orlovsky get heated during Sam Darnold debate"
+     "t": 1798579985.0,
+     "text": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more."
     },
     {
-     "t": 1796055870.0,
-     "text": "Fantasy football buzz: Who got the ball in Week 12? Which players saw more opportunities in Week 12 and which running backs in split backfields can you trust?"
+     "t": 1798577844.0,
+     "text": "Super Bowl LXI odds: All 32 teams' odds to win the championship Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI."
     },
     {
-     "t": 1796065623.0,
-     "text": "Fantasy football free agent pickups: Can Joe Milton repeat Week 12's success? Eric Karabell lists the top available players worth adding for the week ahead."
+     "t": 1798574671.0,
+     "text": "2026 expected fantasy points against (xFPA) by position Measuring the best defenses against specific positions by using expected points vs. actual fantasy production."
     },
     {
-     "t": 1796051641.0,
+     "t": 1798647965.0,
+     "text": "Gibbs, Hubbard among most common players on rosters of fantasy football finalists Tristan H. Cockcroft highlights the players found on the highest percentage of teams in ESPN Fantasy championships."
+    },
+    {
+     "t": 1798574406.0,
+     "text": "Expected fantasy points (xFP): 2026 leaderboard for TEs xFP focuses solely on opportunity. Here are the leaders for 2026."
+    },
+    {
+     "t": 1798574344.0,
+     "text": "Expected fantasy points (xFP): 2026 leaderboard for WRs xFP focuses solely on opportunity. Here are the leaders for 2026."
+    },
+    {
+     "t": 1798574694.0,
+     "text": "Expected fantasy points (xFP): 2026 leaderboard for QBs xFP focuses solely on opportunity. Here are the leaders for 2026."
+    },
+    {
+     "t": 1798574198.0,
+     "text": "Fantasy football consistency ratings: 2024 to 2026 The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026."
+    },
+    {
+     "t": 1798574689.0,
+     "text": "Expected fantasy points (xFP): 2026 leaderboard for RBs xFP focuses solely on opportunity. Here are the leaders for 2026."
+    },
+    {
+     "t": 1798574057.0,
+     "text": "NFL expected touchdown (xTD) leaderboard for 2026 Opportunity-adjusted TD leaders tell you not only who's scoring but who's getting the opportunities to score."
+    },
+    {
+     "t": 1798573766.0,
+     "text": "Fantasy football consistency ratings for 2026 The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026."
+    },
+    {
+     "t": 1798574123.0,
+     "text": "Fantasy football 2026 defensive depth charts Your guide to each NFL team's most valuable fantasy defensive players for the 2026 season."
+    },
+    {
+     "t": 1798574115.0,
      "text": "Fantasy football 2026 offensive depth charts Your guide to each NFL team's most valuable offensive players from a fantasy standpoint for the 2026 season."
     },
     {
-     "t": 1796051968.0,
-     "text": "Panthers-Buccaneers betting: Give edge to Tampa Bay defense in NFC South tilt? Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night."
+     "t": 1798574599.0,
+     "text": "Fantasy football Knockout league: Advice for the final showdown Breaking down the most common players on eliminated teams and highlighting which big-name players to add for Week 17."
     },
     {
-     "t": 1796050197.0,
-     "text": "Do the Giants have a chance to win the NFC East? Do the Giants have a chance to win the NFC East?"
+     "t": 1798572340.0,
+     "text": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings Ranking each team's remaining schedule and how it might impact every position's fantasy performance."
     },
     {
-     "t": 1796046853.0,
-     "text": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury "
+     "t": 1798573735.0,
+     "text": "Chiefs sign S Justin Reid to practice squad, reuniting with 2-time SB winner The Chiefs are signing Justin Reid to their practice squad, reuniting with the veteran safety who was part of two Super Bowl wins in Kansas City."
     },
     {
-     "t": 1796058603.0,
-     "text": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons? Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?"
+     "t": 1798572615.0,
+     "text": "Eli Manning among 3 to not return to final voting round for Hall of Fame Former Giants QB Eli Manning was among the most notable players to not make it to the final round of voting for the Pro Football Hall of Fame's Class of 2027."
     },
     {
-     "t": 1796045539.0,
-     "text": "Could the Seahawks really bench Sam Darnold? Could the Seahawks really bench Sam Darnold? "
+     "t": 1798573489.0,
+     "text": "Draymond Green latest among athletes to suit up far from where they became stars Draymond Green wearing a uniform other than the Warriors' doesn't feel quite right. It wouldn't be the first time."
     },
     {
-     "t": 1796066988.0,
-     "text": "Jaguars LT Walker Little, CB Jarrian Jones to miss remainder of season Jaguars left tackle Walker Little and cornerback Jarrian Jones will miss the remainder of the season due to knee injuries they suffered in Sunday's win over the Titans."
+     "t": 1798570506.0,
+     "text": "Why Cardinals firing GM Monti Ossenfort felt 'inevitable' to Pat McAfee Why Cardinals firing GM Monti Ossenfort felt 'inevitable' to Pat McAfee"
     },
     {
-     "t": 1796057374.0,
-     "text": "How active NFL players continue to redefine all-time sack list Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats."
+     "t": 1798569049.0,
+     "text": "Why the Raiders' glaring WR struggles is cause for concern this season The Raiders' glaring wide receiver struggles are at the top of the franchises' to-do list this offseason."
     },
     {
-     "t": 1796036401.0,
-     "text": "Dak Prescott's red-hot November goes to waste for Cowboys Dallas exits November at 2-3 despite Prescott leading the offense to some lofty scoring."
+     "t": 1798631589.0,
+     "text": "Cardinals fire GM Monti Ossenfort after going 19-47 in his four seasons The Cardinals have fired general manager Monti Ossenfort, the team announced Tuesday."
     },
     {
-     "t": 1796036408.0,
-     "text": "2027 NFL draft order projections for Round 1, chances for top pick, more ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1."
-    },
-    {
-     "t": 1796036410.0,
-     "text": "Anxiety, anger and the human side of a coach on the hot seat Jay Gruden was glad when it was over. Rex Ryan was defiant. Here's how coaches cope with an awkward reality."
-    },
-    {
-     "t": 1796052081.0,
-     "text": "Steelers' confidence in QB Mason Rudolph born from experience, history The Pittsburgh backup-turned-starter has had to step up in the past, and after the Aaron Rodgers chaos, he's doing it again."
-    },
-    {
-     "t": 1796036401.0,
-     "text": "2026 NFL playoff picture: AFC, NFC seed projections, chances to make postseason We're looking ahead to how the 14-team playoff picture could line up -- and who will win divisions -- en route to the Super Bowl."
-    },
-    {
-     "t": 1796024523.0,
-     "text": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter Raiders rookie QB Fernando Mendoza led a second-half comeback in primetime Sunday at Cleveland to earn his first career win as a starter."
-    },
-    {
-     "t": 1796055833.0,
-     "text": "Sources: Deshaun Watson expected to miss rest of season, faces 'long road' back Browns quarterback Deshaun Watson suffered a left knee injury that is expected to end his season, sources told NFL Network and ESPN."
-    },
-    {
-     "t": 1796014490.0,
-     "text": "New York Jets vs. Miami Dolphins: Game Highlights New York Jets vs. Miami Dolphins: Game Highlights"
-    },
-    {
-     "t": 1796014944.0,
-     "text": "NFL Week 12: Big takeaways, questions and fantasy spin from Sunday's games Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12."
-    },
-    {
-     "t": 1796013626.0,
-     "text": "Mendoza gets first win as the Raiders beat the Browns on the road Mendoza gets first win as the Raiders beat the Browns on the road"
-    },
-    {
-     "t": 1796021260.0,
-     "text": "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-13, Watson injured late \u2014 Fernando Mendoza got his first victory as an NFL quarterback Sunday night with plenty of support from his Las Vegas teammates."
+     "t": 1798571947.0,
+     "text": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen."
     }
    ],
-   "t": 1796083234.5341942
+   "t": 1798658753.5821135
   },
   "basketball_nba": {
    "items": [
@@ -12233,58 +12335,58 @@
    ]
   },
   "americanfootball_nfl": {
-   "fetched": 1796085025.839816,
+   "fetched": 1798658753.428481,
    "games": [
     {
-     "away_team": "Carolina Panthers",
+     "away_team": "Baltimore Ravens",
      "bookmakers": [
       {
        "key": "draftkings",
-       "last_update": "2026-12-01T00:29:48Z",
+       "last_update": "2026-12-30T19:25:37Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-12-01T00:29:48Z",
+         "last_update": "2026-12-30T19:25:37Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "price": 156
+           "name": "Baltimore Ravens",
+           "price": 402
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "price": -186
+           "name": "Cincinnati Bengals",
+           "price": -530
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-12-01T00:29:48Z",
+         "last_update": "2026-12-30T19:25:37Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "point": 3.5,
-           "price": -121
+           "name": "Baltimore Ravens",
+           "point": 10.5,
+           "price": -109
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": 101
+           "name": "Cincinnati Bengals",
+           "point": -10.5,
+           "price": -110
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-12-01T00:29:48Z",
+         "last_update": "2026-12-30T19:25:37Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 43.5,
-           "price": -110
+           "point": 51.5,
+           "price": -115
           },
           {
            "name": "Under",
-           "point": 43.5,
-           "price": -109
+           "point": 51.5,
+           "price": -104
           }
          ]
         }
@@ -12293,51 +12395,51 @@
       },
       {
        "key": "fanduel",
-       "last_update": "2026-12-01T00:30:11Z",
+       "last_update": "2026-12-30T19:25:30Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-12-01T00:30:11Z",
+         "last_update": "2026-12-30T19:25:30Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "price": 156
+           "name": "Baltimore Ravens",
+           "price": 490
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "price": -186
+           "name": "Cincinnati Bengals",
+           "price": -670
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-12-01T00:30:11Z",
+         "last_update": "2026-12-30T19:25:30Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "point": 3.5,
-           "price": -120
+           "name": "Baltimore Ravens",
+           "point": 10.5,
+           "price": -108
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": 100
+           "name": "Cincinnati Bengals",
+           "point": -10.5,
+           "price": -112
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-12-01T00:30:11Z",
+         "last_update": "2026-12-30T19:25:30Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 43.5,
-           "price": -110
+           "point": 51.5,
+           "price": -115
           },
           {
            "name": "Under",
-           "point": 43.5,
-           "price": -110
+           "point": 51.5,
+           "price": -105
           }
          ]
         }
@@ -12345,105 +12447,52 @@
        "title": "FanDuel"
       },
       {
-       "key": "betrivers",
-       "last_update": "2026-12-01T00:29:48Z",
-       "markets": [
-        {
-         "key": "h2h",
-         "last_update": "2026-12-01T00:29:48Z",
-         "outcomes": [
-          {
-           "name": "Carolina Panthers",
-           "price": 145
-          },
-          {
-           "name": "Tampa Bay Buccaneers",
-           "price": -180
-          }
-         ]
-        },
-        {
-         "key": "spreads",
-         "last_update": "2026-12-01T00:29:48Z",
-         "outcomes": [
-          {
-           "name": "Carolina Panthers",
-           "point": 3.5,
-           "price": -118
-          },
-          {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": -104
-          }
-         ]
-        },
-        {
-         "key": "totals",
-         "last_update": "2026-12-01T00:29:48Z",
-         "outcomes": [
-          {
-           "name": "Over",
-           "point": 43.5,
-           "price": -110
-          },
-          {
-           "name": "Under",
-           "point": 43.5,
-           "price": -110
-          }
-         ]
-        }
-       ],
-       "title": "BetRivers"
-      },
-      {
        "key": "lowvig",
-       "last_update": "2026-12-01T00:30:19Z",
+       "last_update": "2026-12-30T19:25:46Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-12-01T00:30:19Z",
+         "last_update": "2026-12-30T19:25:46Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "price": 161
+           "name": "Baltimore Ravens",
+           "price": 406
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "price": -185
+           "name": "Cincinnati Bengals",
+           "price": -535
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-12-01T00:30:19Z",
+         "last_update": "2026-12-30T19:25:46Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "point": 3.5,
-           "price": -110
+           "name": "Baltimore Ravens",
+           "point": 10.5,
+           "price": 100
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": 100
+           "name": "Cincinnati Bengals",
+           "point": -10.5,
+           "price": -110
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-12-01T00:30:19Z",
+         "last_update": "2026-12-30T19:25:46Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 43.5,
-           "price": -107
+           "point": 51.5,
+           "price": -113
           },
           {
            "name": "Under",
-           "point": 43.5,
-           "price": -107
+           "point": 51.5,
+           "price": -102
           }
          ]
         }
@@ -12452,51 +12501,51 @@
       },
       {
        "key": "betonlineag",
-       "last_update": "2026-12-01T00:29:56Z",
+       "last_update": "2026-12-30T19:25:38Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-12-01T00:29:56Z",
+         "last_update": "2026-12-30T19:25:37Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "price": 161
+           "name": "Baltimore Ravens",
+           "price": 406
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "price": -185
+           "name": "Cincinnati Bengals",
+           "price": -535
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-12-01T00:29:56Z",
+         "last_update": "2026-12-30T19:25:37Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "point": 3.5,
-           "price": -115
+           "name": "Baltimore Ravens",
+           "point": 10.5,
+           "price": -105
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": -105
+           "name": "Cincinnati Bengals",
+           "point": -10.5,
+           "price": -115
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-12-01T00:29:56Z",
+         "last_update": "2026-12-30T19:25:37Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 43.5,
-           "price": -110
+           "point": 51.5,
+           "price": -115
           },
           {
            "name": "Under",
-           "point": 43.5,
-           "price": -110
+           "point": 51.5,
+           "price": -105
           }
          ]
         }
@@ -12504,51 +12553,104 @@
        "title": "BetOnline.ag"
       },
       {
-       "key": "betmgm",
-       "last_update": "2026-12-01T00:30:11Z",
+       "key": "betrivers",
+       "last_update": "2026-12-30T19:25:22Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-12-01T00:30:11Z",
+         "last_update": "2026-12-30T19:25:22Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "price": 155
+           "name": "Baltimore Ravens",
+           "price": 450
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "price": -190
+           "name": "Cincinnati Bengals",
+           "price": -670
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-12-01T00:30:11Z",
+         "last_update": "2026-12-30T19:25:22Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "point": 3.5,
+           "name": "Baltimore Ravens",
+           "point": 10.5,
            "price": -110
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": 100
+           "name": "Cincinnati Bengals",
+           "point": -10.5,
+           "price": -112
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-12-01T00:30:11Z",
+         "last_update": "2026-12-30T19:25:22Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 43.5,
-           "price": -110
+           "point": 51.5,
+           "price": -112
           },
           {
            "name": "Under",
-           "point": 43.5,
+           "point": 51.5,
+           "price": -112
+          }
+         ]
+        }
+       ],
+       "title": "BetRivers"
+      },
+      {
+       "key": "betmgm",
+       "last_update": "2026-12-30T19:25:23Z",
+       "markets": [
+        {
+         "key": "h2h",
+         "last_update": "2026-12-30T19:25:23Z",
+         "outcomes": [
+          {
+           "name": "Baltimore Ravens",
+           "price": 425
+          },
+          {
+           "name": "Cincinnati Bengals",
+           "price": -550
+          }
+         ]
+        },
+        {
+         "key": "spreads",
+         "last_update": "2026-12-30T19:25:23Z",
+         "outcomes": [
+          {
+           "name": "Baltimore Ravens",
+           "point": 10.5,
+           "price": -108
+          },
+          {
+           "name": "Cincinnati Bengals",
+           "point": -10.5,
+           "price": -112
+          }
+         ]
+        },
+        {
+         "key": "totals",
+         "last_update": "2026-12-30T19:25:23Z",
+         "outcomes": [
+          {
+           "name": "Over",
+           "point": 52.0,
+           "price": -108
+          },
+          {
+           "name": "Under",
+           "point": 52.0,
            "price": -110
           }
          ]
@@ -12558,51 +12660,51 @@
       },
       {
        "key": "pinnacle",
-       "last_update": "2026-12-01T00:30:18Z",
+       "last_update": "2026-12-30T19:25:46Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-12-01T00:30:18Z",
+         "last_update": "2026-12-30T19:25:46Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "price": 162
+           "name": "Baltimore Ravens",
+           "price": 398
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "price": -181
+           "name": "Cincinnati Bengals",
+           "price": -513
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-12-01T00:30:18Z",
+         "last_update": "2026-12-30T19:25:46Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "point": 3.5,
-           "price": -110
+           "name": "Baltimore Ravens",
+           "point": 11.0,
+           "price": -108
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": 100
+           "name": "Cincinnati Bengals",
+           "point": -11.0,
+           "price": -104
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-12-01T00:30:18Z",
+         "last_update": "2026-12-30T19:25:46Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 43.5,
-           "price": -106
+           "point": 51.5,
+           "price": -114
           },
           {
            "name": "Under",
-           "point": 43.5,
-           "price": -106
+           "point": 51.5,
+           "price": -102
           }
          ]
         }
@@ -12611,51 +12713,51 @@
       },
       {
        "key": "espnbet",
-       "last_update": "2026-12-01T00:30:12Z",
+       "last_update": "2026-12-30T19:25:04Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-12-01T00:30:12Z",
+         "last_update": "2026-12-30T19:25:04Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "price": 160
+           "name": "Baltimore Ravens",
+           "price": 425
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "price": -190
+           "name": "Cincinnati Bengals",
+           "price": -650
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-12-01T00:30:12Z",
+         "last_update": "2026-12-30T19:25:04Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "point": 3.5,
-           "price": -120
+           "name": "Baltimore Ravens",
+           "point": 10.5,
+           "price": -110
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": 100
+           "name": "Cincinnati Bengals",
+           "point": -10.5,
+           "price": -110
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-12-01T00:30:12Z",
+         "last_update": "2026-12-30T19:25:04Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 43.5,
-           "price": -110
+           "point": 52.5,
+           "price": -105
           },
           {
            "name": "Under",
-           "point": 43.5,
-           "price": -110
+           "point": 52.5,
+           "price": -115
           }
          ]
         }
@@ -12664,51 +12766,51 @@
       },
       {
        "key": "bovada",
-       "last_update": "2026-12-01T00:30:17Z",
+       "last_update": "2026-12-30T19:23:56Z",
        "markets": [
         {
          "key": "h2h",
-         "last_update": "2026-12-01T00:30:17Z",
+         "last_update": "2026-12-30T19:23:56Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "price": 160
+           "name": "Baltimore Ravens",
+           "price": 410
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "price": -185
+           "name": "Cincinnati Bengals",
+           "price": -550
           }
          ]
         },
         {
          "key": "spreads",
-         "last_update": "2026-12-01T00:30:17Z",
+         "last_update": "2026-12-30T19:23:56Z",
          "outcomes": [
           {
-           "name": "Carolina Panthers",
-           "point": 3.5,
-           "price": -115
+           "name": "Baltimore Ravens",
+           "point": 11.0,
+           "price": -112
           },
           {
-           "name": "Tampa Bay Buccaneers",
-           "point": -3.5,
-           "price": -105
+           "name": "Cincinnati Bengals",
+           "point": -11.0,
+           "price": -108
           }
          ]
         },
         {
          "key": "totals",
-         "last_update": "2026-12-01T00:30:17Z",
+         "last_update": "2026-12-30T19:23:56Z",
          "outcomes": [
           {
            "name": "Over",
-           "point": 43.5,
-           "price": -112
+           "point": 52.0,
+           "price": -108
           },
           {
            "name": "Under",
-           "point": 43.5,
-           "price": -108
+           "point": 52.0,
+           "price": -112
           }
          ]
         }
@@ -12716,9 +12818,9 @@
        "title": "Bovada"
       }
      ],
-     "commence_time": "2026-12-01T01:15:00Z",
-     "home_team": "Tampa Bay Buccaneers",
-     "id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+     "commence_time": "2027-01-01T01:16:00Z",
+     "home_team": "Cincinnati Bengals",
+     "id": "be268ce293cf4fad1c0c867a3ca4c257",
      "sport_key": "americanfootball_nfl",
      "sport_title": "NFL"
     }
@@ -20417,6 +20519,39 @@
     "The Shopper": true,
     "The Skeptic": true
    }
+  },
+  {
+   "away": "Baltimore Ravens",
+   "bet": "Baltimore Ravens to win",
+   "book": "fanduel",
+   "book_name": "FanDuel",
+   "dec": 5.9,
+   "ev": 0.14172880350028705,
+   "fair": 0.19351335652547236,
+   "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
+   "home": "Cincinnati Bengals",
+   "id": "be268ce293cf4fad1c0c867a3ca4c257-h2h-Baltimore Ravens--1798658752",
+   "kind": "moneyline",
+   "market": "h2h",
+   "matchup": "Ravens @ Bengals",
+   "odds": 490,
+   "outcome": "Baltimore Ravens",
+   "placed": 1798658752.387297,
+   "player": null,
+   "point": null,
+   "sport": "americanfootball_nfl",
+   "stake": 1.0,
+   "start": 1798766160.0,
+   "type": "straight",
+   "url": null,
+   "votes": {
+    "Line Watcher": null,
+    "The Clock": true,
+    "The Insider": true,
+    "The Sharp": true,
+    "The Shopper": true,
+    "The Skeptic": false
+   }
   }
  ],
  "parlays": [
@@ -20593,6 +20728,7 @@
  },
  "schedule": {
   "americanfootball_ncaaf": 6,
+  "americanfootball_nfl": 1,
   "basketball_nba": 6,
   "icehockey_nhl": 12
  }
