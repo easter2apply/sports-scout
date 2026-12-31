@@ -19,7 +19,7 @@
     ],
     "The Clock": [
      false,
-     "starts in 22.8h; odds 165 min old (stale: prices may have moved)"
+     "starts in 22.5h; odds 180 min old (stale: prices may have moved)"
     ],
     "The Insider": [
      false,
@@ -2733,6 +2733,42 @@
     "The Sharp": true,
     "The Shopper": true,
     "The Skeptic": false
+   }
+  },
+  {
+   "away": "New Orleans Pelicans",
+   "bet": "New Orleans Pelicans to win",
+   "book": "fanduel",
+   "book_name": "FanDuel",
+   "dec": 4.6,
+   "ev": 0.08308723760874748,
+   "fair": 0.2354537473062495,
+   "game_id": "9a72878e17a23550f37b45ef493181a6",
+   "graded": 1798685122.5375166,
+   "home": "Detroit Pistons",
+   "id": "9a72878e17a23550f37b45ef493181a6-h2h-New Orleans Pelicans--1798655425",
+   "kind": "moneyline",
+   "market": "h2h",
+   "matchup": "Pelicans @ Pistons",
+   "odds": 360,
+   "outcome": "New Orleans Pelicans",
+   "pl": -1.0,
+   "placed": 1798655425.6962924,
+   "player": null,
+   "point": null,
+   "result": "loss",
+   "sport": "basketball_nba",
+   "stake": 1.0,
+   "start": 1798675800.0,
+   "type": "straight",
+   "url": null,
+   "votes": {
+    "Line Watcher": true,
+    "The Clock": true,
+    "The Insider": true,
+    "The Sharp": true,
+    "The Shopper": true,
+    "The Skeptic": true
    }
   }
  ],
@@ -7025,6 +7061,83 @@
    ],
    "t": 1796096719.033412
   },
+  "basketball_nba|2026-12-30": {
+   "games": [
+    {
+     "away": {
+      "name": "New Orleans Pelicans",
+      "score": 97.0
+     },
+     "done": true,
+     "home": {
+      "name": "Detroit Pistons",
+      "score": 115.0
+     },
+     "id": "401910220"
+    },
+    {
+     "away": {
+      "name": "Washington Wizards",
+      "score": 85.0
+     },
+     "done": false,
+     "home": {
+      "name": "Toronto Raptors",
+      "score": 97.0
+     },
+     "id": "401910221"
+    },
+    {
+     "away": {
+      "name": "Boston Celtics",
+      "score": 80.0
+     },
+     "done": false,
+     "home": {
+      "name": "Chicago Bulls",
+      "score": 76.0
+     },
+     "id": "401910222"
+    },
+    {
+     "away": {
+      "name": "Philadelphia 76ers",
+      "score": 40.0
+     },
+     "done": false,
+     "home": {
+      "name": "Phoenix Suns",
+      "score": 31.0
+     },
+     "id": "401910223"
+    },
+    {
+     "away": {
+      "name": "New York Knicks",
+      "score": 44.0
+     },
+     "done": false,
+     "home": {
+      "name": "Utah Jazz",
+      "score": 31.0
+     },
+     "id": "401910224"
+    },
+    {
+     "away": {
+      "name": "Houston Rockets",
+      "score": 0.0
+     },
+     "done": false,
+     "home": {
+      "name": "Golden State Warriors",
+      "score": 0.0
+     },
+     "id": "401910225"
+    }
+   ],
+   "t": 1798685122.7932498
+  },
   "icehockey_nhl|2026-10-13": {
    "games": [
     {
@@ -8558,11 +8671,11 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|h2h|SMU Mustangs|None": [
    0.2661,
-   1798684224.3284383
+   1798685121.981891
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|h2h|UCLA Bruins|None": [
    0.7339,
-   1798684224.3284383
+   1798685121.981891
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|SMU Mustangs|7.5": [
    0.4933,
@@ -8574,7 +8687,7 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|SMU Mustangs|9.0": [
    0.5022,
-   1798684224.3284383
+   1798685121.981891
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|UCLA Bruins|-7.5": [
    0.5067,
@@ -8586,11 +8699,11 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|UCLA Bruins|-9.0": [
    0.4978,
-   1798684224.3284383
+   1798685121.981891
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Over|49.0": [
    0.4956,
-   1798684224.3284383
+   1798685121.981891
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Over|49.5": [
    0.4892,
@@ -8598,7 +8711,7 @@
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Under|49.0": [
    0.5044,
-   1798684224.3284383
+   1798685121.981891
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|totals|Under|49.5": [
    0.5108,
@@ -8726,19 +8839,19 @@
   ],
   "6fb5560b2b032d7240a494cbc5000df2|h2h|Ole Miss Rebels|None": [
    0.6197,
-   1798684224.3284383
+   1798685121.981891
   ],
   "6fb5560b2b032d7240a494cbc5000df2|h2h|USC Trojans|None": [
    0.3803,
-   1798684224.3284383
+   1798685121.981891
   ],
   "6fb5560b2b032d7240a494cbc5000df2|spreads|Ole Miss Rebels|-3.5": [
    0.4977,
-   1798684224.3284383
+   1798685121.981891
   ],
   "6fb5560b2b032d7240a494cbc5000df2|spreads|USC Trojans|3.5": [
    0.5023,
-   1798684224.3284383
+   1798685121.981891
   ],
   "6fb5560b2b032d7240a494cbc5000df2|totals|Over|67.5": [
    0.5,
@@ -8746,7 +8859,7 @@
   ],
   "6fb5560b2b032d7240a494cbc5000df2|totals|Over|68.5": [
    0.5045,
-   1798684224.3284383
+   1798685121.981891
   ],
   "6fb5560b2b032d7240a494cbc5000df2|totals|Under|67.5": [
    0.5,
@@ -8754,31 +8867,31 @@
   ],
   "6fb5560b2b032d7240a494cbc5000df2|totals|Under|68.5": [
    0.4955,
-   1798684224.3284383
+   1798685121.981891
   ],
   "74d55d760fa01449a948b2394e5f9b75|h2h|Florida Gators|None": [
    0.5457,
-   1798684224.3284383
+   1798685121.981891
   ],
   "74d55d760fa01449a948b2394e5f9b75|h2h|Nebraska Cornhuskers|None": [
    0.4543,
-   1798684224.3284383
+   1798685121.981891
   ],
   "74d55d760fa01449a948b2394e5f9b75|spreads|Florida Gators|-2.5": [
    0.4955,
-   1798684224.3284383
+   1798685121.981891
   ],
   "74d55d760fa01449a948b2394e5f9b75|spreads|Nebraska Cornhuskers|2.5": [
    0.5045,
-   1798684224.3284383
+   1798685121.981891
   ],
   "74d55d760fa01449a948b2394e5f9b75|totals|Over|47.5": [
    0.5,
-   1798684224.3284383
+   1798685121.981891
   ],
   "74d55d760fa01449a948b2394e5f9b75|totals|Under|47.5": [
    0.5,
-   1798684224.3284383
+   1798685121.981891
   ],
   "79a6bc9f88e9fe5c3bd2da5b741ff0b6|h2h|Boston Celtics|None": [
    0.8313,
@@ -9150,11 +9263,11 @@
   ],
   "be268ce293cf4fad1c0c867a3ca4c257|h2h|Baltimore Ravens|None": [
    0.1863,
-   1798684224.3284383
+   1798685121.981891
   ],
   "be268ce293cf4fad1c0c867a3ca4c257|h2h|Cincinnati Bengals|None": [
    0.8137,
-   1798684224.3284383
+   1798685121.981891
   ],
   "be268ce293cf4fad1c0c867a3ca4c257|spreads|Baltimore Ravens|10.5": [
    0.4957,
@@ -9162,7 +9275,7 @@
   ],
   "be268ce293cf4fad1c0c867a3ca4c257|spreads|Baltimore Ravens|11.0": [
    0.4885,
-   1798684224.3284383
+   1798685121.981891
   ],
   "be268ce293cf4fad1c0c867a3ca4c257|spreads|Cincinnati Bengals|-10.5": [
    0.5043,
@@ -9170,15 +9283,15 @@
   ],
   "be268ce293cf4fad1c0c867a3ca4c257|spreads|Cincinnati Bengals|-11.0": [
    0.5115,
-   1798684224.3284383
+   1798685121.981891
   ],
   "be268ce293cf4fad1c0c867a3ca4c257|totals|Over|51.5": [
    0.5022,
-   1798684224.3284383
+   1798685121.981891
   ],
   "be268ce293cf4fad1c0c867a3ca4c257|totals|Under|51.5": [
    0.4978,
-   1798684224.3284383
+   1798685121.981891
   ],
   "beeb3b029b1b138857f81fde05503439|h2h|Calgary Flames|None": [
    0.4472,
@@ -9246,46 +9359,46 @@
   ],
   "ed40f38985b21820efafde652ce12530|h2h|Baylor Bears|None": [
    0.4317,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|h2h|Missouri Tigers|None": [
    0.5683,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|spreads|Baylor Bears|2.5": [
    0.4783,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|spreads|Baylor Bears|3.0": [
    0.5169,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|spreads|Missouri Tigers|-2.5": [
    0.5217,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|spreads|Missouri Tigers|-3.0": [
    0.4831,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|totals|Over|42.5": [
    0.5,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|totals|Over|43.5": [
    0.4907,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|totals|Under|42.5": [
    0.5,
-   1798684224.3284383
+   1798685121.981891
   ],
   "ed40f38985b21820efafde652ce12530|totals|Under|43.5": [
    0.5093,
-   1798684224.3284383
+   1798685121.981891
   ]
  },
- "last_run": 1798684224.3284383,
+ "last_run": 1798685121.981891,
  "last_vote": {
   "approved": false,
   "label": "Baltimore Ravens to win",
@@ -9297,7 +9410,7 @@
    ],
    "The Clock": [
     false,
-    "starts in 22.8h; odds 165 min old (stale: prices may have moved)"
+    "starts in 22.5h; odds 180 min old (stale: prices may have moved)"
    ],
    "The Insider": [
     false,
@@ -9316,7 +9429,7 @@
     "too much of a longshot/favorite"
    ]
   },
-  "when": 1798684224.3284383
+  "when": 1798685121.981891
  },
  "news": {
   "americanfootball_ncaaf": {
@@ -9522,7 +9635,7 @@
      "text": "Noah Fifita caps his career by leading No. 14 Arizona past Duke 24-14 in Holiday Bowl \u2014 Arizona traveled to the Holiday Bowl in search of both a milestone victory and a fitting send-off for Noah Fifita, the most prolific quarterback in school history."
     }
    ],
-   "t": 1798683320.0306208
+   "t": 1798685123.258916
   },
   "americanfootball_nfl": {
    "items": [
@@ -21424,39 +21537,6 @@
    }
   },
   {
-   "away": "New Orleans Pelicans",
-   "bet": "New Orleans Pelicans to win",
-   "book": "fanduel",
-   "book_name": "FanDuel",
-   "dec": 4.6,
-   "ev": 0.08308723760874748,
-   "fair": 0.2354537473062495,
-   "game_id": "9a72878e17a23550f37b45ef493181a6",
-   "home": "Detroit Pistons",
-   "id": "9a72878e17a23550f37b45ef493181a6-h2h-New Orleans Pelicans--1798655425",
-   "kind": "moneyline",
-   "market": "h2h",
-   "matchup": "Pelicans @ Pistons",
-   "odds": 360,
-   "outcome": "New Orleans Pelicans",
-   "placed": 1798655425.6962924,
-   "player": null,
-   "point": null,
-   "sport": "basketball_nba",
-   "stake": 1.0,
-   "start": 1798675800.0,
-   "type": "straight",
-   "url": null,
-   "votes": {
-    "Line Watcher": true,
-    "The Clock": true,
-    "The Insider": true,
-    "The Sharp": true,
-    "The Shopper": true,
-    "The Skeptic": true
-   }
-  },
-  {
    "away": "Baltimore Ravens",
    "bet": "Baltimore Ravens to win",
    "book": "fanduel",
@@ -21689,16 +21769,16 @@
   }
  ],
  "record": {
-  "losses": 55,
-  "pl": 13.75,
+  "losses": 56,
+  "pl": 12.75,
   "pushes": 0,
-  "staked": 102.49,
+  "staked": 103.49,
   "wins": 17
  },
  "schedule": {
   "americanfootball_ncaaf": 4,
   "americanfootball_nfl": 1,
-  "basketball_nba": 9,
-  "icehockey_nhl": 9
+  "basketball_nba": 8,
+  "icehockey_nhl": 8
  }
 }
