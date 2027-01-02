@@ -3126,6 +3126,42 @@
     "The Shopper": false,
     "The Skeptic": false
    }
+  },
+  {
+   "away": "Dallas Mavericks",
+   "bet": "Dallas Mavericks to win",
+   "book": "draftkings",
+   "book_name": "DraftKings",
+   "dec": 8.4,
+   "ev": 0.07440514329512293,
+   "fair": 0.12790537420180034,
+   "game_id": "73848306120bddb1683f27c1ce84357a",
+   "graded": 1798863319.0243156,
+   "home": "Houston Rockets",
+   "id": "73848306120bddb1683f27c1ce84357a-h2h-Dallas Mavericks--1798768823",
+   "kind": "moneyline",
+   "market": "h2h",
+   "matchup": "Mavericks @ Rockets",
+   "odds": 740,
+   "outcome": "Dallas Mavericks",
+   "pl": 7.4,
+   "placed": 1798768823.9548006,
+   "player": null,
+   "point": null,
+   "result": "win",
+   "sport": "basketball_nba",
+   "stake": 1.0,
+   "start": 1798854000.0,
+   "type": "straight",
+   "url": null,
+   "votes": {
+    "Line Watcher": true,
+    "The Clock": true,
+    "The Insider": true,
+    "The Sharp": true,
+    "The Shopper": false,
+    "The Skeptic": false
+   }
   }
  ],
  "credits": {
@@ -7716,7 +7752,7 @@
      "id": "401910234"
     }
    ],
-   "t": 1798862441.0336952
+   "t": 1798863319.4096694
   },
   "basketball_nba|2027-01-01": {
    "games": [
@@ -7783,17 +7819,17 @@
     {
      "away": {
       "name": "Boston Celtics",
-      "score": 76.0
+      "score": 88.0
      },
      "done": false,
      "home": {
       "name": "Utah Jazz",
-      "score": 69.0
+      "score": 81.0
      },
      "id": "401910240"
     }
    ],
-   "t": 1798862441.1081116
+   "t": 1798863319.6382246
   },
   "icehockey_nhl|2026-10-13": {
    "games": [
@@ -10325,7 +10361,7 @@
    1798787717.173623
   ]
  },
- "last_run": 1798862439.9098566,
+ "last_run": 1798863318.0547426,
  "last_vote": {
   "approved": false,
   "label": "Dallas Mavericks to win",
@@ -18140,39 +18176,6 @@
    }
   },
   {
-   "away": "Dallas Mavericks",
-   "bet": "Dallas Mavericks to win",
-   "book": "draftkings",
-   "book_name": "DraftKings",
-   "dec": 8.4,
-   "ev": 0.07440514329512293,
-   "fair": 0.12790537420180034,
-   "game_id": "73848306120bddb1683f27c1ce84357a",
-   "home": "Houston Rockets",
-   "id": "73848306120bddb1683f27c1ce84357a-h2h-Dallas Mavericks--1798768823",
-   "kind": "moneyline",
-   "market": "h2h",
-   "matchup": "Mavericks @ Rockets",
-   "odds": 740,
-   "outcome": "Dallas Mavericks",
-   "placed": 1798768823.9548006,
-   "player": null,
-   "point": null,
-   "sport": "basketball_nba",
-   "stake": 1.0,
-   "start": 1798854000.0,
-   "type": "straight",
-   "url": null,
-   "votes": {
-    "Line Watcher": true,
-    "The Clock": true,
-    "The Insider": true,
-    "The Sharp": true,
-    "The Shopper": false,
-    "The Skeptic": false
-   }
-  },
-  {
    "away": "Los Angeles Clippers",
    "bet": "Toronto Raptors to win",
    "book": "kalshi",
@@ -18338,11 +18341,6 @@
  ],
  "parties": [
   {
-   "detail": "+$1.23",
-   "t": 1793501126.2889075,
-   "title": "Dallas Stars to win"
-  },
-  {
    "detail": "+$2.90",
    "t": 1793569517.6332872,
    "title": "Arizona Cardinals to win"
@@ -18386,19 +18384,24 @@
    "detail": "+$3.36",
    "t": 1798775076.5577295,
    "title": "Calgary Flames to win"
+  },
+  {
+   "detail": "+$7.40",
+   "t": 1798863319.0243156,
+   "title": "Dallas Mavericks to win"
   }
  ],
  "record": {
   "losses": 64,
-  "pl": 14.62,
+  "pl": 22.02,
   "pushes": 0,
-  "staked": 117.8,
-  "wins": 20
+  "staked": 118.8,
+  "wins": 21
  },
  "schedule": {
   "americanfootball_ncaaf": 5,
   "americanfootball_nfl": 2,
-  "basketball_nba": 7,
+  "basketball_nba": 9,
   "icehockey_nhl": 14
  }
 }
