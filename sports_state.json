@@ -3090,6 +3090,42 @@
     "The Shopper": true,
     "The Skeptic": false
    }
+  },
+  {
+   "away": "BYU Cougars",
+   "bet": "BYU Cougars to win",
+   "book": "fanduel",
+   "book_name": "FanDuel",
+   "dec": 7.6,
+   "ev": 0.03547480843828632,
+   "fair": 0.13624668532082715,
+   "game_id": "876cebe00ff18f156e21963b04d2db57",
+   "graded": 1798849822.064423,
+   "home": "Georgia Bulldogs",
+   "id": "876cebe00ff18f156e21963b04d2db57-h2h-BYU Cougars--1798736424",
+   "kind": "moneyline",
+   "market": "h2h",
+   "matchup": "Cougars @ Bulldogs",
+   "odds": 660,
+   "outcome": "BYU Cougars",
+   "pl": -1.0,
+   "placed": 1798736424.7173522,
+   "player": null,
+   "point": null,
+   "result": "loss",
+   "sport": "americanfootball_ncaaf",
+   "stake": 1.0,
+   "start": 1798837200.0,
+   "type": "straight",
+   "url": null,
+   "votes": {
+    "Line Watcher": true,
+    "The Clock": true,
+    "The Insider": true,
+    "The Sharp": true,
+    "The Shopper": false,
+    "The Skeptic": false
+   }
   }
  ],
  "credits": {
@@ -5679,9 +5715,9 @@
     {
      "away": {
       "name": "BYU Cougars",
-      "score": 7.0
+      "score": 15.0
      },
-     "done": false,
+     "done": true,
      "home": {
       "name": "Georgia Bulldogs",
       "score": 31.0
@@ -5713,7 +5749,7 @@
      "id": "401874321"
     }
    ],
-   "t": 1798848918.4455051
+   "t": 1798849822.8011174
   },
   "americanfootball_nfl|2026-10-18": {
    "games": [
@@ -7680,7 +7716,7 @@
      "id": "401910234"
     }
    ],
-   "t": 1798848918.3216286
+   "t": 1798849822.543678
   },
   "icehockey_nhl|2026-10-13": {
    "games": [
@@ -9363,17 +9399,9 @@
    0.7533,
    1798746323.0559685
   ],
-  "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|SMU Mustangs|10.0": [
-   0.4856,
-   1798720221.0136406
-  ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|SMU Mustangs|10.5": [
    0.5045,
    1798746323.0559685
-  ],
-  "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|UCLA Bruins|-10.0": [
-   0.5144,
-   1798720221.0136406
   ],
   "4ccfae94cd012a831b8e7b9fbcbe8b02|spreads|UCLA Bruins|-10.5": [
    0.4955,
@@ -10276,7 +10304,7 @@
    1798787717.173623
   ]
  },
- "last_run": 1798848917.5339217,
+ "last_run": 1798849821.371145,
  "last_vote": {
   "approved": false,
   "label": "Dallas Mavericks to win",
@@ -18091,39 +18119,6 @@
    }
   },
   {
-   "away": "BYU Cougars",
-   "bet": "BYU Cougars to win",
-   "book": "fanduel",
-   "book_name": "FanDuel",
-   "dec": 7.6,
-   "ev": 0.03547480843828632,
-   "fair": 0.13624668532082715,
-   "game_id": "876cebe00ff18f156e21963b04d2db57",
-   "home": "Georgia Bulldogs",
-   "id": "876cebe00ff18f156e21963b04d2db57-h2h-BYU Cougars--1798736424",
-   "kind": "moneyline",
-   "market": "h2h",
-   "matchup": "Cougars @ Bulldogs",
-   "odds": 660,
-   "outcome": "BYU Cougars",
-   "placed": 1798736424.7173522,
-   "player": null,
-   "point": null,
-   "sport": "americanfootball_ncaaf",
-   "stake": 1.0,
-   "start": 1798837200.0,
-   "type": "straight",
-   "url": null,
-   "votes": {
-    "Line Watcher": true,
-    "The Clock": true,
-    "The Insider": true,
-    "The Sharp": true,
-    "The Shopper": false,
-    "The Skeptic": false
-   }
-  },
-  {
    "away": "Dallas Mavericks",
    "bet": "Dallas Mavericks to win",
    "book": "draftkings",
@@ -18373,16 +18368,16 @@
   }
  ],
  "record": {
-  "losses": 63,
-  "pl": 15.62,
+  "losses": 64,
+  "pl": 14.62,
   "pushes": 0,
-  "staked": 116.8,
+  "staked": 117.8,
   "wins": 20
  },
  "schedule": {
   "americanfootball_ncaaf": 5,
   "americanfootball_nfl": 2,
-  "basketball_nba": 7,
+  "basketball_nba": 9,
   "icehockey_nhl": 14
  }
 }
